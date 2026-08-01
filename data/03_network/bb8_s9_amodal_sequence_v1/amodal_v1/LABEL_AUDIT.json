@@ -1,0 +1,30 @@
+{
+  "n_labeled": 48,
+  "n_skipped": 8,
+  "skipped": [
+    "button_A_partial_f001139_t0.jpg",
+    "button_A_partial_f001180_t0.jpg",
+    "button_A_partial_f001260_t0.jpg",
+    "button_A_dense_f001180_t0.jpg",
+    "button_A_dense_f001240_t0.jpg",
+    "button_A_dense_f001260_t0.jpg",
+    "button_B_dense_f001500_t0.jpg",
+    "open_dense_f000140_t0.jpg"
+  ],
+  "states": {
+    "PRESENT_CLEAR": 16,
+    "PRESENT_PARTIAL": 32
+  },
+  "seqs": {
+    "open_anchor": 6,
+    "clear_control": 5,
+    "button_A_partial": 4,
+    "button_B_partial": 6,
+    "end_reacquire": 6,
+    "button_A_dense": 9,
+    "button_B_dense": 7,
+    "open_dense": 5
+  },
+  "train_n": 29,
+  "val_n": 19
+}

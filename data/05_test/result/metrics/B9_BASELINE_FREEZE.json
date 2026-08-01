@@ -1,0 +1,46 @@
+{
+  "stage": "B9-S0",
+  "frozen_at": "2026-07-31",
+  "purpose": "Immutable B8.12a baseline for B9 comparisons; no further B8.12d/e/f sweeps.",
+  "baseline_name": "B8.12a",
+  "corner_ckpt": "data/04_train/corner_heatmap_v3_b8_12a_from11a/best.pt",
+  "init_ckpt": "data/04_train/corner_heatmap_v3_b8_11a_excl/best.pt",
+  "run_config": "data/04_train/corner_heatmap_v3_b8_12a_from11a/run_config.json",
+  "summary": "data/04_train/corner_heatmap_v3_b8_12a_from11a/summary.json",
+  "manifest": "data/03_network/bb8_v3_b8_spaced_mix_pad120_v2/manifest.jsonl",
+  "detector": "data/04_train/yolo_action4_b1c_mix/weights/best.pt",
+  "video": "data/00_raw/test_video/head_left_rgb_raw.mp4",
+  "video_nb_frames": 2850,
+  "video_duration_s": 95.095095,
+  "infer_params": {
+    "corner_decoder": "local_softargmax",
+    "corner_heatmap_size": 64,
+    "crop_padding": 1.2,
+    "ema": 0.0,
+    "vis_draw_mode": "all",
+    "draw_mode": "corners"
+  },
+  "frozen_videos": {
+    "raw_all8": {
+      "mp4": "data/05_test/VIEW_B8_B8.12a_all8_ema0_full.mp4",
+      "json": "data/05_test/VIEW_B8_B8.12a_all8_ema0_full.json"
+    },
+    "boxema065_control": {
+      "mp4": "data/05_test/VIEW_B8_B8.12a_boxema065_all8_ema0_full.mp4",
+      "json": "data/05_test/VIEW_B8_B8.12a_boxema065_all8_ema0_full.json",
+      "note": "Control only; box-EMA does not fix corner jitter. Not a delivery candidate."
+    }
+  },
+  "static_baselines_from_summary": {
+    "real_val": {"n": 10, "same_id_mean_px": 31.801, "non_identity_ratio": 0.222, "pck@10": 0.468},
+    "real_final": {"n": 4, "same_id_mean_px": 43.476, "non_identity_ratio": 0.75, "pck@10": 0.469},
+    "real_hard_holdout": {"n": 4, "same_id_mean_px": 13.832, "non_identity_ratio": null, "pck@10": 0.545},
+    "real_spaced_holdout": {"n": 8, "same_id_mean_px": 26.278, "non_identity_ratio": null, "pck@10": 0.46}
+  },
+  "schema": "data/03_network/action4_bb8_schema_v1.json",
+  "forbidden_after_freeze": [
+    "B8.12 learning-rate / epoch / loss-weight sweeps",
+    "box-EMA 0.4-0.9 sweeps as primary fix",
+    "claiming hard/spaced holdout as independent test"
+  ]
+}

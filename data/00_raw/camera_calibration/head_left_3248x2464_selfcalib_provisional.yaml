@@ -1,0 +1,21 @@
+%YAML:1.0
+---
+image_width: 3248
+image_height: 2464
+camera_model: pinhole
+camera_matrix: !!opencv-matrix
+   rows: 3
+   cols: 3
+   dt: d
+   data: [ 1323.53, 0., 1623.5, 0., 1323.53, 1231.5, 0., 0., 1. ]
+distortion_coefficients: !!opencv-matrix
+   rows: 1
+   cols: 5
+   dt: d
+   data: [ 0., 0., 0., 0., 0. ]
+source_video: data/00_raw/test_video/head_left_rgb_raw.mp4
+calibration_method: apriltag_36h11_multiview_provisional
+rms: 0.44
+status: provisional
+warning: "Post-hoc AprilTag self-calibration from existing test video. Not official factory calibration. Distortion fixed to 0 to match current PnP script assumptions. See STAGE-B7."
+fovx_deg_approx: 101.7

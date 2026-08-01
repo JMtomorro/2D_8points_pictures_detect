@@ -1,0 +1,22 @@
+{
+  "segment": "B9_indep_seg_A frames 1597-1999 stride2 max200",
+  "raw": {
+    "processed_frames": 200,
+    "meshes_drawn": 399,
+    "cross_per_inst": 3.536340852130326,
+    "collapse_per_inst": 0.37343358395989973,
+    "soft_face_applied": 0,
+    "peak_mean": 0.5601652375886912
+  },
+  "soft": {
+    "processed_frames": 200,
+    "meshes_drawn": 399,
+    "cross_per_inst": 2.7493734335839597,
+    "collapse_per_inst": 0.2957393483709273,
+    "soft_face_applied": 349,
+    "soft_face_tried": 399,
+    "peak_mean": 0.5601652375886912
+  },
+  "delta_cross": -0.7869674185463662,
+  "delta_collapse": -0.07769423558897243
+}

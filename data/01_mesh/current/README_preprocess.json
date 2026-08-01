@@ -1,0 +1,61 @@
+{
+  "source_mesh": "/home/shennanfeng/Desktop/3D-vision_project/data/01_mesh/candidates/action4_structured_reference/models/obj_000001.ply",
+  "source_bounds": [
+    [
+      -35.25,
+      -16.399999618530273,
+      -22.100000381469727
+    ],
+    [
+      35.25,
+      16.399999618530273,
+      22.100000381469727
+    ]
+  ],
+  "obj_id": 1,
+  "unit": "mm",
+  "output_dimensions_xyz_mm": [
+    70.5,
+    32.8,
+    44.2
+  ],
+  "requested_dimensions_xyz_mm": [
+    70.5,
+    32.8,
+    44.2
+  ],
+  "alignment": {
+    "method": "axis-map",
+    "axis_map_output_xyz_from_source": [
+      "x",
+      "y",
+      "z"
+    ],
+    "source_to_output_basis_columns": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "per_output_axis_scale": [
+    1.0,
+    1.0000000232603496,
+    0.9999999827389268
+  ],
+  "uniform_scale": false,
+  "watertight": true,
+  "winding_consistent": true,
+  "note": "Dimensions use the DJI specification 70.5 x 44.2 x 32.8 mm (L x W x H), represented here as X=70.5, Y=32.8, Z=44.2. Source: https://www.dji.com/osmo-action-4/specs"
+}

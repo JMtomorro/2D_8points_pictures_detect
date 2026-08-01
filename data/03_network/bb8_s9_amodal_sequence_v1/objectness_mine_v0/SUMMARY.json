@@ -1,0 +1,16 @@
+{
+  "purpose": "S9.1 objectness weak-label mine from H1 telemetry",
+  "telemetry": "data/05_test/stages/STAGE-B9_1_temporal_trial/S9_0_family_hyst/H1_hyst/FINAL_H1_hyst.jsonl",
+  "counts": {
+    "ABSENT": 120,
+    "PRESENT_PARTIAL": 120,
+    "PRESENT_CLEAR": 112
+  },
+  "proposed_before_stride": {
+    "PRESENT_CLEAR": 293,
+    "ABSENT": 178,
+    "PRESENT_PARTIAL": 359
+  },
+  "note": "WEAK labels only \u2014 human audit required before E1 train gate",
+  "contact": "data/03_network/bb8_s9_amodal_sequence_v1/objectness_mine_v0/CONTACT_objectness_mine.jpg"
+}

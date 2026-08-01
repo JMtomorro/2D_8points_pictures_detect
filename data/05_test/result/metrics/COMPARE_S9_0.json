@@ -1,0 +1,215 @@
+{
+  "purpose": "S9.0 family hysteresis vs T3.4 H0",
+  "baseline_T34_frozen_source_switch": 101.754,
+  "board": {
+    "H0_off": {
+      "cross_per_inst": 2.1935351882160394,
+      "collapse_per_inst": 0.07283142389525368,
+      "step_norm_p95": 0.2206420087735447,
+      "source_switch_per_100f": 101.75438596491227,
+      "face_switch_per_100f": 37.12280701754386,
+      "single_outlier_rate": 0.46699923254029163,
+      "held_rate": 0.0,
+      "meshes_drawn": 2444,
+      "family_hysteresis": "off",
+      "buckets": {
+        "open": {
+          "cross_per_inst": 2.080246913580247,
+          "collapse_per_inst": 0.018518518518518517,
+          "step_norm_p95": 0.17813753308967292,
+          "source_switch_per_100f": 71.11111111111111,
+          "face_switch_per_100f": 15.555555555555555,
+          "single_outlier_rate": 0.3413173652694611,
+          "held_rate": 0.0,
+          "meshes_drawn": 162
+        },
+        "button_A": {
+          "cross_per_inst": 2.1597222222222223,
+          "collapse_per_inst": 0.0625,
+          "step_norm_p95": 0.2768191943796208,
+          "source_switch_per_100f": 73.33333333333333,
+          "face_switch_per_100f": 39.166666666666664,
+          "single_outlier_rate": 0.2916666666666667,
+          "held_rate": 0.0,
+          "meshes_drawn": 144
+        },
+        "button_B": {
+          "cross_per_inst": 2.237762237762238,
+          "collapse_per_inst": 0.006993006993006993,
+          "step_norm_p95": 0.2215165051149095,
+          "source_switch_per_100f": 100.0,
+          "face_switch_per_100f": 34.666666666666664,
+          "single_outlier_rate": 0.5103448275862069,
+          "held_rate": 0.0,
+          "meshes_drawn": 143
+        },
+        "end": {
+          "cross_per_inst": 2.4016064257028114,
+          "collapse_per_inst": 0.1646586345381526,
+          "step_norm_p95": 0.23654639818169135,
+          "source_switch_per_100f": 103.33333333333333,
+          "face_switch_per_100f": 32.0,
+          "single_outlier_rate": 0.4416058394160584,
+          "held_rate": 0.0,
+          "meshes_drawn": 249
+        },
+        "clear_control": {
+          "cross_per_inst": 2.1674008810572687,
+          "collapse_per_inst": 0.06167400881057269,
+          "step_norm_p95": 0.17483155708006906,
+          "source_switch_per_100f": 107.5,
+          "face_switch_per_100f": 37.5,
+          "single_outlier_rate": 0.620253164556962,
+          "held_rate": 0.0,
+          "meshes_drawn": 227
+        }
+      }
+    },
+    "H1_hyst": {
+      "cross_per_inst": 2.202127659574468,
+      "collapse_per_inst": 0.07815057283142389,
+      "step_norm_p95": 0.21875809213945008,
+      "source_switch_per_100f": 56.8421052631579,
+      "face_switch_per_100f": 35.29824561403509,
+      "single_outlier_rate": 0.46853415195702225,
+      "held_rate": 0.0,
+      "meshes_drawn": 2444,
+      "family_hysteresis": "h1",
+      "buckets": {
+        "open": {
+          "cross_per_inst": 2.0555555555555554,
+          "collapse_per_inst": 0.012345679012345678,
+          "step_norm_p95": 0.17813753308967292,
+          "source_switch_per_100f": 26.666666666666668,
+          "face_switch_per_100f": 25.555555555555557,
+          "single_outlier_rate": 0.4311377245508982,
+          "held_rate": 0.0,
+          "meshes_drawn": 162
+        },
+        "button_A": {
+          "cross_per_inst": 2.1597222222222223,
+          "collapse_per_inst": 0.0625,
+          "step_norm_p95": 0.2768191943796208,
+          "source_switch_per_100f": 53.333333333333336,
+          "face_switch_per_100f": 33.333333333333336,
+          "single_outlier_rate": 0.30357142857142855,
+          "held_rate": 0.0,
+          "meshes_drawn": 144
+        },
+        "button_B": {
+          "cross_per_inst": 2.265734265734266,
+          "collapse_per_inst": 0.006993006993006993,
+          "step_norm_p95": 0.2215165051149095,
+          "source_switch_per_100f": 46.666666666666664,
+          "face_switch_per_100f": 38.666666666666664,
+          "single_outlier_rate": 0.496551724137931,
+          "held_rate": 0.0,
+          "meshes_drawn": 143
+        },
+        "end": {
+          "cross_per_inst": 2.4176706827309236,
+          "collapse_per_inst": 0.18072289156626506,
+          "step_norm_p95": 0.23638067926645268,
+          "source_switch_per_100f": 76.66666666666667,
+          "face_switch_per_100f": 30.666666666666668,
+          "single_outlier_rate": 0.4343065693430657,
+          "held_rate": 0.0,
+          "meshes_drawn": 249
+        },
+        "clear_control": {
+          "cross_per_inst": 2.198237885462555,
+          "collapse_per_inst": 0.05726872246696035,
+          "step_norm_p95": 0.17129686973201635,
+          "source_switch_per_100f": 44.166666666666664,
+          "face_switch_per_100f": 28.333333333333332,
+          "single_outlier_rate": 0.6118143459915611,
+          "held_rate": 0.0,
+          "meshes_drawn": 227
+        }
+      }
+    },
+    "H2_hyst": {
+      "cross_per_inst": 2.200900163666121,
+      "collapse_per_inst": 0.07815057283142389,
+      "step_norm_p95": 0.21875809213945008,
+      "source_switch_per_100f": 56.35087719298246,
+      "face_switch_per_100f": 34.94736842105263,
+      "single_outlier_rate": 0.46776669224865697,
+      "held_rate": 0.0,
+      "meshes_drawn": 2444,
+      "family_hysteresis": "h2",
+      "buckets": {
+        "open": {
+          "cross_per_inst": 2.0555555555555554,
+          "collapse_per_inst": 0.018518518518518517,
+          "step_norm_p95": 0.17813753308967292,
+          "source_switch_per_100f": 24.444444444444443,
+          "face_switch_per_100f": 24.444444444444443,
+          "single_outlier_rate": 0.41916167664670656,
+          "held_rate": 0.0,
+          "meshes_drawn": 162
+        },
+        "button_A": {
+          "cross_per_inst": 2.1597222222222223,
+          "collapse_per_inst": 0.0625,
+          "step_norm_p95": 0.2768191943796208,
+          "source_switch_per_100f": 53.333333333333336,
+          "face_switch_per_100f": 33.333333333333336,
+          "single_outlier_rate": 0.30357142857142855,
+          "held_rate": 0.0,
+          "meshes_drawn": 144
+        },
+        "button_B": {
+          "cross_per_inst": 2.265734265734266,
+          "collapse_per_inst": 0.006993006993006993,
+          "step_norm_p95": 0.2215165051149095,
+          "source_switch_per_100f": 46.666666666666664,
+          "face_switch_per_100f": 38.666666666666664,
+          "single_outlier_rate": 0.496551724137931,
+          "held_rate": 0.0,
+          "meshes_drawn": 143
+        },
+        "end": {
+          "cross_per_inst": 2.4176706827309236,
+          "collapse_per_inst": 0.18072289156626506,
+          "step_norm_p95": 0.23638067926645268,
+          "source_switch_per_100f": 76.66666666666667,
+          "face_switch_per_100f": 30.666666666666668,
+          "single_outlier_rate": 0.4343065693430657,
+          "held_rate": 0.0,
+          "meshes_drawn": 249
+        },
+        "clear_control": {
+          "cross_per_inst": 2.198237885462555,
+          "collapse_per_inst": 0.05726872246696035,
+          "step_norm_p95": 0.17129686973201635,
+          "source_switch_per_100f": 44.166666666666664,
+          "face_switch_per_100f": 28.333333333333332,
+          "single_outlier_rate": 0.6118143459915611,
+          "held_rate": 0.0,
+          "meshes_drawn": 227
+        }
+      }
+    }
+  },
+  "gates": {
+    "H1_hyst": {
+      "source_switch_le_60": true,
+      "step_le_0221": true,
+      "cross_le_223": true,
+      "collapse_le_080": true,
+      "vs_h0_step_not_worse_5pct": true,
+      "vs_h0_cross_not_worse_3pct": true,
+      "pass_numeric": true
+    },
+    "H2_hyst": {
+      "source_switch_le_60": true,
+      "step_le_0221": true,
+      "cross_le_223": true,
+      "collapse_le_080": true,
+      "vs_h0_step_not_worse_5pct": true,
+      "vs_h0_cross_not_worse_3pct": true,
+      "pass_numeric": true
+    }
+  }
+}

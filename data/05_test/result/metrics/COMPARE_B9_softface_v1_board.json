@@ -1,0 +1,82 @@
+{
+  "purpose": "soft-face near-term board; v1.4 promoted",
+  "rows": [
+    {
+      "name": "raw",
+      "cross": 3.963299418604651,
+      "collapse": 0.3946220930232558,
+      "step": 80.97943598457577,
+      "applied_ratio": 0,
+      "mean_disp": null
+    },
+    {
+      "name": "v1",
+      "cross": 2.9280523255813953,
+      "collapse": 0.23074127906976744,
+      "step": 76.39307396434198,
+      "applied_ratio": 0.8713662790697675,
+      "mean_disp": null,
+      "open_cross": 2.6779661016949152,
+      "open_collapse": 0.11299435028248588,
+      "open_disp": 25.184514239733595,
+      "open_applied": 161,
+      "note": "previous freeze"
+    },
+    {
+      "name": "v1.1",
+      "cross": 3.8459302325581395,
+      "collapse": 0.37609011627906974,
+      "step": 81.04310772171137,
+      "applied_ratio": 0.5236191860465116,
+      "mean_disp": 15.810700704680114,
+      "open_cross": 3.022598870056497,
+      "open_collapse": 0.1751412429378531,
+      "open_disp": 17.56548472401953,
+      "open_applied": 143
+    },
+    {
+      "name": "v1.2",
+      "cross": 3.7238372093023258,
+      "collapse": 0.35646802325581395,
+      "step": 80.97941744299163,
+      "applied_ratio": 0.6951308139534884,
+      "mean_disp": 19.23462670362943,
+      "open_cross": 2.9604519774011298,
+      "open_collapse": 0.15254237288135594,
+      "open_disp": 18.149204047261712,
+      "open_applied": 155
+    },
+    {
+      "name": "v1.3",
+      "cross": 3.175872093023256,
+      "collapse": 0.22710755813953487,
+      "step": 78.48595881770045,
+      "applied_ratio": 0.7053052325581395,
+      "mean_disp": 35.05396133599143,
+      "open_cross": 2.824858757062147,
+      "open_collapse": 0.11299435028248588,
+      "open_disp": 23.628772792331425,
+      "open_applied": 140
+    },
+    {
+      "name": "v1.4",
+      "cross": 2.956031976744186,
+      "collapse": 0.2056686046511628,
+      "step": 77.54542625169343,
+      "applied_ratio": 0.7325581395348837,
+      "mean_disp": 39.621096576643076,
+      "revert": 351,
+      "open_cross": 2.689265536723164,
+      "open_collapse": 0.11299435028248588,
+      "open_disp": 24.757499271361844,
+      "open_applied": 152
+    }
+  ],
+  "promote_v1.4": true,
+  "delivery": "v1.4",
+  "vs_v1": {
+    "cross_rel": 0.0095557210225862,
+    "collapse_rel": -0.1086614173228346
+  },
+  "decision_reason": "PROMOTE_v1.4: collapse -10.9% vs v1, cross +1.0% (within 5% near-gate); beats raw; open_disp slightly lower"
+}

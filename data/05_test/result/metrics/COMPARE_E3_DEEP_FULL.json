@@ -1,0 +1,45 @@
+{
+  "question": "best method now + full-video check",
+  "delivery_best": {
+    "name": "T3.4 + family-hysteresis H1",
+    "corner": "B8.12a heatmap",
+    "video": "data/05_test/result/video/VIEW_B9_1_T3.4_H1_full.mp4",
+    "full": {
+      "cross": 2.202,
+      "collapse": 0.078,
+      "step_norm_p95": 0.219,
+      "source_switch_per_100f": 56.8
+    }
+  },
+  "s9_network_best": {
+    "name": "E3_deep heatmap (not offset)",
+    "ckpt": "data/04_train/corner_s9_e3_deep/best.pt",
+    "val_vs_B812a": {
+      "B8_pck10": 0.487,
+      "E3_hm_pck10": 0.605,
+      "E3_off_pck10": 0.053
+    },
+    "full_video": "data/05_test/result/video/VIEW_S9_E3_deep_full_heatmap.mp4",
+    "full_metrics": {
+      "n": 2750,
+      "cross_per_inst": 3.0876363636363635,
+      "collapse_per_inst": 0.04872727272727273,
+      "step_mean": 235.19684445106236,
+      "step_p95": 931.4338078870758
+    },
+    "note": "no T3.4/H1 postprocess; raw network + causal prior only"
+  },
+  "full_compare_structure_gate": {
+    "E3_deep_hm": {
+      "cross": 3.088,
+      "collapse": 0.049,
+      "step_mean": 235.2
+    },
+    "H1_delivery": {
+      "cross": 2.202,
+      "collapse": 0.078,
+      "corner_step_mean": 35.2
+    },
+    "verdict": "E3_deep full 结构/连续性未打过 H1；不晋升。短段身份提升仍成立。"
+  }
+}

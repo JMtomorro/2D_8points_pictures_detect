@@ -1,0 +1,14 @@
+{
+  "n_all": 161,
+  "n_train": 142,
+  "n_val": 19,
+  "by_source": {
+    "amodal_v1": 48,
+    "real_corner": 113
+  },
+  "by_state": {
+    "PRESENT_CLEAR": 104,
+    "PRESENT_PARTIAL": 57
+  },
+  "note": "S9.3 unified manifest; E1 ABSENT top-up not blocking"
+}

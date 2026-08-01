@@ -1,0 +1,16 @@
+{
+  "purpose": "STAGE-B7 provisional head_left K from existing-video AprilTag self-calibration",
+  "status": "provisional",
+  "source_video": "data/00_raw/test_video/head_left_rgb_raw.mp4",
+  "resolution": [3248, 2464],
+  "method": "AprilTag 36H11 IDs 18/19 multi-view; cx/cy fixed to image center; fx=fy; D=0 for PnP script compatibility",
+  "K_old_placeholder": [[3045.0, 0.0, 1623.5], [0.0, 3080.0, 1231.5], [0.0, 0.0, 1.0]],
+  "K_selfcalib_provisional": [[1323.53, 0.0, 1623.5], [0.0, 1323.53, 1231.5], [0.0, 0.0, 1.0]],
+  "D": [0.0, 0.0, 0.0, 0.0, 0.0],
+  "rms_approx_px": 0.44,
+  "fovx_old_deg": 56.1,
+  "fovx_new_deg": 101.7,
+  "yaml": "data/00_raw/camera_calibration/head_left_3248x2464_selfcalib_provisional.yaml",
+  "doc": "md记录文档/process/STAGE-B7_相机内参问题与现有视频自标定.md",
+  "warning": "Not official calibration. Prefer vendor K/D when available. Do not claim metric 6D from this alone."
+}

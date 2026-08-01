@@ -1,0 +1,49 @@
+{
+  "schema_id": "action4_bb8_v1",
+  "version": 1,
+  "obj_id": 1,
+  "unit": "mm",
+  "mesh_bbox_source": "data/01_mesh/current/models/bbox_corners_mm.json",
+  "coordinate_convention": {
+    "x": "camera body left-right / length",
+    "y": "camera front-back / depth (front = -Y)",
+    "z": "camera bottom-top / height"
+  },
+  "size_mm": {
+    "x": 70.5,
+    "y": 32.8,
+    "z": 44.2
+  },
+  "corner_order": "0-3 lower-Z rectangle, 4-7 upper-Z; within each loop: (-X,-Y), (-X,+Y), (+X,+Y), (+X,-Y)",
+  "corners_3d_mm": [
+    [-35.25, -16.4, -22.1],
+    [-35.25, 16.4, -22.1],
+    [35.25, 16.4, -22.1],
+    [35.25, -16.4, -22.1],
+    [-35.25, -16.4, 22.1],
+    [-35.25, 16.4, 22.1],
+    [35.25, 16.4, 22.1],
+    [35.25, -16.4, 22.1]
+  ],
+  "edges": [
+    [0, 1], [1, 2], [2, 3], [3, 0],
+    [4, 5], [5, 6], [6, 7], [7, 4],
+    [0, 4], [1, 5], [2, 6], [3, 7]
+  ],
+  "faces": {
+    "z-": {"corners": [0, 1, 2, 3], "opposite": "z+", "map_to_opposite": [[0, 4], [1, 5], [2, 6], [3, 7]], "axis": "z", "sign": -1, "semantic": "bottom"},
+    "z+": {"corners": [4, 5, 6, 7], "opposite": "z-", "map_to_opposite": [[4, 0], [5, 1], [6, 2], [7, 3]], "axis": "z", "sign": 1, "semantic": "top"},
+    "x-": {"corners": [0, 1, 5, 4], "opposite": "x+", "map_to_opposite": [[0, 3], [1, 2], [5, 6], [4, 7]], "axis": "x", "sign": -1, "semantic": "left_side"},
+    "x+": {"corners": [3, 2, 6, 7], "opposite": "x-", "map_to_opposite": [[3, 0], [2, 1], [6, 5], [7, 4]], "axis": "x", "sign": 1, "semantic": "right_side_buttons"},
+    "y-": {"corners": [0, 3, 7, 4], "opposite": "y+", "map_to_opposite": [[0, 1], [3, 2], [7, 6], [4, 5]], "axis": "y", "sign": -1, "semantic": "front_lens"},
+    "y+": {"corners": [1, 2, 6, 5], "opposite": "y-", "map_to_opposite": [[1, 0], [2, 3], [6, 7], [5, 4]], "axis": "y", "sign": 1, "semantic": "back_screen"}
+  },
+  "legacy_permutation_from_v1": [0, 1, 2, 3, 4, 5, 6, 7],
+  "notes": [
+    "Identity is absolute channel order; do not re-sort by geometry.",
+    "All renderer/train/eval scripts must verify schema_id == action4_bb8_v1.",
+    "Human freeze draft (S9.1): action4_bb8_schema_v1_HUMAN.md — body AABB only; exclude case/strap/cable/lens bulge."
+  ],
+  "human_readme": "action4_bb8_schema_v1_HUMAN.md",
+  "bbox_definition": "action4_body_v1"
+}

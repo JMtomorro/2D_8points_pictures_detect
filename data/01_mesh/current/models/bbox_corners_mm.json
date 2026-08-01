@@ -1,0 +1,52 @@
+{
+  "obj_id": 1,
+  "unit": "mm",
+  "coordinate_convention": {
+    "x": "camera body left-right / length",
+    "y": "camera front-back / depth",
+    "z": "camera bottom-top / height"
+  },
+  "corner_order": "0-3 are the lower-Z rectangle and 4-7 are the upper-Z rectangle; within each loop: (-X,-Y), (-X,+Y), (+X,+Y), (+X,-Y)",
+  "corners": [
+    [
+      -35.25,
+      -16.4,
+      -22.1
+    ],
+    [
+      -35.25,
+      16.4,
+      -22.1
+    ],
+    [
+      35.25,
+      16.4,
+      -22.1
+    ],
+    [
+      35.25,
+      -16.4,
+      -22.1
+    ],
+    [
+      -35.25,
+      -16.4,
+      22.1
+    ],
+    [
+      -35.25,
+      16.4,
+      22.1
+    ],
+    [
+      35.25,
+      16.4,
+      22.1
+    ],
+    [
+      35.25,
+      -16.4,
+      22.1
+    ]
+  ]
+}

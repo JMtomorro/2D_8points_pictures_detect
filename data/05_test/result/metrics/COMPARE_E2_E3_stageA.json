@@ -1,0 +1,29 @@
+{
+  "E2_best": {
+    "score": 0.47368421052631576,
+    "epoch": 8,
+    "metrics": {
+      "epoch": 8,
+      "train_loss": 1116.945360640405,
+      "n": 152,
+      "hm_mean": 27.322014974136103,
+      "hm_pck10": 0.4605263157894737,
+      "off_mean": 74.77877685192384,
+      "off_pck10": 0.02631578947368421
+    }
+  },
+  "E3_best": {
+    "score": 0.4276315789473684,
+    "epoch": 8,
+    "metrics": {
+      "epoch": 8,
+      "train_loss": 1086.6791132537412,
+      "n": 152,
+      "hm_mean": 28.03183307184985,
+      "hm_pck10": 0.42105263157894735,
+      "off_mean": 84.2494548747414,
+      "off_pck10": 0.013157894736842105
+    }
+  },
+  "note": "Stage-A only; offset head still immature; architecture now matches plan \u00a79"
+}

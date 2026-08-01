@@ -1,0 +1,12 @@
+{
+  "purpose": "objectness_v1 after HUMAN schema sign-off",
+  "counts": {
+    "PRESENT_CLEAR": 86,
+    "PRESENT_PARTIAL": 85,
+    "ABSENT": 80
+  },
+  "n_total": 251,
+  "n_pending_audit": 140,
+  "n_seed_no_audit": 111,
+  "next": "python scripts/05_test/audit_objectness_crops.py --manifest .../manifest.jsonl"
+}

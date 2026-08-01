@@ -1,0 +1,30 @@
+{
+  "segment": "indepA 1597+",
+  "raw": {
+    "cross_per_inst": 3.536340852130326,
+    "collapse_per_inst": 0.37343358395989973,
+    "corner_step_mean": null,
+    "soft_face_applied": 0,
+    "meshes_drawn": 399
+  },
+  "soft_e0": {
+    "cross_per_inst": 2.6315789473684212,
+    "collapse_per_inst": 0.24310776942355888,
+    "corner_step_mean": 46.11718916709444,
+    "soft_face_applied": 372,
+    "meshes_drawn": 399
+  },
+  "soft_etemp065": {
+    "cross_per_inst": 2.726817042606516,
+    "collapse_per_inst": 0.22055137844611528,
+    "corner_step_mean": 44.65821594249648,
+    "soft_face_applied": 363,
+    "meshes_drawn": 399
+  },
+  "winner": "soft_e0",
+  "scores": {
+    "soft_e0": 3.5789663778864833,
+    "soft_etemp065": 3.6145019589237117,
+    "raw": 4.283208020050125
+  }
+}

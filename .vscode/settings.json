@@ -1,0 +1,7 @@
+{
+  "python.defaultInterpreterPath": "/home/shennanfeng/miniconda3/envs/hccepose/bin/python",
+  "python.terminal.activateEnvironment": true,
+  "terminal.integrated.env.linux": {
+    "YOLO_CONFIG_DIR": "${workspaceFolder}/data/05_test/_runtime/ultralytics"
+  }
+}

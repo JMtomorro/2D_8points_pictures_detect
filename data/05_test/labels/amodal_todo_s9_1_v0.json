@@ -1,0 +1,37 @@
+[
+  {
+    "sequence_id": "open_anchor",
+    "track_id": 0,
+    "object_state_hint": "PRESENT_CLEAR",
+    "frames": [0, 30, 60, 90, 120, 150],
+    "notes": "清晰身份锚；优先标满8点"
+  },
+  {
+    "sequence_id": "clear_control",
+    "track_id": 0,
+    "object_state_hint": "PRESENT_CLEAR",
+    "frames": [300, 360, 420, 480, 520],
+    "notes": "防修坏对照段"
+  },
+  {
+    "sequence_id": "button_A_partial",
+    "track_id": 0,
+    "object_state_hint": "PRESENT_PARTIAL",
+    "frames": [1139, 1180, 1220, 1260, 1300, 1340, 1370],
+    "notes": "手遮挡/桌布；锚帧前后各取清晰帧再补中间 amodal"
+  },
+  {
+    "sequence_id": "button_B_partial",
+    "track_id": 0,
+    "object_state_hint": "PRESENT_PARTIAL",
+    "frames": [1498, 1530, 1560, 1590, 1620, 1640],
+    "notes": "低位操作/矩阵乱"
+  },
+  {
+    "sequence_id": "end_reacquire",
+    "track_id": 0,
+    "object_state_hint": "PRESENT_PARTIAL",
+    "frames": [2550, 2600, 2650, 2700, 2750, 2800],
+    "notes": "出画与重捕获"
+  }
+]

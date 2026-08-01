@@ -1,0 +1,11 @@
+{
+  "purpose": "objectness_v1 HUMAN audited \u2014 ready for E1",
+  "n": 251,
+  "counts": {
+    "PRESENT_CLEAR": 166,
+    "PRESENT_PARTIAL": 67,
+    "ABSENT": 18
+  },
+  "pending": 0,
+  "warning": "ABSENT only 18 \u2014 class imbalance; use balanced sampler; gate may be noisy"
+}

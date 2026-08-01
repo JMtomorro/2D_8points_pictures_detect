@@ -1,0 +1,25 @@
+{
+  "n_todo": 30,
+  "n_labeled": 27,
+  "n_skipped_no_camera": 3,
+  "skipped": [
+    "button_A_partial_f001139_t0.jpg",
+    "button_A_partial_f001180_t0.jpg",
+    "button_A_partial_f001260_t0.jpg"
+  ],
+  "states": {
+    "PRESENT_CLEAR": 11,
+    "PRESENT_PARTIAL": 16
+  },
+  "seqs": {
+    "open_anchor": 6,
+    "clear_control": 5,
+    "button_A_partial": 4,
+    "button_B_partial": 6,
+    "end_reacquire": 6
+  },
+  "train_n": 19,
+  "val_n": 8,
+  "note": "vis/sup all-1 common on first pass; refine later if occlusions unmarked",
+  "schema": "action4_bb8_v1 SIGNED"
+}

@@ -1,0 +1,2654 @@
+{
+  "frame_001334_full_det0.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_001334_full_det0.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        NaN,
+        NaN
+      ],
+      [
+        80.0,
+        242.0
+      ],
+      [
+        88.0,
+        128.8
+      ],
+      [
+        68.4,
+        51.6
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        191.6,
+        221.2
+      ],
+      [
+        224.0,
+        114.8
+      ],
+      [
+        198.4,
+        32.4
+      ]
+    ],
+    "visib": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_000736_full_det0.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_000736_full_det0.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        NaN,
+        NaN
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        111.6,
+        200.0
+      ],
+      [
+        136.4,
+        116.4
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        180.0,
+        216.0
+      ],
+      [
+        204.4,
+        131.6
+      ]
+    ],
+    "visib": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_001104_full_det1.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_001104_full_det1.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        195.2,
+        119.6
+      ],
+      [
+        191.6,
+        203.2
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        156.4,
+        74.4
+      ],
+      [
+        56.4,
+        104.4
+      ],
+      [
+        55.2,
+        186.0
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        50.0,
+        71.2
+      ]
+    ],
+    "visib": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_000414_full_det1.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_000414_full_det1.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        NaN,
+        NaN
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        106.4,
+        218.0
+      ],
+      [
+        120.4,
+        130.8
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        184.0,
+        198.8
+      ],
+      [
+        205.2,
+        115.2
+      ]
+    ],
+    "visib": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_001334_full_det1.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_001334_full_det1.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        228.8,
+        69.2
+      ],
+      [
+        224.0,
+        150.0
+      ],
+      [
+        131.2,
+        207.6
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        89.6,
+        38.8
+      ],
+      [
+        97.6,
+        122.4
+      ],
+      [
+        21.2,
+        178.0
+      ],
+      [
+        18.4,
+        92.4
+      ]
+    ],
+    "visib": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_000368_full_det1.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_000368_full_det1.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        208.8,
+        88.4
+      ],
+      [
+        207.2,
+        191.2
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        62.4,
+        72.8
+      ],
+      [
+        62.0,
+        172.4
+      ],
+      [
+        25.2,
+        153.6
+      ],
+      [
+        28.0,
+        68.8
+      ]
+    ],
+    "visib": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_000644_full_det0.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_000644_full_det0.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        138.4,
+        121.2
+      ],
+      [
+        156.4,
+        216.8
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        211.2,
+        65.2
+      ],
+      [
+        24.0,
+        120.4
+      ],
+      [
+        41.2,
+        209.6
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        102.4,
+        60.4
+      ]
+    ],
+    "visib": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_000414_full_det0.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_000414_full_det0.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        195.2,
+        96.0
+      ],
+      [
+        202.0,
+        190.0
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        140.0,
+        79.2
+      ],
+      [
+        66.0,
+        94.0
+      ],
+      [
+        68.0,
+        184.0
+      ],
+      [
+        43.2,
+        133.2
+      ],
+      [
+        44.0,
+        80.4
+      ]
+    ],
+    "visib": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_001150_full_det1.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_001150_full_det1.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        188.8,
+        100.0
+      ],
+      [
+        174.4,
+        194.4
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        46.4,
+        71.6
+      ],
+      [
+        34.0,
+        159.2
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        NaN,
+        NaN
+      ]
+    ],
+    "visib": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_000460_full_det0.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_000460_full_det0.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        182.0,
+        114.4
+      ],
+      [
+        197.2,
+        202.4
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        157.2,
+        52.4
+      ],
+      [
+        42.4,
+        104.4
+      ],
+      [
+        49.6,
+        195.2
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        44.4,
+        54.4
+      ]
+    ],
+    "visib": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_000598_full_det0.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_000598_full_det0.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        165.6,
+        122.8
+      ],
+      [
+        181.6,
+        211.6
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        174.0,
+        56.0
+      ],
+      [
+        36.8,
+        123.6
+      ],
+      [
+        52.8,
+        206.4
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        63.6,
+        48.0
+      ]
+    ],
+    "visib": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_000552_full_det1.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_000552_full_det1.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        220.0,
+        87.2
+      ],
+      [
+        224.8,
+        136.4
+      ],
+      [
+        93.6,
+        206.4
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        144.0,
+        45.2
+      ],
+      [
+        144.4,
+        111.6
+      ],
+      [
+        29.6,
+        170.4
+      ],
+      [
+        30.0,
+        100.4
+      ]
+    ],
+    "visib": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_000874_full_det0.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_000874_full_det0.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        NaN,
+        NaN
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        105.2,
+        212.0
+      ],
+      [
+        104.8,
+        114.4
+      ],
+      [
+        92.8,
+        56.8
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        214.4,
+        196.0
+      ],
+      [
+        217.6,
+        105.6
+      ]
+    ],
+    "visib": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_001012_full_det0.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_001012_full_det0.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        NaN,
+        NaN
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        111.2,
+        225.6
+      ],
+      [
+        131.6,
+        132.0
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        185.6,
+        198.4
+      ],
+      [
+        206.8,
+        109.2
+      ]
+    ],
+    "visib": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_000276_full_det0.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_000276_full_det0.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        NaN,
+        NaN
+      ],
+      [
+        5.6,
+        195.2
+      ],
+      [
+        139.2,
+        170.0
+      ],
+      [
+        142.0,
+        90.8
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        96.4,
+        205.6
+      ],
+      [
+        211.6,
+        181.6
+      ],
+      [
+        214.0,
+        101.2
+      ]
+    ],
+    "visib": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_001380_full_det0.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_001380_full_det0.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        193.2,
+        85.6
+      ],
+      [
+        194.8,
+        167.2
+      ],
+      [
+        145.6,
+        185.6
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        77.2,
+        79.6
+      ],
+      [
+        87.2,
+        156.4
+      ],
+      [
+        49.2,
+        172.4
+      ],
+      [
+        41.6,
+        106.4
+      ]
+    ],
+    "visib": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_001288_full_det0.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_001288_full_det0.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        176.8,
+        84.0
+      ],
+      [
+        186.8,
+        179.6
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        38.0,
+        83.2
+      ],
+      [
+        42.0,
+        172.0
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        NaN,
+        NaN
+      ]
+    ],
+    "visib": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_000230_full_det0.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_000230_full_det0.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        NaN,
+        NaN
+      ],
+      [
+        32.4,
+        180.4
+      ],
+      [
+        153.2,
+        167.6
+      ],
+      [
+        146.4,
+        92.0
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        222.8,
+        170.0
+      ],
+      [
+        220.4,
+        95.6
+      ]
+    ],
+    "visib": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_000920_full_det1.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_000920_full_det1.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        NaN,
+        NaN
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        111.2,
+        208.0
+      ],
+      [
+        118.0,
+        106.8
+      ],
+      [
+        91.6,
+        53.2
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        206.0,
+        194.0
+      ],
+      [
+        217.2,
+        108.4
+      ]
+    ],
+    "visib": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_000782_full_det0.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_000782_full_det0.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        NaN,
+        NaN
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        111.6,
+        195.6
+      ],
+      [
+        115.2,
+        100.4
+      ],
+      [
+        108.8,
+        68.4
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        214.0,
+        181.6
+      ],
+      [
+        216.0,
+        93.2
+      ]
+    ],
+    "visib": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_000506_full_det0.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_000506_full_det0.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        36.0,
+        78.0
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        110.0,
+        187.6
+      ],
+      [
+        110.8,
+        97.6
+      ],
+      [
+        121.2,
+        70.4
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        222.0,
+        174.4
+      ],
+      [
+        222.0,
+        95.2
+      ]
+    ],
+    "visib": [
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_000046_full_det1.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_000046_full_det1.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        NaN,
+        NaN
+      ],
+      [
+        203.2,
+        199.2
+      ],
+      [
+        25.2,
+        179.6
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        217.2,
+        74.0
+      ],
+      [
+        232.0,
+        108.0
+      ],
+      [
+        24.8,
+        105.6
+      ],
+      [
+        30.8,
+        68.8
+      ]
+    ],
+    "visib": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_000092_full_det0.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_000092_full_det0.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        NaN,
+        NaN
+      ],
+      [
+        203.2,
+        198.0
+      ],
+      [
+        21.6,
+        176.8
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        216.0,
+        71.2
+      ],
+      [
+        232.4,
+        109.6
+      ],
+      [
+        21.2,
+        100.0
+      ],
+      [
+        28.8,
+        63.2
+      ]
+    ],
+    "visib": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_000000_full_det0.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_000000_full_det0.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        NaN,
+        NaN
+      ],
+      [
+        205.2,
+        198.0
+      ],
+      [
+        22.8,
+        179.2
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        215.2,
+        71.6
+      ],
+      [
+        234.8,
+        106.8
+      ],
+      [
+        22.0,
+        97.6
+      ],
+      [
+        28.0,
+        65.2
+      ]
+    ],
+    "visib": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_000092_full_det1.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_000092_full_det1.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        NaN,
+        NaN
+      ],
+      [
+        182.8,
+        224.0
+      ],
+      [
+        18.8,
+        172.4
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        213.6,
+        104.8
+      ],
+      [
+        234.8,
+        136.4
+      ],
+      [
+        60.4,
+        72.0
+      ],
+      [
+        54.4,
+        46.4
+      ]
+    ],
+    "visib": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_000046_full_det0.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_000046_full_det0.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        NaN,
+        NaN
+      ],
+      [
+        189.6,
+        218.4
+      ],
+      [
+        15.2,
+        172.8
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        214.0,
+        100.0
+      ],
+      [
+        235.2,
+        132.4
+      ],
+      [
+        56.0,
+        71.2
+      ],
+      [
+        48.8,
+        45.2
+      ]
+    ],
+    "visib": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_000000_full_det1.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_000000_full_det1.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        NaN,
+        NaN
+      ],
+      [
+        194.0,
+        214.8
+      ],
+      [
+        20.4,
+        171.6
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        217.2,
+        92.8
+      ],
+      [
+        236.8,
+        121.6
+      ],
+      [
+        52.8,
+        64.0
+      ],
+      [
+        47.6,
+        36.4
+      ]
+    ],
+    "visib": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_000184_full_det1.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_000184_full_det1.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        30.8,
+        130.8
+      ],
+      [
+        38.8,
+        192.4
+      ],
+      [
+        159.2,
+        132.0
+      ],
+      [
+        151.6,
+        72.4
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        115.6,
+        202.4
+      ],
+      [
+        228.8,
+        148.8
+      ],
+      [
+        216.0,
+        87.6
+      ]
+    ],
+    "visib": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_000598_full_det1.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_000598_full_det1.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        22.0,
+        104.0
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        103.6,
+        204.8
+      ],
+      [
+        95.6,
+        113.2
+      ],
+      [
+        108.8,
+        87.6
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        217.2,
+        186.8
+      ],
+      [
+        210.8,
+        99.2
+      ]
+    ],
+    "visib": [
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_001058_full_det0.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_001058_full_det0.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        134.8,
+        152.0
+      ],
+      [
+        162.4,
+        220.8
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        196.4,
+        47.6
+      ],
+      [
+        40.0,
+        139.2
+      ],
+      [
+        63.2,
+        206.0
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        104.4,
+        33.2
+      ]
+    ],
+    "visib": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_000552_full_det0.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_000552_full_det0.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        NaN,
+        NaN
+      ],
+      [
+        72.8,
+        222.4
+      ],
+      [
+        90.8,
+        156.0
+      ],
+      [
+        77.2,
+        67.2
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        196.8,
+        212.8
+      ],
+      [
+        230.0,
+        145.2
+      ],
+      [
+        216.4,
+        50.4
+      ]
+    ],
+    "visib": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_000966_full_det1.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_000966_full_det1.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        154.4,
+        135.2
+      ],
+      [
+        170.8,
+        209.2
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        197.2,
+        59.6
+      ],
+      [
+        36.8,
+        127.6
+      ],
+      [
+        54.0,
+        203.2
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        86.8,
+        49.2
+      ]
+    ],
+    "visib": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_000460_full_det1.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_000460_full_det1.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        22.8,
+        79.6
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        101.6,
+        186.8
+      ],
+      [
+        106.8,
+        92.4
+      ],
+      [
+        102.4,
+        71.6
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        221.6,
+        176.8
+      ],
+      [
+        216.4,
+        87.6
+      ]
+    ],
+    "visib": [
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_000368_full_det0.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_000368_full_det0.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        26.4,
+        87.2
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        118.8,
+        200.4
+      ],
+      [
+        119.6,
+        113.2
+      ],
+      [
+        115.6,
+        74.0
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        225.2,
+        179.2
+      ],
+      [
+        221.2,
+        100.8
+      ]
+    ],
+    "visib": [
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_000506_full_det1.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_000506_full_det1.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        146.8,
+        134.4
+      ],
+      [
+        178.4,
+        213.2
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        189.2,
+        44.4
+      ],
+      [
+        44.8,
+        140.0
+      ],
+      [
+        72.8,
+        210.8
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        88.4,
+        41.6
+      ]
+    ],
+    "visib": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_000644_full_det1.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_000644_full_det1.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        NaN,
+        NaN
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        127.2,
+        198.4
+      ],
+      [
+        122.0,
+        104.4
+      ],
+      [
+        103.6,
+        74.0
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        230.4,
+        174.8
+      ],
+      [
+        222.0,
+        96.0
+      ]
+    ],
+    "visib": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_001426_full_det0.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_001426_full_det0.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        195.6,
+        70.4
+      ],
+      [
+        193.6,
+        144.0
+      ],
+      [
+        170.4,
+        194.8
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        45.6,
+        55.6
+      ],
+      [
+        55.2,
+        143.2
+      ],
+      [
+        30.4,
+        184.0
+      ],
+      [
+        156.4,
+        138.8
+      ]
+    ],
+    "visib": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_001288_full_det1.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_001288_full_det1.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        44.0,
+        105.6
+      ],
+      [
+        52.0,
+        176.0
+      ],
+      [
+        134.8,
+        157.6
+      ],
+      [
+        123.2,
+        75.6
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        139.6,
+        174.0
+      ],
+      [
+        230.0,
+        156.4
+      ],
+      [
+        220.0,
+        72.8
+      ]
+    ],
+    "visib": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_000736_full_det1.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_000736_full_det1.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        131.6,
+        104.8
+      ],
+      [
+        134.4,
+        174.4
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        202.4,
+        87.6
+      ],
+      [
+        42.4,
+        93.2
+      ],
+      [
+        52.4,
+        164.0
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        111.6,
+        76.0
+      ]
+    ],
+    "visib": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_000828_full_det0.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_000828_full_det0.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        NaN,
+        NaN
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        105.6,
+        214.0
+      ],
+      [
+        105.6,
+        114.4
+      ],
+      [
+        96.4,
+        61.2
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        211.2,
+        197.6
+      ],
+      [
+        218.8,
+        111.2
+      ]
+    ],
+    "visib": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_000276_full_det1.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_000276_full_det1.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        181.6,
+        70.4
+      ],
+      [
+        173.2,
+        148.4
+      ],
+      [
+        170.4,
+        199.2
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        48.4,
+        40.4
+      ],
+      [
+        34.0,
+        116.0
+      ],
+      [
+        47.2,
+        176.0
+      ],
+      [
+        NaN,
+        NaN
+      ]
+    ],
+    "visib": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_000690_full_det1.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_000690_full_det1.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        NaN,
+        NaN
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        130.8,
+        198.0
+      ],
+      [
+        130.0,
+        101.6
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        226.4,
+        181.2
+      ],
+      [
+        225.2,
+        85.2
+      ]
+    ],
+    "visib": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_000184_full_det0.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_000184_full_det0.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        147.2,
+        91.2
+      ],
+      [
+        148.0,
+        164.4
+      ],
+      [
+        212.4,
+        193.6
+      ],
+      [
+        220.0,
+        115.6
+      ],
+      [
+        43.2,
+        85.2
+      ],
+      [
+        36.0,
+        156.8
+      ],
+      [
+        98.8,
+        178.8
+      ],
+      [
+        NaN,
+        NaN
+      ]
+    ],
+    "visib": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_001058_full_det1.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_001058_full_det1.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        30.4,
+        85.6
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        103.2,
+        186.0
+      ],
+      [
+        97.2,
+        95.2
+      ],
+      [
+        99.6,
+        82.0
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        218.0,
+        172.0
+      ],
+      [
+        213.6,
+        89.2
+      ]
+    ],
+    "visib": [
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_001104_full_det0.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_001104_full_det0.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        24.4,
+        79.6
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        102.4,
+        185.6
+      ],
+      [
+        102.4,
+        96.8
+      ],
+      [
+        103.2,
+        73.6
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        214.0,
+        171.2
+      ],
+      [
+        209.6,
+        76.8
+      ]
+    ],
+    "visib": [
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_001242_full_det0.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_001242_full_det0.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        59.6,
+        94.8
+      ],
+      [
+        69.6,
+        172.8
+      ],
+      [
+        150.4,
+        162.4
+      ],
+      [
+        142.4,
+        74.0
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        228.4,
+        163.6
+      ],
+      [
+        228.8,
+        75.6
+      ]
+    ],
+    "visib": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_001380_full_det1.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_001380_full_det1.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        10.8,
+        88.8
+      ],
+      [
+        19.2,
+        181.6
+      ],
+      [
+        105.6,
+        167.6
+      ],
+      [
+        96.4,
+        56.4
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        236.4,
+        164.4
+      ],
+      [
+        225.6,
+        63.2
+      ]
+    ],
+    "visib": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_000322_full_det0.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_000322_full_det0.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        106.8,
+        130.8
+      ],
+      [
+        143.2,
+        209.2
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        26.4,
+        146.8
+      ],
+      [
+        67.6,
+        221.2
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        NaN,
+        NaN
+      ]
+    ],
+    "visib": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_000690_full_det0.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_000690_full_det0.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        123.6,
+        105.2
+      ],
+      [
+        137.6,
+        194.8
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        32.0,
+        124.4
+      ],
+      [
+        56.4,
+        201.2
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        NaN,
+        NaN
+      ]
+    ],
+    "visib": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_001196_full_det0.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_001196_full_det0.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        105.6,
+        120.0
+      ],
+      [
+        138.4,
+        223.6
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        21.6,
+        129.2
+      ],
+      [
+        42.4,
+        219.6
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        112.4,
+        46.8
+      ]
+    ],
+    "visib": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "source": "manual_corners_spaced"
+  },
+  "frame_000230_full_det1.jpg": {
+    "crop_image": "data/05_test/real_corner_indep_spaced_crops/frame_000230_full_det1.jpg",
+    "size": [
+      256,
+      256
+    ],
+    "corners_2d_crop": [
+      [
+        131.2,
+        88.8
+      ],
+      [
+        142.0,
+        160.8
+      ],
+      [
+        219.2,
+        147.2
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        37.2,
+        106.4
+      ],
+      [
+        46.4,
+        175.2
+      ],
+      [
+        NaN,
+        NaN
+      ],
+      [
+        NaN,
+        NaN
+      ]
+    ],
+    "visib": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "source": "manual_corners_spaced"
+  }
+}

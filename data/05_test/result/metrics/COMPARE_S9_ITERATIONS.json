@@ -1,0 +1,139 @@
+{
+  "title": "S9 方案迭代指标对照（含加厚+专训 · 2026-08-01）",
+  "note": "身份=val PCK；结构=button_A短视频 cross/collapse。T3.4/H1=全视频后处理线。",
+  "A_postprocess_full_video": {
+    "T3.4_ref": {
+      "cross": 2.194,
+      "collapse": 0.073,
+      "source_switch_per_100f": 101.8
+    },
+    "T3.4_H1": {
+      "cross": 2.202,
+      "collapse": 0.078,
+      "source_switch_per_100f": 56.8,
+      "status": "当前晋升冻结"
+    }
+  },
+  "B_val_identity": {
+    "E2_stageA": {
+      "hm_mean": 27.32,
+      "hm_pck10": 0.461,
+      "off_mean": 74.78,
+      "off_pck10": 0.026,
+      "epoch": 8
+    },
+    "E2_stageB": {
+      "hm_mean": 21.27,
+      "hm_pck10": 0.513,
+      "off_mean": 65.33,
+      "off_pck10": 0.033,
+      "epoch": 12
+    },
+    "E2_offfocus": {
+      "hm_mean": 17.57,
+      "hm_pck10": 0.566,
+      "off_mean": 78.49,
+      "off_pck10": 0.039,
+      "epoch": 12
+    },
+    "E3_stageA": {
+      "hm_mean": 28.03,
+      "hm_pck10": 0.421,
+      "off_mean": 84.25,
+      "off_pck10": 0.013,
+      "epoch": 8
+    },
+    "E3_stageB": {
+      "hm_mean": 32.7,
+      "hm_pck10": 0.401,
+      "off_mean": 75.65,
+      "off_pck10": 0.02,
+      "epoch": 8
+    },
+    "E3_thick_offfocus": {
+      "hm_mean": 19.55,
+      "hm_pck10": 0.526,
+      "off_mean": 63.13,
+      "off_pck10": 0.039,
+      "epoch": 16
+    }
+  },
+  "C_button_A_short": {
+    "E2_stageB": {
+      "hm_cross": 5.906,
+      "hm_collapse": 7.094,
+      "off_cross": 7.996,
+      "off_collapse": 0.004,
+      "off_step_mean": "EXPLODE",
+      "T34_cross": 2.16,
+      "T34_collapse": 0.062
+    },
+    "E3_stageB": {
+      "hm_cross": 3.571,
+      "hm_collapse": 0.121,
+      "off_cross": 3.866,
+      "off_collapse": 0.661,
+      "off_step_mean": 374.5,
+      "T34_cross": 2.16,
+      "T34_collapse": 0.062
+    },
+    "E2_offfocus": {
+      "hm_cross": 0.277,
+      "hm_collapse": 12.433,
+      "off_cross": 2.996,
+      "off_collapse": 4.978,
+      "off_step_mean": 330.5,
+      "T34_cross": 2.16,
+      "T34_collapse": 0.062
+    },
+    "E3_thick_offfocus": {
+      "hm_cross": 2.996,
+      "hm_collapse": 0.04,
+      "off_cross": 2.451,
+      "off_collapse": 0.08,
+      "off_step_mean": 348.3,
+      "T34_cross": 2.16,
+      "T34_collapse": 0.062
+    }
+  },
+  "D_prior_coverage": {
+    "train": {
+      "n": 142,
+      "with_seq_prior": 142,
+      "amodal_mapped": 23,
+      "real_crop_seq": 103,
+      "synth_motion": 16
+    },
+    "val": {
+      "n": 19,
+      "with_seq_prior": 17,
+      "amodal_mapped": 17,
+      "real_crop_seq": 0,
+      "synth_motion": 0
+    },
+    "sequences_amodal": {
+      "open_anchor": 6,
+      "clear_control": 5,
+      "button_A_partial": 4,
+      "button_B_partial": 6,
+      "end_reacquire": 6,
+      "button_A_dense": 9,
+      "button_B_dense": 7,
+      "open_dense": 5
+    },
+    "outputs": [
+      "data/03_network/bb8_s9_amodal_sequence_v1/s9_3_manifest/train_with_seq_prior.jsonl",
+      "data/03_network/bb8_s9_amodal_sequence_v1/s9_3_manifest/val_with_seq_prior.jsonl"
+    ],
+    "note": "val excludes synth_motion; train uses amodal+real+synth to thicken prior path"
+  },
+  "verdict": {
+    "prior_thickened": "23/142 → 142/142 train (amodal23+real103+synth16)",
+    "offset_no_longer_explodes": true,
+    "best_video_offset_so_far": "E3_thick_offfocus off_cross=2.45 collapse=0.08 (T34=2.16/0.06)",
+    "best_val_hm": "E2_offfocus hm_pck10=0.566",
+    "offset_val_still_weak": true,
+    "promote": false,
+    "note": "加厚让 E3 val/视频都明显回升；offset 有界后不再爆炸并逼近 T34 结构，但 step 与 val off_pck 仍未过闸"
+  }
+}

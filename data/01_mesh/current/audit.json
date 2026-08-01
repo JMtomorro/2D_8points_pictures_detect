@@ -1,0 +1,426 @@
+{
+  "official_dimensions_source": "https://www.dji.com/osmo-action-4/specs",
+  "official_dimensions_lwh_mm": [
+    70.5,
+    44.2,
+    32.8
+  ],
+  "product_photos": {
+    "path": "data/00_raw/photos_reconstruction/DJI_Action_4_real",
+    "count": 10,
+    "duplicate_count": 0,
+    "images": [
+      {
+        "path": "data/00_raw/photos_reconstruction/DJI_Action_4_real/view_01_front.png",
+        "readable": true,
+        "width": 1024,
+        "height": 576,
+        "megapixels": 0.59,
+        "brightness_mean": 173.507,
+        "sharpness_laplacian_var": 270.78,
+        "sha256": "49041e8ca7b39489a3d817eab03ffa8422de4c9104d556848ab1deea5d1eeedc"
+      },
+      {
+        "path": "data/00_raw/photos_reconstruction/DJI_Action_4_real/view_02_front_left.png",
+        "readable": true,
+        "width": 1024,
+        "height": 576,
+        "megapixels": 0.59,
+        "brightness_mean": 173.124,
+        "sharpness_laplacian_var": 276.719,
+        "sha256": "b84beee6f619414cc4525866448f2f7507bbfa62a970865c414d0d0418127687"
+      },
+      {
+        "path": "data/00_raw/photos_reconstruction/DJI_Action_4_real/view_03_left.png",
+        "readable": true,
+        "width": 1024,
+        "height": 576,
+        "megapixels": 0.59,
+        "brightness_mean": 208.196,
+        "sharpness_laplacian_var": 109.623,
+        "sha256": "21f6776d113ae5b90af4cf3491904a0aaf4f8263a33d5732decb18ce514bc485"
+      },
+      {
+        "path": "data/00_raw/photos_reconstruction/DJI_Action_4_real/view_04_back_right.png",
+        "readable": true,
+        "width": 1024,
+        "height": 576,
+        "megapixels": 0.59,
+        "brightness_mean": 187.756,
+        "sharpness_laplacian_var": 358.915,
+        "sha256": "a56d091371103b685c69b1638b2795ef1d190c9ae9a5c06aa861dbb8c98c3ed5"
+      },
+      {
+        "path": "data/00_raw/photos_reconstruction/DJI_Action_4_real/view_05_back.png",
+        "readable": true,
+        "width": 1024,
+        "height": 576,
+        "megapixels": 0.59,
+        "brightness_mean": 188.782,
+        "sharpness_laplacian_var": 467.206,
+        "sha256": "af468880e89b556af88b4d361083a29e9162de2017fd1c68694d923a3b0da76b"
+      },
+      {
+        "path": "data/00_raw/photos_reconstruction/DJI_Action_4_real/view_06_back_left.png",
+        "readable": true,
+        "width": 1024,
+        "height": 576,
+        "megapixels": 0.59,
+        "brightness_mean": 182.683,
+        "sharpness_laplacian_var": 342.539,
+        "sha256": "b046acd20622ba905208c14295bb2a13ac25f7cd22eca6d9c60051f50ad1a2b3"
+      },
+      {
+        "path": "data/00_raw/photos_reconstruction/DJI_Action_4_real/view_07_right.png",
+        "readable": true,
+        "width": 1024,
+        "height": 576,
+        "megapixels": 0.59,
+        "brightness_mean": 205.633,
+        "sharpness_laplacian_var": 54.136,
+        "sha256": "0f4950ddbd44a153710a720d4ce999735e2ce041b94a6963c2a69ff7e7cd6a1c"
+      },
+      {
+        "path": "data/00_raw/photos_reconstruction/DJI_Action_4_real/view_08_front_right.png",
+        "readable": true,
+        "width": 1024,
+        "height": 576,
+        "megapixels": 0.59,
+        "brightness_mean": 177.856,
+        "sharpness_laplacian_var": 259.93,
+        "sha256": "4e1f6a73911f51a3304a46f9390afa05d7f135bf7fdd69d4e3debb2b8d5f7c43"
+      },
+      {
+        "path": "data/00_raw/photos_reconstruction/DJI_Action_4_real/view_09_top_front_left.png",
+        "readable": true,
+        "width": 1024,
+        "height": 576,
+        "megapixels": 0.59,
+        "brightness_mean": 191.497,
+        "sharpness_laplacian_var": 207.429,
+        "sha256": "cc93cd50b9c86ce47680def2b6a95c79847928e14edbf4067462f3a762bec3e7"
+      },
+      {
+        "path": "data/00_raw/photos_reconstruction/DJI_Action_4_real/view_10_front_right_bottom.png",
+        "readable": true,
+        "width": 1024,
+        "height": 576,
+        "megapixels": 0.59,
+        "brightness_mean": 193.928,
+        "sharpness_laplacian_var": 218.597,
+        "sha256": "0d30c1b58f38db5825705bb735ca9fa842adb5fdea14c5089cdd9b566be95dfe"
+      }
+    ]
+  },
+  "handheld_photos": {
+    "path": "data/00_raw/photos_handheld",
+    "count": 23,
+    "duplicate_count": 0,
+    "images": [
+      {
+        "path": "data/00_raw/photos_handheld/view_01.png",
+        "readable": true,
+        "width": 501,
+        "height": 298,
+        "megapixels": 0.149,
+        "brightness_mean": 128.273,
+        "sharpness_laplacian_var": 617.39,
+        "sha256": "c95ded93de605287903632a0267131884d24e2f769da193b45c2b4af40efc8cc"
+      },
+      {
+        "path": "data/00_raw/photos_handheld/view_02.png",
+        "readable": true,
+        "width": 510,
+        "height": 341,
+        "megapixels": 0.174,
+        "brightness_mean": 136.745,
+        "sharpness_laplacian_var": 67.259,
+        "sha256": "7b18987aa36d0ecda5659cd659f5ecc68fedaacbc45f96c5fedf8bd6159513fb"
+      },
+      {
+        "path": "data/00_raw/photos_handheld/view_03.png",
+        "readable": true,
+        "width": 441,
+        "height": 389,
+        "megapixels": 0.172,
+        "brightness_mean": 124.24,
+        "sharpness_laplacian_var": 644.439,
+        "sha256": "eb7b133e121a81bd76be65fe46235645caa16fa23b7154d1f6b7236f5dc1bd95"
+      },
+      {
+        "path": "data/00_raw/photos_handheld/view_04.png",
+        "readable": true,
+        "width": 551,
+        "height": 363,
+        "megapixels": 0.2,
+        "brightness_mean": 138.657,
+        "sharpness_laplacian_var": 289.927,
+        "sha256": "8ba37f46c4e35ec761890f6cd6278d8791cb1d0aed1cd8e65e109f0123743bbb"
+      },
+      {
+        "path": "data/00_raw/photos_handheld/view_05.png",
+        "readable": true,
+        "width": 443,
+        "height": 432,
+        "megapixels": 0.191,
+        "brightness_mean": 127.502,
+        "sharpness_laplacian_var": 486.833,
+        "sha256": "e4daf60f8b328fe5e9d90e4768cc04b67778f0d3da6ae031b43a9e1ef564519a"
+      },
+      {
+        "path": "data/00_raw/photos_handheld/view_06.png",
+        "readable": true,
+        "width": 495,
+        "height": 510,
+        "megapixels": 0.252,
+        "brightness_mean": 122.484,
+        "sharpness_laplacian_var": 103.005,
+        "sha256": "0e036d9497cdeb049578e5a6713eb5daaa4ebaa25a883ea269f7b8b7556e4d13"
+      },
+      {
+        "path": "data/00_raw/photos_handheld/view_07.png",
+        "readable": true,
+        "width": 387,
+        "height": 423,
+        "megapixels": 0.164,
+        "brightness_mean": 123.58,
+        "sharpness_laplacian_var": 1154.815,
+        "sha256": "4df554810602b52b7a5810137308252a2b1a88e7e05fafac0ea138cf3398768e"
+      },
+      {
+        "path": "data/00_raw/photos_handheld/view_08.png",
+        "readable": true,
+        "width": 553,
+        "height": 371,
+        "megapixels": 0.205,
+        "brightness_mean": 138.953,
+        "sharpness_laplacian_var": 463.496,
+        "sha256": "3d56ae9658b2e44067cc48436e1f5a0dd5cd34a8f6b7799a870c3d0dd7a0911f"
+      },
+      {
+        "path": "data/00_raw/photos_handheld/view_09.png",
+        "readable": true,
+        "width": 619,
+        "height": 379,
+        "megapixels": 0.235,
+        "brightness_mean": 142.446,
+        "sharpness_laplacian_var": 679.744,
+        "sha256": "27e858045eb06fbaa1e34730284615b09b130da773eb14d1047b615b6d269487"
+      },
+      {
+        "path": "data/00_raw/photos_handheld/view_10.png",
+        "readable": true,
+        "width": 610,
+        "height": 398,
+        "megapixels": 0.243,
+        "brightness_mean": 121.481,
+        "sharpness_laplacian_var": 23.631,
+        "sha256": "4362ee4a8eb039b3d746f3458e8fdaa2d2be62d7c81288cd4acc32c6d53e21a0"
+      },
+      {
+        "path": "data/00_raw/photos_handheld/view_11.png",
+        "readable": true,
+        "width": 519,
+        "height": 351,
+        "megapixels": 0.182,
+        "brightness_mean": 106.584,
+        "sharpness_laplacian_var": 135.417,
+        "sha256": "e714ba122fb225199af510fcf1115c847ce2268f8bb94f142977fd2366753a1c"
+      },
+      {
+        "path": "data/00_raw/photos_handheld/view_12.png",
+        "readable": true,
+        "width": 615,
+        "height": 405,
+        "megapixels": 0.249,
+        "brightness_mean": 108.243,
+        "sharpness_laplacian_var": 45.306,
+        "sha256": "e3a0a1eb0cb3528041266313941e3fe2cbd014b442e9c7e8cff5e0c60019c817"
+      },
+      {
+        "path": "data/00_raw/photos_handheld/view_13.png",
+        "readable": true,
+        "width": 571,
+        "height": 392,
+        "megapixels": 0.224,
+        "brightness_mean": 157.067,
+        "sharpness_laplacian_var": 26.041,
+        "sha256": "bbbb1489b3247f539fba24a366171f7440898fa984b74b14a7724dbb4e4bc241"
+      },
+      {
+        "path": "data/00_raw/photos_handheld/view_14.png",
+        "readable": true,
+        "width": 495,
+        "height": 377,
+        "megapixels": 0.187,
+        "brightness_mean": 129.127,
+        "sharpness_laplacian_var": 205.43,
+        "sha256": "838b7b2755f860ddc886f1c5ad0560394f6017f2619a04aaabf82144ce163179"
+      },
+      {
+        "path": "data/00_raw/photos_handheld/view_15.png",
+        "readable": true,
+        "width": 622,
+        "height": 384,
+        "megapixels": 0.239,
+        "brightness_mean": 135.315,
+        "sharpness_laplacian_var": 171.37,
+        "sha256": "b0e57013d61f0c794d6d0a3696b27b61ecf0dd72a716a56087a553a27b7fdfc8"
+      },
+      {
+        "path": "data/00_raw/photos_handheld/view_16.png",
+        "readable": true,
+        "width": 532,
+        "height": 348,
+        "megapixels": 0.185,
+        "brightness_mean": 133.3,
+        "sharpness_laplacian_var": 583.234,
+        "sha256": "4bf07cbbeb606b1378b87ca962d444900a16fa0278950e116bb026a5a2703aa9"
+      },
+      {
+        "path": "data/00_raw/photos_handheld/view_17.png",
+        "readable": true,
+        "width": 568,
+        "height": 428,
+        "megapixels": 0.243,
+        "brightness_mean": 139.434,
+        "sharpness_laplacian_var": 254.182,
+        "sha256": "284b5cbaffbddf40269996deb329149f4d58957615583d052c39376564a91ee7"
+      },
+      {
+        "path": "data/00_raw/photos_handheld/view_18.png",
+        "readable": true,
+        "width": 600,
+        "height": 362,
+        "megapixels": 0.217,
+        "brightness_mean": 139.929,
+        "sharpness_laplacian_var": 97.468,
+        "sha256": "9c5e863fed92b5b250b795d9335748ce3f22845c7a1d6fddd361e21645bf61dc"
+      },
+      {
+        "path": "data/00_raw/photos_handheld/view_19.png",
+        "readable": true,
+        "width": 606,
+        "height": 366,
+        "megapixels": 0.222,
+        "brightness_mean": 165.277,
+        "sharpness_laplacian_var": 214.713,
+        "sha256": "8a52c5af3428c826b475d9dd0e929e221457b4787b0acbba29a1979f8487c51e"
+      },
+      {
+        "path": "data/00_raw/photos_handheld/view_20.png",
+        "readable": true,
+        "width": 507,
+        "height": 451,
+        "megapixels": 0.229,
+        "brightness_mean": 160.01,
+        "sharpness_laplacian_var": 128.046,
+        "sha256": "8ac150126df52d4969400f9eebadb3607abb4c2998fba28a739ab3b49071f2c5"
+      },
+      {
+        "path": "data/00_raw/photos_handheld/view_21.png",
+        "readable": true,
+        "width": 522,
+        "height": 415,
+        "megapixels": 0.217,
+        "brightness_mean": 164.554,
+        "sharpness_laplacian_var": 98.61,
+        "sha256": "c1783679961613252139619e8846232f93bbfb963b82cd97018d5921331bdbe3"
+      },
+      {
+        "path": "data/00_raw/photos_handheld/view_22.png",
+        "readable": true,
+        "width": 473,
+        "height": 489,
+        "megapixels": 0.231,
+        "brightness_mean": 159.789,
+        "sharpness_laplacian_var": 91.622,
+        "sha256": "d6585ae8fb475fcb237db8a84c0e552fe831bfcf0634293611f7f0a2f19075b2"
+      },
+      {
+        "path": "data/00_raw/photos_handheld/view_23.png",
+        "readable": true,
+        "width": 561,
+        "height": 387,
+        "megapixels": 0.217,
+        "brightness_mean": 141.494,
+        "sharpness_laplacian_var": 105.354,
+        "sha256": "6374897975d45a2946c5c77d844c9d8dc08ea045c01dc7df5499060f040fcfec"
+      }
+    ]
+  },
+  "mesh": {
+    "path": "data/01_mesh/current/models/obj_000001.ply",
+    "vertices": 63744,
+    "faces": 127484,
+    "bounds": [
+      [
+        -35.25,
+        -16.4,
+        -22.1
+      ],
+      [
+        35.25,
+        16.4,
+        22.1
+      ]
+    ],
+    "raw_extents": [
+      70.5,
+      32.799999,
+      44.200001
+    ],
+    "centroid": [
+      1.089434,
+      2.566595,
+      0.293099
+    ],
+    "watertight": true,
+    "winding_consistent": true,
+    "components": 1,
+    "visual_kind": "vertex",
+    "official_coordinate_convention": {
+      "x": "camera body left-right / length",
+      "y": "camera front-back / depth",
+      "z": "camera bottom-top / height"
+    },
+    "official_extents_xyz_mm": [
+      70.5,
+      32.8,
+      44.2
+    ],
+    "best_uniform_axis_fit": {
+      "canonical_axis_sources": {
+        "x": "x",
+        "y": "y",
+        "z": "z"
+      },
+      "source_axis_indices": [
+        0,
+        1,
+        2
+      ],
+      "uniform_scale_to_mm": 1.0000000019997586,
+      "uniformly_scaled_extents_mm": [
+        70.5,
+        32.8,
+        44.2
+      ],
+      "relative_error_percent": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "score": 2.756637979643e-16
+    },
+    "issues": [],
+    "passes_geometry_gate": true
+  },
+  "manual_photo_gate": [
+    "all reconstruction images must show the same physical camera",
+    "no hand or accessory may occlude the camera silhouette",
+    "front, rear, left, right, top, and bottom must all be covered",
+    "exposure and focus must be stable and the full object must remain visible",
+    "include a ruler or measured dimensions for scale verification"
+  ]
+}

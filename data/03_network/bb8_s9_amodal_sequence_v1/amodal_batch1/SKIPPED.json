@@ -1,0 +1,20 @@
+[
+  {
+    "crop": "button_A_partial_f001139_t0.jpg",
+    "reason": "user_skipped_no_camera",
+    "object_state": "ABSENT",
+    "labeled": false
+  },
+  {
+    "crop": "button_A_partial_f001180_t0.jpg",
+    "reason": "user_skipped_no_camera",
+    "object_state": "ABSENT",
+    "labeled": false
+  },
+  {
+    "crop": "button_A_partial_f001260_t0.jpg",
+    "reason": "user_skipped_no_camera",
+    "object_state": "ABSENT",
+    "labeled": false
+  }
+]

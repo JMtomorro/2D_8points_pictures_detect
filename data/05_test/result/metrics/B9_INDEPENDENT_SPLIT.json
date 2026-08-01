@@ -1,0 +1,42 @@
+{
+  "stage": "B9-S0",
+  "frozen_at": "2026-07-31",
+  "video": "data/00_raw/test_video/head_left_rgb_raw.mp4",
+  "video_nb_frames": 2850,
+  "disclaimer": "No brand-new Action4 video yet. Independent segment is a continuous unused range on the same target video. Results here are domain-adaptation evidence, NOT cross-video generalization.",
+  "roles": {
+    "train_domains": ["real_adapt", "real_hard_b8", "real_spaced_b86", "synth_current_v5"],
+    "validation_for_epoch_select_only": ["real_val", "real_hard_holdout", "real_spaced_holdout"],
+    "historical_final_not_for_select": ["real_final"],
+    "independent_video_segment": "B9_indep_seg_A"
+  },
+  "labeled_frame_count_unique": 73,
+  "validation_note": "hard_holdout and spaced_holdout participated in epoch selection (select_mode=hard_focus). Call them validation, never independent test.",
+  "independent_segments": [
+    {
+      "id": "B9_indep_seg_A",
+      "frame_start": 1597,
+      "frame_end": 1999,
+      "n_frames": 403,
+      "status": "LOCKED_UNUSED",
+      "reason": "Largest continuous range with zero labels/sample_ids in current mix_v2 and spaced/hard label files.",
+      "allowed_use": ["video qualitative acceptance", "future independent static labels if created"],
+      "forbidden_use": ["train", "epoch selection", "pseudo-label teacher training without audit"]
+    },
+    {
+      "id": "B9_indep_seg_B_backup",
+      "frame_start": 2138,
+      "frame_end": 2452,
+      "n_frames": 315,
+      "status": "RESERVED_BACKUP",
+      "reason": "Second-largest unused continuous range."
+    }
+  ],
+  "scene_bucket_checklist": {
+    "clear_full": "to be filled when labeling indep segment",
+    "partial_occlusion": "to be filled",
+    "severe_out_of_frame": "to be filled",
+    "object_absent": "to be filled (object_present=0 must not draw 8 corners)"
+  },
+  "object_present_rule": "If object_present=0 (no Action4 body evidence, wristband/base only, or empty crop), do not force 8-corner decode."
+}

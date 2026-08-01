@@ -1,0 +1,9 @@
+{
+  "n": 324,
+  "added_r2": 73,
+  "counts": {
+    "PRESENT_CLEAR": 191,
+    "PRESENT_PARTIAL": 95,
+    "ABSENT": 38
+  }
+}

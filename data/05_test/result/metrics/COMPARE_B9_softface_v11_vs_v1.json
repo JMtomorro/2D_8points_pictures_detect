@@ -1,0 +1,81 @@
+{
+  "purpose": "soft-face v1.1 candidate vs frozen v1 / raw \u2014 numeric gate only",
+  "hypothesis": "v1.1: no weak-e + 28px per-corner move cap reduces opening over-pull without losing global structure gain",
+  "full": {
+    "raw": {
+      "cross_per_inst": 3.963299418604651,
+      "collapse_per_inst": 0.3946220930232558,
+      "corner_step_mean": 80.97943598457577,
+      "soft_face_applied": 0,
+      "soft_face_tried": 0,
+      "soft_mean_disp_when_applied": null,
+      "soft_face_revert": null
+    },
+    "v1_frozen": {
+      "cross_per_inst": 2.9280523255813953,
+      "collapse_per_inst": 0.23074127906976744,
+      "corner_step_mean": 76.39307396434198,
+      "soft_face_applied": 2398,
+      "soft_face_tried": 2752,
+      "soft_mean_disp_when_applied": null,
+      "soft_face_revert": null
+    },
+    "v1.1": {
+      "cross_per_inst": 3.8459302325581395,
+      "collapse_per_inst": 0.37609011627906974,
+      "corner_step_mean": 81.04310772171137,
+      "soft_face_applied": 1441,
+      "soft_face_tried": 2752,
+      "soft_mean_disp_when_applied": 15.810700704680114,
+      "soft_face_revert": 63
+    },
+    "delta_v11_vs_v1": {
+      "cross": 0.9178779069767442,
+      "collapse": 0.1453488372093023,
+      "cross_rel": 0.3134772896500373,
+      "collapse_rel": 0.6299212598425197
+    },
+    "delta_v11_vs_raw": {
+      "cross": -0.11736918604651159,
+      "collapse": -0.01853197674418605
+    }
+  },
+  "open_0_6s": {
+    "raw": {
+      "cross_per_inst": 3.480225988700565,
+      "collapse_per_inst": 0.1864406779661017,
+      "corner_step_mean": 95.02892520721247,
+      "soft_face_applied": 0,
+      "soft_face_tried": 0,
+      "soft_mean_disp_when_applied": null,
+      "soft_face_revert": 0
+    },
+    "v1": {
+      "cross_per_inst": 2.6779661016949152,
+      "collapse_per_inst": 0.11299435028248588,
+      "corner_step_mean": 96.34797851421662,
+      "soft_face_applied": 161,
+      "soft_face_tried": 177,
+      "soft_mean_disp_when_applied": 25.184514239733595,
+      "soft_face_revert": 2
+    },
+    "v1.1": {
+      "cross_per_inst": 3.022598870056497,
+      "collapse_per_inst": 0.1751412429378531,
+      "corner_step_mean": 94.83201263976821,
+      "soft_face_applied": 143,
+      "soft_face_tried": 177,
+      "soft_mean_disp_when_applied": 17.56548472401953,
+      "soft_face_revert": 0
+    }
+  },
+  "gates": {
+    "full_near_v1_cross<=5%_collapse<=10%": false,
+    "still_beats_raw_by>=10%": false,
+    "open_disp_better_by>=5%": true,
+    "open_struct_ok": false
+  },
+  "promote_to_delivery": false,
+  "decision": "KEEP_v1_FROZEN",
+  "reason": "v1.1 does not clearly beat frozen v1 on gated metrics; keep delivery at v1"
+}

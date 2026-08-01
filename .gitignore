@@ -1,0 +1,67 @@
+# ── 第三方代码（README 说明如何 clone）──
+开源代码/
+
+# ── 历史迭代归档，不推送 ──
+**/stages/
+
+# ── 运行缓存 ──
+**/_runtime/
+__pycache__/
+*.py[cod]
+.env
+.envs/
+
+# ── 本地杂项 ──
+其它/
+Mycode/
+提问/
+*.code-workspace
+yolo*.pt
+
+# ── 原始视频（需自行放置，见 README）──
+data/00_raw/test_video/
+
+# ── 合成数据（可用 HCCEPose 重新渲染）──
+data/02_synthetic/
+
+# ── mesh：只保留 current ──
+data/01_mesh/*
+!data/01_mesh/README.md
+!data/01_mesh/DOC_最新用法.md
+!data/01_mesh/current/
+
+# ── 原始输入：只保留参考图与标定说明 ──
+data/00_raw/*
+!data/00_raw/README.md
+!data/00_raw/camera_calibration/
+!data/00_raw/photos_reconstruction/README.md
+!data/00_raw/photos_reconstruction/DJI_Action_4_real/
+
+# ── 训练权重：只保留当前主线 ──
+data/04_train/*
+!data/04_train/README.md
+!data/04_train/DOC_最新用法.md
+!data/04_train/yolo_action4_b1c_mix/
+!data/04_train/corner_heatmap_v2_resnet_b3b_geo/
+!data/04_train/corner_heatmap_v3_b8_12a_from11a/
+!data/04_train/corner_s9_e3_deep/
+**/last.pt
+**/*_train.log
+
+# ── 网络数据：只保留当前 manifest / schema ──
+data/03_network/*
+!data/03_network/README.md
+!data/03_network/DOC_最新用法.md
+!data/03_network/real_corner_mix_v1/
+!data/03_network/bb8_s9_amodal_sequence_v1/
+!data/03_network/action4_bb8_schema_v1_HUMAN.md
+!data/03_network/action4_bb8_schema_v1.json
+
+# ── 测试视频：只保留当前交付 ──
+data/05_test/result/video/*
+!data/05_test/result/video/VIEW_B9_1_T3.4_H1_full.mp4
+!data/05_test/result/video/VIEW_B9_B8.12a_softface_v14_all8_ema0_full.mp4
+!data/05_test/result/video/VIEW_B8_B8.12a_all8_ema0_full.mp4
+!data/05_test/result/video/VIEW_S9_E3_deep_full_heatmap.mp4
+!data/05_test/result/video/VIEW_S9_E3_deep_button_A.mp4
+!data/05_test/result/video/VIEW_S9_E3_deep_button_A_offset.mp4

@@ -1,0 +1,19 @@
+{
+  "purpose": "Round-A2 ResNet18-FPN single-image corner baseline.",
+  "device": "cuda",
+  "train_samples": 270,
+  "val_samples": 88,
+  "epochs": 50,
+  "best_epoch": 12,
+  "best_metrics": {
+    "loss": 0.058508526999503374,
+    "mean_corner_error_px": 10.606745335188778,
+    "median_corner_error_px": 6.996200323104858,
+    "reassign_mean_px": 10.648456654458476,
+    "non_identity_ratio": 0.26136363636363635,
+    "pck_0.1": 0.8977272727272727,
+    "n": 88
+  },
+  "model": "ResNet18-FPN",
+  "model_parameters": 11521992
+}

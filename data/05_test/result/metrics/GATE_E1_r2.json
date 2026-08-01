@@ -1,0 +1,41 @@
+{
+  "dataset": {
+    "n": 324,
+    "added_r2": 73,
+    "counts": {
+      "PRESENT_CLEAR": 191,
+      "PRESENT_PARTIAL": 95,
+      "ABSENT": 38
+    }
+  },
+  "best": {
+    "score": 2.464654282765738,
+    "epoch": 11,
+    "metrics": {
+      "ABSENT": {
+        "precision": 0.9166666666666666,
+        "recall": 0.9166666666666666,
+        "support": 12
+      },
+      "PRESENT_PARTIAL": {
+        "precision": 0.6153846153846154,
+        "recall": 0.8421052631578947,
+        "support": 19
+      },
+      "PRESENT_CLEAR": {
+        "precision": 0.8888888888888888,
+        "recall": 0.7058823529411765,
+        "support": 34
+      },
+      "accuracy": 0.7846153846153846
+    }
+  },
+  "gates": {
+    "ABSENT_precision_ge_95": false,
+    "PARTIAL_recall_ge_90": false,
+    "CLEAR_recall_ge_97": false,
+    "pass_e1": false
+  },
+  "promote": false,
+  "note": "ABSENT 38 still thin; PARTIAL/CLEAR boundary remains hard"
+}

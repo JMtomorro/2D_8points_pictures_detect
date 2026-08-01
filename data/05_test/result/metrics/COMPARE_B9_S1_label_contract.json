@@ -1,0 +1,84 @@
+{
+  "n_rows": 667,
+  "domain_n": {
+    "real_adapt": 18,
+    "real_val": 10,
+    "real_final": 4,
+    "synth_current_v5": 560,
+    "real_hard_b8": 20,
+    "real_hard_holdout": 4,
+    "real_spaced_b86": 43,
+    "real_spaced_holdout": 8
+  },
+  "n_issues": 0,
+  "issue_counts": {},
+  "issues_sample": [],
+  "face_complete_supervised_by_domain": {
+    "real_adapt": {
+      "z-": 16,
+      "z+": 18,
+      "x-": 16,
+      "x+": 18,
+      "y-": 17,
+      "y+": 16
+    },
+    "real_val": {
+      "z-": 9,
+      "z+": 10,
+      "x-": 10,
+      "x+": 9,
+      "y-": 10,
+      "y+": 9
+    },
+    "real_final": {
+      "z-": 4,
+      "z+": 4,
+      "x-": 4,
+      "x+": 4,
+      "y-": 4,
+      "y+": 4
+    },
+    "synth_current_v5": {
+      "z-": 560,
+      "z+": 560,
+      "x-": 560,
+      "x+": 560,
+      "y-": 560,
+      "y+": 560
+    },
+    "real_hard_b8": {
+      "x-": 14,
+      "z+": 3,
+      "y-": 2,
+      "y+": 9,
+      "x+": 6,
+      "z-": 1
+    },
+    "real_hard_holdout": {
+      "x+": 4,
+      "y+": 3
+    },
+    "real_spaced_b86": {
+      "z+": 9,
+      "y+": 12,
+      "z-": 2,
+      "x-": 18,
+      "x+": 19,
+      "y-": 15
+    },
+    "real_spaced_holdout": {
+      "z-": 3,
+      "x+": 4,
+      "x-": 4,
+      "y+": 5,
+      "z+": 3
+    }
+  },
+  "pass_gates": {
+    "schema_ok": true,
+    "no_supervised_without_coord": true,
+    "hard_spaced_no_invis_supervised": true,
+    "empty_heatmap_forbidden_flag": true
+  },
+  "verdict": "PASS"
+}

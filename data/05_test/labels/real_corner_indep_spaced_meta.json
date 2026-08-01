@@ -1,0 +1,1622 @@
+{
+  "frame_000000_full_det0.jpg": {
+    "name": "frame_000000_full_det0.jpg",
+    "frame_id": 0,
+    "det_i": 0,
+    "conf": 0.925001859664917,
+    "box_xyxy": [
+      2100.59228515625,
+      1024.8863525390625,
+      2730.076904296875,
+      1408.3311767578125
+    ],
+    "crop_meta": {
+      "xyxy": [
+        2100.59228515625,
+        1024.8863525390625,
+        2730.076904296875,
+        1408.3311767578125
+      ],
+      "side": 755.38154296875,
+      "origin_xy": [
+        2038.0,
+        839.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000000_full_det1.jpg": {
+    "name": "frame_000000_full_det1.jpg",
+    "frame_id": 0,
+    "det_i": 1,
+    "conf": 0.8910338878631592,
+    "box_xyxy": [
+      1146.874755859375,
+      989.8319702148438,
+      1668.44140625,
+      1423.1895751953125
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1146.874755859375,
+        989.8319702148438,
+        1668.44140625,
+        1423.1895751953125
+      ],
+      "side": 625.87998046875,
+      "origin_xy": [
+        1095.0,
+        894.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000046_full_det0.jpg": {
+    "name": "frame_000046_full_det0.jpg",
+    "frame_id": 46,
+    "det_i": 0,
+    "conf": 0.9364928007125854,
+    "box_xyxy": [
+      1170.36328125,
+      944.3779907226562,
+      1700.889892578125,
+      1374.0067138671875
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1170.36328125,
+        944.3779907226562,
+        1700.889892578125,
+        1374.0067138671875
+      ],
+      "side": 636.63193359375,
+      "origin_xy": [
+        1117.0,
+        841.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000046_full_det1.jpg": {
+    "name": "frame_000046_full_det1.jpg",
+    "frame_id": 46,
+    "det_i": 1,
+    "conf": 0.9338334202766418,
+    "box_xyxy": [
+      2083.570068359375,
+      1008.4275512695312,
+      2740.02587890625,
+      1407.78369140625
+    ],
+    "crop_meta": {
+      "xyxy": [
+        2083.570068359375,
+        1008.4275512695312,
+        2740.02587890625,
+        1407.78369140625
+      ],
+      "side": 787.74697265625,
+      "origin_xy": [
+        2018.0,
+        814.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000092_full_det0.jpg": {
+    "name": "frame_000092_full_det0.jpg",
+    "frame_id": 92,
+    "det_i": 0,
+    "conf": 0.9353324770927429,
+    "box_xyxy": [
+      2097.90087890625,
+      1017.682373046875,
+      2748.757568359375,
+      1418.630126953125
+    ],
+    "crop_meta": {
+      "xyxy": [
+        2097.90087890625,
+        1017.682373046875,
+        2748.757568359375,
+        1418.630126953125
+      ],
+      "side": 781.02802734375,
+      "origin_xy": [
+        2033.0,
+        828.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000092_full_det1.jpg": {
+    "name": "frame_000092_full_det1.jpg",
+    "frame_id": 92,
+    "det_i": 1,
+    "conf": 0.9313132166862488,
+    "box_xyxy": [
+      1197.874755859375,
+      916.56396484375,
+      1731.3531494140625,
+      1372.140625
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1197.874755859375,
+        916.56396484375,
+        1731.3531494140625,
+        1372.140625
+      ],
+      "side": 640.174072265625,
+      "origin_xy": [
+        1145.0,
+        824.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000138_full_det0.jpg": {
+    "name": "frame_000138_full_det0.jpg",
+    "frame_id": 138,
+    "det_i": 0,
+    "conf": 0.6630935072898865,
+    "box_xyxy": [
+      1391.5050048828125,
+      1200.72802734375,
+      1592.846923828125,
+      1398.0023193359375
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1391.5050048828125,
+        1200.72802734375,
+        1592.846923828125,
+        1398.0023193359375
+      ],
+      "side": 241.61030273437498,
+      "origin_xy": [
+        1371.0,
+        1179.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000138_full_det1.jpg": {
+    "name": "frame_000138_full_det1.jpg",
+    "frame_id": 138,
+    "det_i": 1,
+    "conf": 0.5914832949638367,
+    "box_xyxy": [
+      1929.95068359375,
+      1223.50537109375,
+      2139.2509765625,
+      1412.169921875
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1929.95068359375,
+        1223.50537109375,
+        2139.2509765625,
+        1412.169921875
+      ],
+      "side": 251.16035156249998,
+      "origin_xy": [
+        1909.0,
+        1192.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000184_full_det0.jpg": {
+    "name": "frame_000184_full_det0.jpg",
+    "frame_id": 184,
+    "det_i": 0,
+    "conf": 0.6556918025016785,
+    "box_xyxy": [
+      1899.4505615234375,
+      1571.174072265625,
+      2162.3876953125,
+      1758.0257568359375
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1899.4505615234375,
+        1571.174072265625,
+        2162.3876953125,
+        1758.0257568359375
+      ],
+      "side": 315.52456054687497,
+      "origin_xy": [
+        1873.0,
+        1507.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000184_full_det1.jpg": {
+    "name": "frame_000184_full_det1.jpg",
+    "frame_id": 184,
+    "det_i": 1,
+    "conf": 0.5147534608840942,
+    "box_xyxy": [
+      1318.2232666015625,
+      1618.490234375,
+      1606.6768798828125,
+      1843.5509033203125
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1318.2232666015625,
+        1618.490234375,
+        1606.6768798828125,
+        1843.5509033203125
+      ],
+      "side": 346.1443359375,
+      "origin_xy": [
+        1289.0,
+        1558.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000230_full_det0.jpg": {
+    "name": "frame_000230_full_det0.jpg",
+    "frame_id": 230,
+    "det_i": 0,
+    "conf": 0.5292120575904846,
+    "box_xyxy": [
+      1290.1519775390625,
+      1877.9600830078125,
+      1587.2353515625,
+      2084.08251953125
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1290.1519775390625,
+        1877.9600830078125,
+        1587.2353515625,
+        2084.08251953125
+      ],
+      "side": 356.500048828125,
+      "origin_xy": [
+        1260.0,
+        1803.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000230_full_det1.jpg": {
+    "name": "frame_000230_full_det1.jpg",
+    "frame_id": 230,
+    "det_i": 1,
+    "conf": 0.4810386002063751,
+    "box_xyxy": [
+      1668.7393798828125,
+      1761.1341552734375,
+      1982.4403076171875,
+      1964.4117431640625
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1668.7393798828125,
+        1761.1341552734375,
+        1982.4403076171875,
+        1964.4117431640625
+      ],
+      "side": 376.44111328125,
+      "origin_xy": [
+        1637.0,
+        1675.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000276_full_det0.jpg": {
+    "name": "frame_000276_full_det0.jpg",
+    "frame_id": 276,
+    "det_i": 0,
+    "conf": 0.6160618662834167,
+    "box_xyxy": [
+      1295.47705078125,
+      1735.183349609375,
+      1553.10693359375,
+      1950.2547607421875
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1295.47705078125,
+        1735.183349609375,
+        1553.10693359375,
+        1950.2547607421875
+      ],
+      "side": 309.155859375,
+      "origin_xy": [
+        1270.0,
+        1688.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000276_full_det1.jpg": {
+    "name": "frame_000276_full_det1.jpg",
+    "frame_id": 276,
+    "det_i": 1,
+    "conf": 0.6083120703697205,
+    "box_xyxy": [
+      1930.9478759765625,
+      1764.5089111328125,
+      2198.470947265625,
+      2031.79736328125
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1930.9478759765625,
+        1764.5089111328125,
+        2198.470947265625,
+        2031.79736328125
+      ],
+      "side": 321.027685546875,
+      "origin_xy": [
+        1904.0,
+        1738.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000322_full_det0.jpg": {
+    "name": "frame_000322_full_det0.jpg",
+    "frame_id": 322,
+    "det_i": 0,
+    "conf": 0.6424318552017212,
+    "box_xyxy": [
+      1888.1751708984375,
+      1745.4822998046875,
+      2106.856201171875,
+      1982.103515625
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1888.1751708984375,
+        1745.4822998046875,
+        2106.856201171875,
+        1982.103515625
+      ],
+      "side": 283.94545898437497,
+      "origin_xy": [
+        1856.0,
+        1722.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000368_full_det0.jpg": {
+    "name": "frame_000368_full_det0.jpg",
+    "frame_id": 368,
+    "det_i": 0,
+    "conf": 0.6024524569511414,
+    "box_xyxy": [
+      1375.4483642578125,
+      1771.11962890625,
+      1675.7034912109375,
+      2024.483154296875
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1375.4483642578125,
+        1771.11962890625,
+        1675.7034912109375,
+        2024.483154296875
+      ],
+      "side": 360.30615234375,
+      "origin_xy": [
+        1345.0,
+        1718.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000368_full_det1.jpg": {
+    "name": "frame_000368_full_det1.jpg",
+    "frame_id": 368,
+    "det_i": 1,
+    "conf": 0.5275039076805115,
+    "box_xyxy": [
+      1863.2001953125,
+      1812.8604736328125,
+      2177.14892578125,
+      2063.91064453125
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1863.2001953125,
+        1812.8604736328125,
+        2177.14892578125,
+        2063.91064453125
+      ],
+      "side": 376.7384765625,
+      "origin_xy": [
+        1832.0,
+        1750.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000414_full_det0.jpg": {
+    "name": "frame_000414_full_det0.jpg",
+    "frame_id": 414,
+    "det_i": 0,
+    "conf": 0.5481297969818115,
+    "box_xyxy": [
+      1909.2977294921875,
+      1707.75,
+      2271.698486328125,
+      1973.8721923828125
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1909.2977294921875,
+        1707.75,
+        2271.698486328125,
+        1973.8721923828125
+      ],
+      "side": 434.880908203125,
+      "origin_xy": [
+        1873.0,
+        1623.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000414_full_det1.jpg": {
+    "name": "frame_000414_full_det1.jpg",
+    "frame_id": 414,
+    "det_i": 1,
+    "conf": 0.5470335483551025,
+    "box_xyxy": [
+      1337.7919921875,
+      1673.9617919921875,
+      1554.1761474609375,
+      1933.437255859375
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1337.7919921875,
+        1673.9617919921875,
+        1554.1761474609375,
+        1933.437255859375
+      ],
+      "side": 311.370556640625,
+      "origin_xy": [
+        1290.0,
+        1648.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000460_full_det0.jpg": {
+    "name": "frame_000460_full_det0.jpg",
+    "frame_id": 460,
+    "det_i": 0,
+    "conf": 0.6176352500915527,
+    "box_xyxy": [
+      1934.17529296875,
+      1736.153564453125,
+      2265.19970703125,
+      2049.221923828125
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1934.17529296875,
+        1736.153564453125,
+        2265.19970703125,
+        2049.221923828125
+      ],
+      "side": 397.229296875,
+      "origin_xy": [
+        1901.0,
+        1694.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000460_full_det1.jpg": {
+    "name": "frame_000460_full_det1.jpg",
+    "frame_id": 460,
+    "det_i": 1,
+    "conf": 0.48547297716140747,
+    "box_xyxy": [
+      1459.203857421875,
+      1754.160400390625,
+      1761.0703125,
+      1986.3140869140625
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1459.203857421875,
+        1754.160400390625,
+        1761.0703125,
+        1986.3140869140625
+      ],
+      "side": 362.23974609375,
+      "origin_xy": [
+        1429.0,
+        1689.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000506_full_det0.jpg": {
+    "name": "frame_000506_full_det0.jpg",
+    "frame_id": 506,
+    "det_i": 0,
+    "conf": 0.5934364795684814,
+    "box_xyxy": [
+      1475.5164794921875,
+      1744.637939453125,
+      1805.062255859375,
+      1998.1624755859375
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1475.5164794921875,
+        1744.637939453125,
+        1805.062255859375,
+        1998.1624755859375
+      ],
+      "side": 395.454931640625,
+      "origin_xy": [
+        1443.0,
+        1674.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000506_full_det1.jpg": {
+    "name": "frame_000506_full_det1.jpg",
+    "frame_id": 506,
+    "det_i": 1,
+    "conf": 0.3864198923110962,
+    "box_xyxy": [
+      1888.18017578125,
+      1830.359375,
+      2156.686279296875,
+      2186.97021484375
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1888.18017578125,
+        1830.359375,
+        2156.686279296875,
+        2186.97021484375
+      ],
+      "side": 427.93300781249997,
+      "origin_xy": [
+        1808.0,
+        1795.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000552_full_det0.jpg": {
+    "name": "frame_000552_full_det0.jpg",
+    "frame_id": 552,
+    "det_i": 0,
+    "conf": 0.5277549624443054,
+    "box_xyxy": [
+      1510.6080322265625,
+      1651.6265869140625,
+      1810.1322021484375,
+      1955.248046875
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1510.6080322265625,
+        1651.6265869140625,
+        1810.1322021484375,
+        1955.248046875
+      ],
+      "side": 364.345751953125,
+      "origin_xy": [
+        1478.0,
+        1621.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000552_full_det1.jpg": {
+    "name": "frame_000552_full_det1.jpg",
+    "frame_id": 552,
+    "det_i": 1,
+    "conf": 0.4907759130001068,
+    "box_xyxy": [
+      1883.84228515625,
+      1550.734130859375,
+      2340.6123046875,
+      1918.8287353515625
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1883.84228515625,
+        1550.734130859375,
+        2340.6123046875,
+        1918.8287353515625
+      ],
+      "side": 548.1240234375,
+      "origin_xy": [
+        1838.0,
+        1461.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000598_full_det0.jpg": {
+    "name": "frame_000598_full_det0.jpg",
+    "frame_id": 598,
+    "det_i": 0,
+    "conf": 0.538701057434082,
+    "box_xyxy": [
+      1913.7064208984375,
+      1788.5975341796875,
+      2222.0234375,
+      2122.989990234375
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1913.7064208984375,
+        1788.5975341796875,
+        2222.0234375,
+        2122.989990234375
+      ],
+      "side": 401.270947265625,
+      "origin_xy": [
+        1867.0,
+        1755.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000598_full_det1.jpg": {
+    "name": "frame_000598_full_det1.jpg",
+    "frame_id": 598,
+    "det_i": 1,
+    "conf": 0.5319955945014954,
+    "box_xyxy": [
+      1403.8885498046875,
+      1716.1988525390625,
+      1707.8306884765625,
+      1983.296142578125
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1403.8885498046875,
+        1716.1988525390625,
+        1707.8306884765625,
+        1983.296142578125
+      ],
+      "side": 364.73056640625,
+      "origin_xy": [
+        1373.0,
+        1667.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000644_full_det0.jpg": {
+    "name": "frame_000644_full_det0.jpg",
+    "frame_id": 644,
+    "det_i": 0,
+    "conf": 0.5218200087547302,
+    "box_xyxy": [
+      1938.09228515625,
+      1601.55810546875,
+      2194.144287109375,
+      1838.0511474609375
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1938.09228515625,
+        1601.55810546875,
+        2194.144287109375,
+        1838.0511474609375
+      ],
+      "side": 307.26240234375,
+      "origin_xy": [
+        1912.0,
+        1566.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000644_full_det1.jpg": {
+    "name": "frame_000644_full_det1.jpg",
+    "frame_id": 644,
+    "det_i": 1,
+    "conf": 0.4409949779510498,
+    "box_xyxy": [
+      1374.57421875,
+      1663.1163330078125,
+      1655.380615234375,
+      1896.3818359375
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1374.57421875,
+        1663.1163330078125,
+        1655.380615234375,
+        1896.3818359375
+      ],
+      "side": 336.96767578124997,
+      "origin_xy": [
+        1346.0,
+        1611.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000690_full_det0.jpg": {
+    "name": "frame_000690_full_det0.jpg",
+    "frame_id": 690,
+    "det_i": 0,
+    "conf": 0.5929274559020996,
+    "box_xyxy": [
+      1816.9361572265625,
+      1653.7698974609375,
+      2089.134521484375,
+      1890.39794921875
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1816.9361572265625,
+        1653.7698974609375,
+        2089.134521484375,
+        1890.39794921875
+      ],
+      "side": 326.638037109375,
+      "origin_xy": [
+        1790.0,
+        1609.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000690_full_det1.jpg": {
+    "name": "frame_000690_full_det1.jpg",
+    "frame_id": 690,
+    "det_i": 1,
+    "conf": 0.5912990570068359,
+    "box_xyxy": [
+      1372.7918701171875,
+      1601.660888671875,
+      1595.0360107421875,
+      1803.560546875
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1372.7918701171875,
+        1601.660888671875,
+        1595.0360107421875,
+        1803.560546875
+      ],
+      "side": 266.69296875,
+      "origin_xy": [
+        1351.0,
+        1569.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000736_full_det0.jpg": {
+    "name": "frame_000736_full_det0.jpg",
+    "frame_id": 736,
+    "det_i": 0,
+    "conf": 0.5233142375946045,
+    "box_xyxy": [
+      1335.001953125,
+      1824.1177978515625,
+      1515.6910400390625,
+      2044.648681640625
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1335.001953125,
+        1824.1177978515625,
+        1515.6910400390625,
+        2044.648681640625
+      ],
+      "side": 264.637060546875,
+      "origin_xy": [
+        1293.0,
+        1802.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000736_full_det1.jpg": {
+    "name": "frame_000736_full_det1.jpg",
+    "frame_id": 736,
+    "det_i": 1,
+    "conf": 0.5188494920730591,
+    "box_xyxy": [
+      2133.648681640625,
+      1922.720703125,
+      2455.39208984375,
+      2125.719482421875
+    ],
+    "crop_meta": {
+      "xyxy": [
+        2133.648681640625,
+        1922.720703125,
+        2455.39208984375,
+        2125.719482421875
+      ],
+      "side": 386.09208984375,
+      "origin_xy": [
+        2101.0,
+        1831.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000782_full_det0.jpg": {
+    "name": "frame_000782_full_det0.jpg",
+    "frame_id": 782,
+    "det_i": 0,
+    "conf": 0.6318840980529785,
+    "box_xyxy": [
+      1418.1484375,
+      1686.953125,
+      1723.7493896484375,
+      1956.7177734375
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1418.1484375,
+        1686.953125,
+        1723.7493896484375,
+        1956.7177734375
+      ],
+      "side": 366.721142578125,
+      "origin_xy": [
+        1388.0,
+        1638.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000782_full_det1.jpg": {
+    "name": "frame_000782_full_det1.jpg",
+    "frame_id": 782,
+    "det_i": 1,
+    "conf": 0.44106045365333557,
+    "box_xyxy": [
+      2284.15087890625,
+      1938.2659912109375,
+      2469.211669921875,
+      2069.80908203125
+    ],
+    "crop_meta": {
+      "xyxy": [
+        2284.15087890625,
+        1938.2659912109375,
+        2469.211669921875,
+        2069.80908203125
+      ],
+      "side": 222.07294921874998,
+      "origin_xy": [
+        2266.0,
+        1893.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000828_full_det0.jpg": {
+    "name": "frame_000828_full_det0.jpg",
+    "frame_id": 828,
+    "det_i": 0,
+    "conf": 0.4571707546710968,
+    "box_xyxy": [
+      1401.4351806640625,
+      1615.8883056640625,
+      1689.0491943359375,
+      1906.9078369140625
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1401.4351806640625,
+        1615.8883056640625,
+        1689.0491943359375,
+        1906.9078369140625
+      ],
+      "side": 349.2234375,
+      "origin_xy": [
+        1371.0,
+        1587.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000828_full_det1.jpg": {
+    "name": "frame_000828_full_det1.jpg",
+    "frame_id": 828,
+    "det_i": 1,
+    "conf": 0.42431819438934326,
+    "box_xyxy": [
+      2818.554931640625,
+      1726.0869140625,
+      3032.43603515625,
+      1961.95947265625
+    ],
+    "crop_meta": {
+      "xyxy": [
+        2818.554931640625,
+        1726.0869140625,
+        3032.43603515625,
+        1961.95947265625
+      ],
+      "side": 283.0470703125,
+      "origin_xy": [
+        2784.0,
+        1702.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000874_full_det0.jpg": {
+    "name": "frame_000874_full_det0.jpg",
+    "frame_id": 874,
+    "det_i": 0,
+    "conf": 0.5709967613220215,
+    "box_xyxy": [
+      1461.6763916015625,
+      1676.215576171875,
+      1749.7508544921875,
+      1946.9666748046875
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1461.6763916015625,
+        1676.215576171875,
+        1749.7508544921875,
+        1946.9666748046875
+      ],
+      "side": 345.68935546874997,
+      "origin_xy": [
+        1433.0,
+        1639.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000874_full_det1.jpg": {
+    "name": "frame_000874_full_det1.jpg",
+    "frame_id": 874,
+    "det_i": 1,
+    "conf": 0.5281265377998352,
+    "box_xyxy": [
+      2710.261962890625,
+      1643.285400390625,
+      3001.3095703125,
+      1880.701416015625
+    ],
+    "crop_meta": {
+      "xyxy": [
+        2710.261962890625,
+        1643.285400390625,
+        3001.3095703125,
+        1880.701416015625
+      ],
+      "side": 349.25712890625,
+      "origin_xy": [
+        2681.0,
+        1587.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000920_full_det0.jpg": {
+    "name": "frame_000920_full_det0.jpg",
+    "frame_id": 920,
+    "det_i": 0,
+    "conf": 0.7124723196029663,
+    "box_xyxy": [
+      2791.2265625,
+      1638.2398681640625,
+      3006.6923828125,
+      1862.48681640625
+    ],
+    "crop_meta": {
+      "xyxy": [
+        2791.2265625,
+        1638.2398681640625,
+        3006.6923828125,
+        1862.48681640625
+      ],
+      "side": 269.09633789062497,
+      "origin_xy": [
+        2764.0,
+        1616.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000920_full_det1.jpg": {
+    "name": "frame_000920_full_det1.jpg",
+    "frame_id": 920,
+    "det_i": 1,
+    "conf": 0.6514222621917725,
+    "box_xyxy": [
+      1470.3927001953125,
+      1686.197021484375,
+      1763.489501953125,
+      1951.0882568359375
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1470.3927001953125,
+        1686.197021484375,
+        1763.489501953125,
+        1951.0882568359375
+      ],
+      "side": 351.716162109375,
+      "origin_xy": [
+        1441.0,
+        1643.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000966_full_det0.jpg": {
+    "name": "frame_000966_full_det0.jpg",
+    "frame_id": 966,
+    "det_i": 0,
+    "conf": 0.6112480163574219,
+    "box_xyxy": [
+      2737.280517578125,
+      1584.7374267578125,
+      3014.34765625,
+      1811.282470703125
+    ],
+    "crop_meta": {
+      "xyxy": [
+        2737.280517578125,
+        1584.7374267578125,
+        3014.34765625,
+        1811.282470703125
+      ],
+      "side": 332.48056640625,
+      "origin_xy": [
+        2710.0,
+        1532.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_000966_full_det1.jpg": {
+    "name": "frame_000966_full_det1.jpg",
+    "frame_id": 966,
+    "det_i": 1,
+    "conf": 0.6056656837463379,
+    "box_xyxy": [
+      1969.6929931640625,
+      1597.071044921875,
+      2265.793701171875,
+      1924.9527587890625
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1969.6929931640625,
+        1597.071044921875,
+        2265.793701171875,
+        1924.9527587890625
+      ],
+      "side": 393.458056640625,
+      "origin_xy": [
+        1921.0,
+        1564.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_001012_full_det0.jpg": {
+    "name": "frame_001012_full_det0.jpg",
+    "frame_id": 1012,
+    "det_i": 0,
+    "conf": 0.5674125552177429,
+    "box_xyxy": [
+      1371.5577392578125,
+      1634.9102783203125,
+      1573.0374755859375,
+      1886.438720703125
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1371.5577392578125,
+        1634.9102783203125,
+        1573.0374755859375,
+        1886.438720703125
+      ],
+      "side": 301.83413085937497,
+      "origin_xy": [
+        1321.0,
+        1610.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_001012_full_det1.jpg": {
+    "name": "frame_001012_full_det1.jpg",
+    "frame_id": 1012,
+    "det_i": 1,
+    "conf": 0.5347446799278259,
+    "box_xyxy": [
+      2731.538330078125,
+      1629.9654541015625,
+      3025.13134765625,
+      1883.42333984375
+    ],
+    "crop_meta": {
+      "xyxy": [
+        2731.538330078125,
+        1629.9654541015625,
+        3025.13134765625,
+        1883.42333984375
+      ],
+      "side": 352.31162109375,
+      "origin_xy": [
+        2702.0,
+        1581.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_001058_full_det0.jpg": {
+    "name": "frame_001058_full_det0.jpg",
+    "frame_id": 1058,
+    "det_i": 0,
+    "conf": 0.6331817507743835,
+    "box_xyxy": [
+      2017.9705810546875,
+      1720.686279296875,
+      2291.740478515625,
+      2047.8328857421875
+    ],
+    "crop_meta": {
+      "xyxy": [
+        2017.9705810546875,
+        1720.686279296875,
+        2291.740478515625,
+        2047.8328857421875
+      ],
+      "side": 392.575927734375,
+      "origin_xy": [
+        1959.0,
+        1688.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_001058_full_det1.jpg": {
+    "name": "frame_001058_full_det1.jpg",
+    "frame_id": 1058,
+    "det_i": 1,
+    "conf": 0.5667483806610107,
+    "box_xyxy": [
+      1466.138916015625,
+      1629.989501953125,
+      1801.5548095703125,
+      1885.7987060546875
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1466.138916015625,
+        1629.989501953125,
+        1801.5548095703125,
+        1885.7987060546875
+      ],
+      "side": 402.499072265625,
+      "origin_xy": [
+        1433.0,
+        1557.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_001104_full_det0.jpg": {
+    "name": "frame_001104_full_det0.jpg",
+    "frame_id": 1104,
+    "det_i": 0,
+    "conf": 0.6205190420150757,
+    "box_xyxy": [
+      1422.9940185546875,
+      1716.2115478515625,
+      1727.0343017578125,
+      1947.1961669921875
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1422.9940185546875,
+        1716.2115478515625,
+        1727.0343017578125,
+        1947.1961669921875
+      ],
+      "side": 364.84833984375,
+      "origin_xy": [
+        1393.0,
+        1649.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_001104_full_det1.jpg": {
+    "name": "frame_001104_full_det1.jpg",
+    "frame_id": 1104,
+    "det_i": 1,
+    "conf": 0.4967280328273773,
+    "box_xyxy": [
+      1941.8402099609375,
+      1623.1737060546875,
+      2273.95947265625,
+      1937.353759765625
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1941.8402099609375,
+        1623.1737060546875,
+        2273.95947265625,
+        1937.353759765625
+      ],
+      "side": 398.54311523437497,
+      "origin_xy": [
+        1909.0,
+        1581.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_001150_full_det0.jpg": {
+    "name": "frame_001150_full_det0.jpg",
+    "frame_id": 1150,
+    "det_i": 0,
+    "conf": 0.7322239875793457,
+    "box_xyxy": [
+      1313.960693359375,
+      1597.7958984375,
+      1605.5255126953125,
+      1871.3515625
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1313.960693359375,
+        1597.7958984375,
+        1605.5255126953125,
+        1871.3515625
+      ],
+      "side": 349.877783203125,
+      "origin_xy": [
+        1285.0,
+        1560.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_001150_full_det1.jpg": {
+    "name": "frame_001150_full_det1.jpg",
+    "frame_id": 1150,
+    "det_i": 1,
+    "conf": 0.6208057403564453,
+    "box_xyxy": [
+      1976.5230712890625,
+      1710.4481201171875,
+      2266.358154296875,
+      1951.377685546875
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1976.5230712890625,
+        1710.4481201171875,
+        2266.358154296875,
+        1951.377685546875
+      ],
+      "side": 347.802099609375,
+      "origin_xy": [
+        1948.0,
+        1657.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_001196_full_det0.jpg": {
+    "name": "frame_001196_full_det0.jpg",
+    "frame_id": 1196,
+    "det_i": 0,
+    "conf": 0.5377535820007324,
+    "box_xyxy": [
+      1966.0450439453125,
+      1881.4432373046875,
+      2202.98583984375,
+      2112.93505859375
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1966.0450439453125,
+        1881.4432373046875,
+        2202.98583984375,
+        2112.93505859375
+      ],
+      "side": 284.328955078125,
+      "origin_xy": [
+        1942.0,
+        1855.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_001242_full_det0.jpg": {
+    "name": "frame_001242_full_det0.jpg",
+    "frame_id": 1242,
+    "det_i": 0,
+    "conf": 0.39183127880096436,
+    "box_xyxy": [
+      1444.8994140625,
+      1828.1441650390625,
+      1747.2626953125,
+      2048.284912109375
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1444.8994140625,
+        1828.1441650390625,
+        1747.2626953125,
+        2048.284912109375
+      ],
+      "side": 362.8359375,
+      "origin_xy": [
+        1415.0,
+        1757.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_001288_full_det0.jpg": {
+    "name": "frame_001288_full_det0.jpg",
+    "frame_id": 1288,
+    "det_i": 0,
+    "conf": 0.6359900236129761,
+    "box_xyxy": [
+      1894.332763671875,
+      1696.282470703125,
+      2206.1455078125,
+      1912.8505859375
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1894.332763671875,
+        1696.282470703125,
+        2206.1455078125,
+        1912.8505859375
+      ],
+      "side": 374.17529296875,
+      "origin_xy": [
+        1863.0,
+        1617.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_001288_full_det1.jpg": {
+    "name": "frame_001288_full_det1.jpg",
+    "frame_id": 1288,
+    "det_i": 1,
+    "conf": 0.4406232237815857,
+    "box_xyxy": [
+      1458.9107666015625,
+      1731.2144775390625,
+      1770.938720703125,
+      1951.789794921875
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1458.9107666015625,
+        1731.2144775390625,
+        1770.938720703125,
+        1951.789794921875
+      ],
+      "side": 374.433544921875,
+      "origin_xy": [
+        1428.0,
+        1654.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_001334_full_det0.jpg": {
+    "name": "frame_001334_full_det0.jpg",
+    "frame_id": 1334,
+    "det_i": 0,
+    "conf": 0.5093108415603638,
+    "box_xyxy": [
+      1629.476318359375,
+      1669.9140625,
+      1884.371826171875,
+      1968.4154052734375
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1629.476318359375,
+        1669.9140625,
+        1884.371826171875,
+        1968.4154052734375
+      ],
+      "side": 358.201611328125,
+      "origin_xy": [
+        1578.0,
+        1640.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_001334_full_det1.jpg": {
+    "name": "frame_001334_full_det1.jpg",
+    "frame_id": 1334,
+    "det_i": 1,
+    "conf": 0.3729282021522522,
+    "box_xyxy": [
+      1875.106689453125,
+      1592.792724609375,
+      2195.355224609375,
+      1880.89013671875
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1875.106689453125,
+        1592.792724609375,
+        2195.355224609375,
+        1880.89013671875
+      ],
+      "side": 384.29824218749997,
+      "origin_xy": [
+        1843.0,
+        1545.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_001380_full_det0.jpg": {
+    "name": "frame_001380_full_det0.jpg",
+    "frame_id": 1380,
+    "det_i": 0,
+    "conf": 0.4672298729419708,
+    "box_xyxy": [
+      1897.5611572265625,
+      1622.3463134765625,
+      2258.7841796875,
+      1866.6971435546875
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1897.5611572265625,
+        1622.3463134765625,
+        2258.7841796875,
+        1866.6971435546875
+      ],
+      "side": 433.467626953125,
+      "origin_xy": [
+        1861.0,
+        1528.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_001380_full_det1.jpg": {
+    "name": "frame_001380_full_det1.jpg",
+    "frame_id": 1380,
+    "det_i": 1,
+    "conf": 0.42427176237106323,
+    "box_xyxy": [
+      1501.6241455078125,
+      1740.0068359375,
+      1728.578857421875,
+      1949.85546875
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1501.6241455078125,
+        1740.0068359375,
+        1728.578857421875,
+        1949.85546875
+      ],
+      "side": 272.345654296875,
+      "origin_xy": [
+        1479.0,
+        1709.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  },
+  "frame_001426_full_det0.jpg": {
+    "name": "frame_001426_full_det0.jpg",
+    "frame_id": 1426,
+    "det_i": 0,
+    "conf": 0.614007830619812,
+    "box_xyxy": [
+      1842.00048828125,
+      1634.999755859375,
+      2120.736572265625,
+      1860.652587890625
+    ],
+    "crop_meta": {
+      "xyxy": [
+        1842.00048828125,
+        1634.999755859375,
+        2120.736572265625,
+        1860.652587890625
+      ],
+      "side": 334.48330078124997,
+      "origin_xy": [
+        1814.0,
+        1581.0
+      ]
+    },
+    "padding": 1.2,
+    "purpose": "independent_spaced_eval_or_label_queue_NOT_for_training_until_split_frozen"
+  }
+}

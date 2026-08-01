@@ -1,0 +1,101 @@
+{
+  "locked_knife": "E3 + thick prior + bounded center-offset",
+  "ckpt": "data/04_train/corner_s9_e3_deep/best.pt",
+  "videos": {
+    "button_A": "data/05_test/stages/STAGE-S9_temporal_conditioned/e3_deep/button_A/VIEW_s9_short.mp4",
+    "clear_control": "data/05_test/stages/STAGE-S9_temporal_conditioned/e3_deep/clear_control/VIEW_s9_short.mp4"
+  },
+  "promote": false,
+  "A_identity_val_amodal_priority1": {
+    "B8.12a_heatmap": {
+      "mean": 25.27,
+      "median": 10.22,
+      "pck10": 0.487
+    },
+    "E3_thick_offfocus_hm": {
+      "mean": 19.58,
+      "pck10": 0.526
+    },
+    "E3_deep_hm": {
+      "mean": 18.74,
+      "median": 7.69,
+      "pck5": 0.316,
+      "pck10": 0.605,
+      "pck20": 0.724
+    },
+    "E3_deep_off": {
+      "mean": 50.23,
+      "median": 43.69,
+      "pck10": 0.053
+    },
+    "delta_hm_vs_B812a": {
+      "mean_px": -6.53,
+      "pck10": 0.118
+    }
+  },
+  "B_lineage": {
+    "E3_stageB": {
+      "epoch": 8,
+      "hm_mean": 32.7012,
+      "hm_pck10": 0.4013,
+      "off_mean": 75.6471,
+      "off_pck10": 0.0197
+    },
+    "E3_thick_offfocus": {
+      "epoch": 16,
+      "hm_mean": 19.5547,
+      "hm_pck10": 0.5263,
+      "off_mean": 63.1262,
+      "off_pck10": 0.0395
+    },
+    "E3_deep": {
+      "epoch": 17,
+      "hm_mean": 18.7374,
+      "hm_pck10": 0.6053,
+      "off_mean": 50.2316,
+      "off_pck10": 0.0526
+    }
+  },
+  "C_button_A": {
+    "thick_off": {
+      "cross": 2.451,
+      "collapse": 0.08,
+      "step": 348.3
+    },
+    "deep_hm": {
+      "cross": 2.839,
+      "collapse": 0.045,
+      "step": 177.9
+    },
+    "deep_off": {
+      "cross": 2.304,
+      "collapse": 0.054,
+      "step": 207.3
+    },
+    "T34": {
+      "cross": 2.16,
+      "collapse": 0.062,
+      "step": 41.7
+    }
+  },
+  "D_clear_control": {
+    "deep_hm": {
+      "cross": 2.932,
+      "collapse": 0.017,
+      "step": 211.3
+    },
+    "deep_off": {
+      "cross": 2.401,
+      "collapse": 0.076,
+      "step": 263.6
+    }
+  },
+  "verdict": {
+    "heatmap_identity_beats_B812a": true,
+    "offset_identity_ready": false,
+    "structure_near_T34": true,
+    "step_near_T34": false,
+    "promote": false,
+    "summary": "深度推进有效：hm 相对 B8.12a mean 25.3→18.7、PCK@10 0.487→0.605；button_A offset cross 2.30≈T34 2.16。offset 身份与 step 未过闸，不晋升。"
+  }
+}
