@@ -1,0 +1,44 @@
+{
+  "freeze_soft_mp4": {
+    "path": "data/05_test/stages/STAGE-B9_softface_v1_frozen/VIEW_B9_B8.12a_softface_all8_ema0_full.mp4",
+    "sha256": "5b0fca0af07e8e26f85b0bac64e30b18c43c548ededd299b743621e84c2ba441",
+    "bytes": 34417639
+  },
+  "freeze_soft_json": {
+    "path": "data/05_test/stages/STAGE-B9_softface_v1_frozen/VIEW_B9_B8.12a_softface_all8_ema0_full.json",
+    "sha256": "6247309222c8a5096de7749b4c1ef1251d0bf9311d1ffcf468df6eb13b8ef35e",
+    "bytes": 1107
+  },
+  "ckpt_b812a": {
+    "path": "data/04_train/corner_heatmap_v3_b8_12a_from11a/best.pt",
+    "sha256": "5617ebe04d84d95035e781c8933686c4382bb89ebc221fc8a38aed7c0451787a",
+    "bytes": 46205260
+  },
+  "ckpt_yolo": {
+    "path": "data/04_train/yolo_action4_b1c_mix/weights/best.pt",
+    "sha256": "032b0a0d3e565c8403c70f223e50a51b04c4c637bcd72acd86a66d67d6fddc7c",
+    "bytes": 6235299
+  },
+  "soft_face_complete.py": {
+    "path": "scripts/05_test/soft_face_complete.py",
+    "sha256": "368ba30c889f24a08c0450ccd742d59320b50615eb73c818a9740d29c9524de7",
+    "bytes": 9951
+  },
+  "run_video_cube_overlay.py": {
+    "path": "scripts/05_test/run_video_cube_overlay.py",
+    "sha256": "2ac5433409c0478f72ebcb28598c5b4e4511402b3f2dd3761449de90cff29e9f",
+    "bytes": 30505
+  },
+  "video": {
+    "path": "data/00_raw/test_video/head_left_rgb_raw.mp4",
+    "sha256": "016628eca2887220080d823f65d4f9c520ded71be363dbbbee95e175df7bd3e8",
+    "bytes": 290381862
+  },
+  "outer_delivery_mp4": {
+    "path": "data/05_test/VIEW_B9_B8.12a_softface_all8_ema0_full.mp4",
+    "sha256": "ea86f8604f8260bc0796ccf382a7bf4428b315daadd88c1426f30b14b1e7f85d",
+    "bytes": 34506308
+  },
+  "note": "B9.1 baseline T1 uses STAGE-B9_softface_v1_frozen + --soft-face-version v1; do not overwrite freeze",
+  "created_at": "2026-07-31T17:19:50.765002+00:00"
+}

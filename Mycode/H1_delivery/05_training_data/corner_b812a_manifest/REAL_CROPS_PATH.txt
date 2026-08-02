@@ -1,0 +1,2 @@
+ORIGINAL_PATH=/home/shennanfeng/Desktop/3D-vision_project/data/03_network/bb8_v3_b8_spaced_mix_pad120_v2/real_spaced_crops
+n_crops=51

@@ -1,0 +1,5 @@
+path: /home/shennanfeng/Desktop/3D-vision_project/data/03_network/yolo_action4_b1c_mix
+train: images/train
+val: images/val
+names:
+  0: action4

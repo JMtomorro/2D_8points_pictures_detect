@@ -1,0 +1,19 @@
+# Delivery H1 = T3.4 temporal structure + family_hysteresis=h1 + det-evidence-gate
+# corner EMA = 0 (smoothing is structural, not EMA glue)
+
+--video data/00_raw/test_video/head_left_rgb_raw.mp4
+--detector data/04_train/yolo_action4_b1c_mix/weights/best.pt
+--corner-ckpt data/04_train/corner_heatmap_v3_b8_12a_from11a/best.pt
+--corner-decoder local_softargmax
+--crop-padding 1.20
+--draw-mode corners
+--ema 0
+--stride 2
+--temporal-structure t3.4
+--ref-bank data/05_test/stages/STAGE-B9_1_temporal_trial/ref_bank_v1.json
+--reliability-calib data/05_test/stages/STAGE-B9_1_temporal_trial/reliability_calibration.json
+--det-evidence-gate
+--det-evidence-topk 5
+--det-evidence-min-peak 0.40
+--det-evidence-min-score 0.18
+--family-hysteresis h1

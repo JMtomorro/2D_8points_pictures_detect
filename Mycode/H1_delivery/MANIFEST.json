@@ -1,0 +1,857 @@
+{
+  "package": "H1_delivery",
+  "delivery_level": "T3.4+H1",
+  "metrics": {
+    "cross": 2.202,
+    "step": 35.2
+  },
+  "n_entries": 169,
+  "total_bytes_files": 212185117,
+  "entries": [
+    {
+      "path": "01_design_docs/0730晚上过夜训练.md",
+      "type": "file",
+      "bytes": 15164
+    },
+    {
+      "path": "01_design_docs/0730稳定立体八角框攻坚.md",
+      "type": "file",
+      "bytes": 42461
+    },
+    {
+      "path": "01_design_docs/0731_B9参考条件化结构化时序八角点执行规划.md",
+      "type": "file",
+      "bytes": 35119
+    },
+    {
+      "path": "01_design_docs/0731目标冻结_二维角点检测.md",
+      "type": "file",
+      "bytes": 3338
+    },
+    {
+      "path": "01_design_docs/0801_B9.1局部错点与遮挡时序过夜攻坚.md",
+      "type": "file",
+      "bytes": 35835
+    },
+    {
+      "path": "01_design_docs/0801_下一次飞跃瓶颈与时序条件化训练规划.md",
+      "type": "file",
+      "bytes": 32746
+    },
+    {
+      "path": "01_design_docs/COMPARE_STAGE_A_mesh_ab_summary.md",
+      "type": "file",
+      "bytes": 3271
+    },
+    {
+      "path": "01_design_docs/OVERNIGHT_SUMMARY.md",
+      "type": "file",
+      "bytes": 5816
+    },
+    {
+      "path": "01_design_docs/STAGE_B9_1_README.md",
+      "type": "file",
+      "bytes": 1033
+    },
+    {
+      "path": "01_design_docs/diary_0731.md",
+      "type": "file",
+      "bytes": 11163
+    },
+    {
+      "path": "01_design_docs/diary_0801.md",
+      "type": "file",
+      "bytes": 38257
+    },
+    {
+      "path": "02_code/compare_tools/compare_b9_1_temporal.py",
+      "type": "file",
+      "bytes": 4672
+    },
+    {
+      "path": "02_code/compare_tools/compare_b9_soft_face_vs_raw.py",
+      "type": "file",
+      "bytes": 7064
+    },
+    {
+      "path": "02_code/compare_tools/eval_s10_h1_shell.py",
+      "type": "file",
+      "bytes": 9192
+    },
+    {
+      "path": "02_code/compare_tools/make_b9_1_contact_sheet.py",
+      "type": "file",
+      "bytes": 2916
+    },
+    {
+      "path": "02_code/inference/calibrate_corner_reliability.py",
+      "type": "file",
+      "bytes": 6382
+    },
+    {
+      "path": "02_code/inference/geo_assign_corners.py",
+      "type": "file",
+      "bytes": 12924
+    },
+    {
+      "path": "02_code/inference/infer_crop_pose.py",
+      "type": "file",
+      "bytes": 11081
+    },
+    {
+      "path": "02_code/inference/ref_shape_prior.py",
+      "type": "file",
+      "bytes": 4498
+    },
+    {
+      "path": "02_code/inference/run_video_cube_overlay.py",
+      "type": "file",
+      "bytes": 53002
+    },
+    {
+      "path": "02_code/inference/soft_face_complete.py",
+      "type": "file",
+      "bytes": 9951
+    },
+    {
+      "path": "02_code/inference/soft_face_temporal_v2.py",
+      "type": "file",
+      "bytes": 28900
+    },
+    {
+      "path": "02_code/runners/activate_hccepose.sh",
+      "type": "file",
+      "bytes": 892
+    },
+    {
+      "path": "02_code/runners/run_b9_1_overnight.sh",
+      "type": "file",
+      "bytes": 13587
+    },
+    {
+      "path": "02_code/runners/run_s9_0_family_hyst.sh",
+      "type": "file",
+      "bytes": 5583
+    },
+    {
+      "path": "02_code/train_corner/run_b8_10_softvis_assess.sh",
+      "type": "file",
+      "bytes": 6369
+    },
+    {
+      "path": "02_code/train_corner/run_b8_11_exclusivity.sh",
+      "type": "file",
+      "bytes": 5161
+    },
+    {
+      "path": "02_code/train_corner/run_b8_12_spaced_relabel.sh",
+      "type": "file",
+      "bytes": 5426
+    },
+    {
+      "path": "02_code/train_corner/run_b8_8_visibility_fix.sh",
+      "type": "file",
+      "bytes": 4478
+    },
+    {
+      "path": "02_code/train_corner/run_b8_9_hard_focus.sh",
+      "type": "file",
+      "bytes": 5760
+    },
+    {
+      "path": "02_code/train_corner/train_corner_heatmap_v3.py",
+      "type": "file",
+      "bytes": 26880
+    },
+    {
+      "path": "02_code/train_corner/train_corner_vis_v1.py",
+      "type": "file",
+      "bytes": 27093
+    },
+    {
+      "path": "02_code/train_detector/SOURCE_SCRIPT_CANDIDATES.txt",
+      "type": "file",
+      "bytes": 0
+    },
+    {
+      "path": "03_configs/BASELINE_SEGMENTS.json",
+      "type": "file",
+      "bytes": 3197
+    },
+    {
+      "path": "03_configs/H1_INFER_FLAGS.txt",
+      "type": "file",
+      "bytes": 737
+    },
+    {
+      "path": "03_configs/INPUT_HASHES.json",
+      "type": "file",
+      "bytes": 1802
+    },
+    {
+      "path": "03_configs/corner_b812a_run_config.json",
+      "type": "file",
+      "bytes": 1520
+    },
+    {
+      "path": "03_configs/ref_bank_v1.json",
+      "type": "file",
+      "bytes": 1640
+    },
+    {
+      "path": "03_configs/reliability_calibration.json",
+      "type": "file",
+      "bytes": 677
+    },
+    {
+      "path": "03_configs/yolo_b1c_args.yaml",
+      "type": "file",
+      "bytes": 1674
+    },
+    {
+      "path": "04_weights/corner_b812a/best.pt",
+      "type": "file",
+      "bytes": 46205260
+    },
+    {
+      "path": "04_weights/corner_b812a/last.pt",
+      "type": "file",
+      "bytes": 46205260
+    },
+    {
+      "path": "04_weights/corner_lineage_b811a/best.pt",
+      "type": "file",
+      "bytes": 46205260
+    },
+    {
+      "path": "04_weights/detector/best.pt",
+      "type": "file",
+      "bytes": 6235299
+    },
+    {
+      "path": "04_weights/detector_lineage_b1b/MISSING.txt",
+      "type": "file",
+      "bytes": 12
+    },
+    {
+      "path": "05_training_data/corner_b812a_manifest/REAL_CROPS_PATH.txt",
+      "type": "file",
+      "bytes": 134
+    },
+    {
+      "path": "05_training_data/corner_b812a_manifest/VIEW_real_spaced_labels.jpg",
+      "type": "file",
+      "bytes": 1039808
+    },
+    {
+      "path": "05_training_data/corner_b812a_manifest/audit.json",
+      "type": "file",
+      "bytes": 1146
+    },
+    {
+      "path": "05_training_data/corner_b812a_manifest/manifest.jsonl",
+      "type": "file",
+      "bytes": 1320186
+    },
+    {
+      "path": "05_training_data/corner_b812a_manifest/real_only_manifest.jsonl",
+      "type": "file",
+      "bytes": 155129
+    },
+    {
+      "path": "05_training_data/corner_b812a_manifest/real_spaced_crops_SYMLINK",
+      "type": "symlink",
+      "target": "/home/shennanfeng/Desktop/3D-vision_project/data/03_network/bb8_v3_b8_spaced_mix_pad120_v2/real_spaced_crops"
+    },
+    {
+      "path": "05_training_data/corner_b812a_manifest/skipped_empty.json",
+      "type": "file",
+      "bytes": 394
+    },
+    {
+      "path": "05_training_data/yolo_b1c/DATASET_PATH.txt",
+      "type": "file",
+      "bytes": 90
+    },
+    {
+      "path": "05_training_data/yolo_b1c/DIR_LISTING.txt",
+      "type": "file",
+      "bytes": 400
+    },
+    {
+      "path": "05_training_data/yolo_b1c/data.yaml",
+      "type": "file",
+      "bytes": 143
+    },
+    {
+      "path": "05_training_data/yolo_b1c/dataset_SYMLINK",
+      "type": "symlink",
+      "target": "/home/shennanfeng/Desktop/3D-vision_project/data/03_network/yolo_action4_b1c_mix"
+    },
+    {
+      "path": "05_training_process/corner_b812a/history.json",
+      "type": "file",
+      "bytes": 21574
+    },
+    {
+      "path": "05_training_process/corner_b812a/run_config.json",
+      "type": "file",
+      "bytes": 1520
+    },
+    {
+      "path": "05_training_process/corner_b812a/summary.json",
+      "type": "file",
+      "bytes": 3551
+    },
+    {
+      "path": "05_training_process/corner_b812a/training_curves.png",
+      "type": "file",
+      "bytes": 122159
+    },
+    {
+      "path": "05_training_process/corner_b812a/val_predictions.jsonl",
+      "type": "file",
+      "bytes": 114797
+    },
+    {
+      "path": "05_training_process/detector/BoxF1_curve.png",
+      "type": "file",
+      "bytes": 110395
+    },
+    {
+      "path": "05_training_process/detector/BoxPR_curve.png",
+      "type": "file",
+      "bytes": 86570
+    },
+    {
+      "path": "05_training_process/detector/BoxP_curve.png",
+      "type": "file",
+      "bytes": 102861
+    },
+    {
+      "path": "05_training_process/detector/BoxR_curve.png",
+      "type": "file",
+      "bytes": 105552
+    },
+    {
+      "path": "05_training_process/detector/args.yaml",
+      "type": "file",
+      "bytes": 1674
+    },
+    {
+      "path": "05_training_process/detector/confusion_matrix.png",
+      "type": "file",
+      "bytes": 95166
+    },
+    {
+      "path": "05_training_process/detector/confusion_matrix_normalized.png",
+      "type": "file",
+      "bytes": 98743
+    },
+    {
+      "path": "05_training_process/detector/labels.jpg",
+      "type": "file",
+      "bytes": 108145
+    },
+    {
+      "path": "05_training_process/detector/results.csv",
+      "type": "file",
+      "bytes": 6148
+    },
+    {
+      "path": "05_training_process/detector/results.png",
+      "type": "file",
+      "bytes": 408583
+    },
+    {
+      "path": "05_training_process/detector/train_batch0.jpg",
+      "type": "file",
+      "bytes": 450045
+    },
+    {
+      "path": "05_training_process/detector/train_batch1.jpg",
+      "type": "file",
+      "bytes": 315151
+    },
+    {
+      "path": "05_training_process/detector/train_batch1440.jpg",
+      "type": "file",
+      "bytes": 330615
+    },
+    {
+      "path": "05_training_process/detector/train_batch1441.jpg",
+      "type": "file",
+      "bytes": 387314
+    },
+    {
+      "path": "05_training_process/detector/train_batch1442.jpg",
+      "type": "file",
+      "bytes": 313897
+    },
+    {
+      "path": "05_training_process/detector/val_batch0_labels.jpg",
+      "type": "file",
+      "bytes": 336761
+    },
+    {
+      "path": "05_training_process/detector/val_batch0_pred.jpg",
+      "type": "file",
+      "bytes": 356335
+    },
+    {
+      "path": "05_training_process/detector/val_batch1_labels.jpg",
+      "type": "file",
+      "bytes": 348941
+    },
+    {
+      "path": "05_training_process/detector/val_batch1_pred.jpg",
+      "type": "file",
+      "bytes": 367687
+    },
+    {
+      "path": "05_training_process/detector/val_batch2_labels.jpg",
+      "type": "file",
+      "bytes": 296408
+    },
+    {
+      "path": "05_training_process/detector/val_batch2_pred.jpg",
+      "type": "file",
+      "bytes": 307592
+    },
+    {
+      "path": "06_process_stages/B9_1_overnight/BASELINE_SEGMENTS.json",
+      "type": "file",
+      "bytes": 3197
+    },
+    {
+      "path": "06_process_stages/B9_1_overnight/COMPARE_B9_1_ALL.json",
+      "type": "file",
+      "bytes": 15895
+    },
+    {
+      "path": "06_process_stages/B9_1_overnight/COMPARE_static_soft_v1.json",
+      "type": "file",
+      "bytes": 5058
+    },
+    {
+      "path": "06_process_stages/B9_1_overnight/DONE_S0.json",
+      "type": "file",
+      "bytes": 64
+    },
+    {
+      "path": "06_process_stages/B9_1_overnight/DONE_S1.json",
+      "type": "file",
+      "bytes": 64
+    },
+    {
+      "path": "06_process_stages/B9_1_overnight/DONE_S2.json",
+      "type": "file",
+      "bytes": 64
+    },
+    {
+      "path": "06_process_stages/B9_1_overnight/DONE_S5_static.json",
+      "type": "file",
+      "bytes": 71
+    },
+    {
+      "path": "06_process_stages/B9_1_overnight/DONE_S7_full.json",
+      "type": "file",
+      "bytes": 69
+    },
+    {
+      "path": "06_process_stages/B9_1_overnight/DONE_T2_raw_guard.json",
+      "type": "file",
+      "bytes": 74
+    },
+    {
+      "path": "06_process_stages/B9_1_overnight/DONE_T3_multiface.json",
+      "type": "file",
+      "bytes": 74
+    },
+    {
+      "path": "06_process_stages/B9_1_overnight/DONE_T4_causal.json",
+      "type": "file",
+      "bytes": 71
+    },
+    {
+      "path": "06_process_stages/B9_1_overnight/DONE_T5_offline.json",
+      "type": "file",
+      "bytes": 72
+    },
+    {
+      "path": "06_process_stages/B9_1_overnight/FINAL_CAUSAL.json",
+      "type": "file",
+      "bytes": 1699
+    },
+    {
+      "path": "06_process_stages/B9_1_overnight/FINAL_TRIAL_BEST.json",
+      "type": "file",
+      "bytes": 1964
+    },
+    {
+      "path": "06_process_stages/B9_1_overnight/INPUT_HASHES.json",
+      "type": "file",
+      "bytes": 1802
+    },
+    {
+      "path": "06_process_stages/B9_1_overnight/OVERNIGHT_SUMMARY.md",
+      "type": "file",
+      "bytes": 5816
+    },
+    {
+      "path": "06_process_stages/B9_1_overnight/README.md",
+      "type": "file",
+      "bytes": 1033
+    },
+    {
+      "path": "06_process_stages/B9_1_overnight/ref_bank_v1.json",
+      "type": "file",
+      "bytes": 1640
+    },
+    {
+      "path": "06_process_stages/B9_1_overnight/reliability_calibration.json",
+      "type": "file",
+      "bytes": 677
+    },
+    {
+      "path": "06_process_stages/S9_0_family_hyst/H0_off/FINAL_H0_off.json",
+      "type": "file",
+      "bytes": 2075
+    },
+    {
+      "path": "06_process_stages/S9_0_family_hyst/H0_off/VIEW_button_A.json",
+      "type": "file",
+      "bytes": 1929
+    },
+    {
+      "path": "06_process_stages/S9_0_family_hyst/H0_off/VIEW_button_B.json",
+      "type": "file",
+      "bytes": 1926
+    },
+    {
+      "path": "06_process_stages/S9_0_family_hyst/H0_off/VIEW_clear_control.json",
+      "type": "file",
+      "bytes": 1928
+    },
+    {
+      "path": "06_process_stages/S9_0_family_hyst/H0_off/VIEW_end.json",
+      "type": "file",
+      "bytes": 1922
+    },
+    {
+      "path": "06_process_stages/S9_0_family_hyst/H0_off/VIEW_open.json",
+      "type": "file",
+      "bytes": 1931
+    },
+    {
+      "path": "06_process_stages/S9_0_family_hyst/H2_hyst/FINAL_H2_hyst.json",
+      "type": "file",
+      "bytes": 2019
+    },
+    {
+      "path": "06_process_stages/S9_0_family_hyst/H2_hyst/VIEW_button_A.json",
+      "type": "file",
+      "bytes": 1981
+    },
+    {
+      "path": "06_process_stages/S9_0_family_hyst/H2_hyst/VIEW_button_B.json",
+      "type": "file",
+      "bytes": 1989
+    },
+    {
+      "path": "06_process_stages/S9_0_family_hyst/H2_hyst/VIEW_clear_control.json",
+      "type": "file",
+      "bytes": 2004
+    },
+    {
+      "path": "06_process_stages/S9_0_family_hyst/H2_hyst/VIEW_end.json",
+      "type": "file",
+      "bytes": 1983
+    },
+    {
+      "path": "06_process_stages/S9_0_family_hyst/H2_hyst/VIEW_open.json",
+      "type": "file",
+      "bytes": 2001
+    },
+    {
+      "path": "06_process_stages/T3_4_baseline/FINAL_T34.json",
+      "type": "file",
+      "bytes": 1964
+    },
+    {
+      "path": "06_process_stages/T3_4_baseline/FINAL_T34.jsonl",
+      "type": "file",
+      "bytes": 6065570
+    },
+    {
+      "path": "06_process_stages/T3_4_baseline/FINAL_T34.mp4",
+      "type": "symlink",
+      "target": "/home/shennanfeng/Desktop/3D-vision_project/data/05_test/stages/STAGE-B9_1_temporal_trial/T3_4_ref_shape/FINAL_T34.mp4"
+    },
+    {
+      "path": "06_process_stages/T3_4_baseline/VIEW_button_A.json",
+      "type": "file",
+      "bytes": 1929
+    },
+    {
+      "path": "06_process_stages/T3_4_baseline/VIEW_button_B.json",
+      "type": "file",
+      "bytes": 1926
+    },
+    {
+      "path": "06_process_stages/T3_4_baseline/VIEW_clear_control.json",
+      "type": "file",
+      "bytes": 1928
+    },
+    {
+      "path": "06_process_stages/T3_4_baseline/VIEW_end.json",
+      "type": "file",
+      "bytes": 1922
+    },
+    {
+      "path": "06_process_stages/T3_4_baseline/VIEW_open.json",
+      "type": "file",
+      "bytes": 1931
+    },
+    {
+      "path": "06_process_stages/runtime_logs/H0_off_full.log",
+      "type": "file",
+      "bytes": 1963
+    },
+    {
+      "path": "06_process_stages/runtime_logs/H1_hyst_button_A.log",
+      "type": "file",
+      "bytes": 1981
+    },
+    {
+      "path": "06_process_stages/runtime_logs/H1_hyst_button_B.log",
+      "type": "file",
+      "bytes": 1989
+    },
+    {
+      "path": "06_process_stages/runtime_logs/H1_hyst_clear_control.log",
+      "type": "file",
+      "bytes": 2004
+    },
+    {
+      "path": "06_process_stages/runtime_logs/H1_hyst_end.log",
+      "type": "file",
+      "bytes": 1983
+    },
+    {
+      "path": "06_process_stages/runtime_logs/H1_hyst_full.log",
+      "type": "file",
+      "bytes": 2020
+    },
+    {
+      "path": "06_process_stages/runtime_logs/H1_hyst_open.log",
+      "type": "file",
+      "bytes": 2000
+    },
+    {
+      "path": "06_process_stages/runtime_logs/H2_hyst_button_A.log",
+      "type": "file",
+      "bytes": 1981
+    },
+    {
+      "path": "06_process_stages/runtime_logs/H2_hyst_button_B.log",
+      "type": "file",
+      "bytes": 1989
+    },
+    {
+      "path": "06_process_stages/runtime_logs/H2_hyst_clear_control.log",
+      "type": "file",
+      "bytes": 2004
+    },
+    {
+      "path": "06_process_stages/runtime_logs/H2_hyst_end.log",
+      "type": "file",
+      "bytes": 1983
+    },
+    {
+      "path": "06_process_stages/runtime_logs/H2_hyst_full.log",
+      "type": "file",
+      "bytes": 2019
+    },
+    {
+      "path": "06_process_stages/runtime_logs/H2_hyst_open.log",
+      "type": "file",
+      "bytes": 2001
+    },
+    {
+      "path": "06_process_stages/runtime_logs/e1_weak_train.log",
+      "type": "file",
+      "bytes": 8841
+    },
+    {
+      "path": "06_process_stages/runtime_logs/nohup.out",
+      "type": "file",
+      "bytes": 8848
+    },
+    {
+      "path": "06_process_stages/runtime_logs/objectness_mine.log",
+      "type": "file",
+      "bytes": 560
+    },
+    {
+      "path": "06_process_stages/runtime_logs/run.log",
+      "type": "file",
+      "bytes": 146
+    },
+    {
+      "path": "07_results/buckets/VIEW_button_A.json",
+      "type": "file",
+      "bytes": 1981
+    },
+    {
+      "path": "07_results/buckets/VIEW_button_A.mp4",
+      "type": "file",
+      "bytes": 3175640
+    },
+    {
+      "path": "07_results/buckets/VIEW_button_B.json",
+      "type": "file",
+      "bytes": 1989
+    },
+    {
+      "path": "07_results/buckets/VIEW_button_B.mp4",
+      "type": "file",
+      "bytes": 1853473
+    },
+    {
+      "path": "07_results/buckets/VIEW_clear_control.json",
+      "type": "file",
+      "bytes": 2004
+    },
+    {
+      "path": "07_results/buckets/VIEW_clear_control.mp4",
+      "type": "file",
+      "bytes": 2632091
+    },
+    {
+      "path": "07_results/buckets/VIEW_end.json",
+      "type": "file",
+      "bytes": 1983
+    },
+    {
+      "path": "07_results/buckets/VIEW_end.mp4",
+      "type": "file",
+      "bytes": 3521430
+    },
+    {
+      "path": "07_results/buckets/VIEW_open.json",
+      "type": "file",
+      "bytes": 2000
+    },
+    {
+      "path": "07_results/buckets/VIEW_open.mp4",
+      "type": "file",
+      "bytes": 1600008
+    },
+    {
+      "path": "07_results/buckets/button_A.jsonl",
+      "type": "file",
+      "bytes": 261413
+    },
+    {
+      "path": "07_results/buckets/button_B.jsonl",
+      "type": "file",
+      "bytes": 236026
+    },
+    {
+      "path": "07_results/buckets/clear_control.jsonl",
+      "type": "file",
+      "bytes": 396043
+    },
+    {
+      "path": "07_results/buckets/end.jsonl",
+      "type": "file",
+      "bytes": 439089
+    },
+    {
+      "path": "07_results/buckets/open.jsonl",
+      "type": "file",
+      "bytes": 280267
+    },
+    {
+      "path": "07_results/full/FINAL_H1_hyst.json",
+      "type": "file",
+      "bytes": 2020
+    },
+    {
+      "path": "07_results/full/FINAL_H1_hyst.jsonl",
+      "type": "file",
+      "bytes": 4243387
+    },
+    {
+      "path": "07_results/full/FINAL_H1_hyst_STAGE_COPY.mp4",
+      "type": "symlink",
+      "target": "/home/shennanfeng/Desktop/3D-vision_project/data/05_test/stages/STAGE-B9_1_temporal_trial/S9_0_family_hyst/H1_hyst/FINAL_H1_hyst.mp4"
+    },
+    {
+      "path": "07_results/full/VIEW_B9_1_T3.4_H1_full.json",
+      "type": "file",
+      "bytes": 2020
+    },
+    {
+      "path": "07_results/full/VIEW_B9_1_T3.4_H1_full.mp4",
+      "type": "file",
+      "bytes": 34262781
+    },
+    {
+      "path": "07_results/metrics/COMPARE_E3_FUSE.json",
+      "type": "file",
+      "bytes": 862
+    },
+    {
+      "path": "07_results/metrics/COMPARE_E3_STABLE.json",
+      "type": "file",
+      "bytes": 1178
+    },
+    {
+      "path": "07_results/metrics/COMPARE_S10_H1_SHELL.json",
+      "type": "file",
+      "bytes": 1445
+    },
+    {
+      "path": "07_results/metrics/COMPARE_S9_0.json",
+      "type": "file",
+      "bytes": 7821
+    },
+    {
+      "path": "07_results/metrics/COMPARE_S9_ITERATIONS.json",
+      "type": "file",
+      "bytes": 3623
+    },
+    {
+      "path": "07_results/metrics/COMPARE_STAGE_A_mesh_ab_summary.md",
+      "type": "file",
+      "bytes": 3271
+    },
+    {
+      "path": "08_inputs/README.txt",
+      "type": "file",
+      "bytes": 230
+    },
+    {
+      "path": "08_inputs/head_left_rgb_raw.mp4",
+      "type": "symlink",
+      "target": "/home/shennanfeng/Desktop/3D-vision_project/data/00_raw/test_video/head_left_rgb_raw.mp4"
+    },
+    {
+      "path": "09_reproduce/run_H1_full.sh",
+      "type": "file",
+      "bytes": 1088
+    },
+    {
+      "path": "09_reproduce/run_s9_0_family_hyst_ORIGINAL.sh",
+      "type": "file",
+      "bytes": 5583
+    },
+    {
+      "path": "README.md",
+      "type": "file",
+      "bytes": 5831
+    }
+  ]
+}

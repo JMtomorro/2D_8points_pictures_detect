@@ -1,0 +1,47 @@
+{
+  "philosophy": {
+    "H1": "老师 B8.12a + 时序后处理临摹升级（可交付）",
+    "E3": "规划飞跃方案：可训练上一帧后验条件化网络（阶段试验）"
+  },
+  "val_identity": {
+    "E3_deep": {
+      "hm_pck10": 0.605,
+      "hm_mean": 18.74
+    },
+    "E3_stable": {
+      "hm_pck10": 0.625,
+      "hm_mean": 17.49
+    }
+  },
+  "button_A_hm": {
+    "deep_raw": {
+      "cross": 2.817,
+      "step": 172.0
+    },
+    "stable_iou_ema": {
+      "cross": 2.371,
+      "step": 26.3
+    }
+  },
+  "full_hm": {
+    "E3_deep_raw": {
+      "cross": 3.088,
+      "step": 235.2
+    },
+    "E3_stable_iou_ema": {
+      "cross": 2.611,
+      "step": 35.2
+    },
+    "H1_delivery": {
+      "cross": 2.202,
+      "step": 35.2
+    }
+  },
+  "videos": {
+    "button_A": "data/05_test/result/video/VIEW_S9_E3_stable_button_A.mp4",
+    "full": "data/05_test/result/video/VIEW_S9_E3_stable_full_heatmap.mp4",
+    "H1": "data/05_test/result/video/VIEW_B9_1_T3.4_H1_full.mp4"
+  },
+  "promote": false,
+  "note": "稳定刀有效：全片 step 235→35≈H1；cross 3.09→2.61 仍略差于 H1。推理 IoU+EMA 单独记账，网络侧 L_temp/struct 亦略抬身份。"
+}

@@ -1,0 +1,14 @@
+{
+  "reason": "user confirmed empty background / no Action4 in crop",
+  "names": [
+    "frame_000138_full_det0.jpg",
+    "frame_000138_full_det1.jpg",
+    "frame_000782_full_det1.jpg",
+    "frame_000828_full_det1.jpg",
+    "frame_000874_full_det1.jpg",
+    "frame_000920_full_det0.jpg",
+    "frame_000966_full_det0.jpg",
+    "frame_001012_full_det1.jpg",
+    "frame_001150_full_det0.jpg"
+  ]
+}

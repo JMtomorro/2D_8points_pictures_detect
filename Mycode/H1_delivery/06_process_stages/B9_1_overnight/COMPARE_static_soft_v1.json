@@ -1,0 +1,184 @@
+{
+  "purpose": "B9 lite: soft face completion vs B8.12a raw on real crops",
+  "ckpt": "/home/shennanfeng/Desktop/3D-vision_project/data/04_train/corner_heatmap_v3_b8_12a_from11a/best.pt",
+  "domains": {
+    "real_adapt": {
+      "raw": {
+        "n": 18,
+        "vis_mean": 8.56580127026466,
+        "vis_median": 6.399717513011305,
+        "pck@10": 0.8014184397163121,
+        "cross_sum": 47,
+        "collapse_sum": 2,
+        "cross_per_inst": 2.611111111111111,
+        "collapse_per_inst": 0.1111111111111111
+      },
+      "soft": {
+        "n": 18,
+        "vis_mean": 9.687632983912131,
+        "vis_median": 6.787500370833364,
+        "pck@10": 0.7588652482269503,
+        "cross_sum": 39,
+        "collapse_sum": 2,
+        "cross_per_inst": 2.1666666666666665,
+        "collapse_per_inst": 0.1111111111111111,
+        "applied": 17
+      }
+    },
+    "real_final": {
+      "raw": {
+        "n": 4,
+        "vis_mean": 43.475613622909606,
+        "vis_median": 11.247639676145933,
+        "pck@10": 0.46875,
+        "cross_sum": 12,
+        "collapse_sum": 2,
+        "cross_per_inst": 3.0,
+        "collapse_per_inst": 0.5
+      },
+      "soft": {
+        "n": 4,
+        "vis_mean": 38.39484946394875,
+        "vis_median": 11.247639676145933,
+        "pck@10": 0.46875,
+        "cross_sum": 12,
+        "collapse_sum": 3,
+        "cross_per_inst": 3.0,
+        "collapse_per_inst": 0.75,
+        "applied": 2
+      }
+    },
+    "real_hard_b8": {
+      "raw": {
+        "n": 20,
+        "vis_mean": 2.853587735393992,
+        "vis_median": 2.4808787277297957,
+        "pck@10": 1.0,
+        "cross_sum": 85,
+        "collapse_sum": 6,
+        "cross_per_inst": 4.25,
+        "collapse_per_inst": 0.3
+      },
+      "soft": {
+        "n": 20,
+        "vis_mean": 2.853587735393992,
+        "vis_median": 2.4808787277297957,
+        "pck@10": 1.0,
+        "cross_sum": 60,
+        "collapse_sum": 3,
+        "cross_per_inst": 3.0,
+        "collapse_per_inst": 0.15,
+        "applied": 13
+      }
+    },
+    "real_hard_holdout": {
+      "raw": {
+        "n": 4,
+        "vis_mean": 14.399371538195965,
+        "vis_median": 9.280095513541688,
+        "pck@10": 0.5454545454545454,
+        "cross_sum": 16,
+        "collapse_sum": 4,
+        "cross_per_inst": 4.0,
+        "collapse_per_inst": 1.0
+      },
+      "soft": {
+        "n": 4,
+        "vis_mean": 14.399371538195965,
+        "vis_median": 9.280095513541688,
+        "pck@10": 0.5454545454545454,
+        "cross_sum": 16,
+        "collapse_sum": 4,
+        "cross_per_inst": 4.0,
+        "collapse_per_inst": 1.0,
+        "applied": 0
+      }
+    },
+    "real_spaced_b86": {
+      "raw": {
+        "n": 43,
+        "vis_mean": 6.927153009261095,
+        "vis_median": 3.9337733413723894,
+        "pck@10": 0.85,
+        "cross_sum": 126,
+        "collapse_sum": 9,
+        "cross_per_inst": 2.9302325581395348,
+        "collapse_per_inst": 0.20930232558139536
+      },
+      "soft": {
+        "n": 43,
+        "vis_mean": 7.0946919850196695,
+        "vis_median": 3.9505441730704627,
+        "pck@10": 0.8458333333333333,
+        "cross_sum": 102,
+        "collapse_sum": 3,
+        "cross_per_inst": 2.372093023255814,
+        "collapse_per_inst": 0.06976744186046512,
+        "applied": 38
+      }
+    },
+    "real_spaced_holdout": {
+      "raw": {
+        "n": 8,
+        "vis_mean": 26.62339920667106,
+        "vis_median": 11.689304111483057,
+        "pck@10": 0.46,
+        "cross_sum": 32,
+        "collapse_sum": 2,
+        "cross_per_inst": 4.0,
+        "collapse_per_inst": 0.25
+      },
+      "soft": {
+        "n": 8,
+        "vis_mean": 25.52967149959643,
+        "vis_median": 10.4869886799872,
+        "pck@10": 0.5,
+        "cross_sum": 26,
+        "collapse_sum": 0,
+        "cross_per_inst": 3.25,
+        "collapse_per_inst": 0.0,
+        "applied": 6
+      }
+    },
+    "real_val": {
+      "raw": {
+        "n": 10,
+        "vis_mean": 31.81064190007221,
+        "vis_median": 12.49427095216172,
+        "pck@10": 0.46835443037974683,
+        "cross_sum": 31,
+        "collapse_sum": 1,
+        "cross_per_inst": 3.1,
+        "collapse_per_inst": 0.1
+      },
+      "soft": {
+        "n": 10,
+        "vis_mean": 27.560586670028176,
+        "vis_median": 12.938346011409703,
+        "pck@10": 0.4177215189873418,
+        "cross_sum": 28,
+        "collapse_sum": 1,
+        "cross_per_inst": 2.8,
+        "collapse_per_inst": 0.1,
+        "applied": 8
+      }
+    }
+  },
+  "overall_real": {
+    "n": 107,
+    "applied": 84,
+    "applied_ratio": 0.7850467289719626,
+    "raw_vis_mean": 12.96202645762017,
+    "soft_vis_mean": 12.435857947519862,
+    "raw_pck10": 0.7626112759643917,
+    "soft_pck10": 0.7492581602373887,
+    "raw_cross_per": 3.2616822429906542,
+    "soft_cross_per": 2.6448598130841123,
+    "raw_collapse_per": 0.24299065420560748,
+    "soft_collapse_per": 0.14953271028037382,
+    "delta_vis_mean": -0.5261685101003071,
+    "delta_cross_per": -0.616822429906542,
+    "delta_collapse_per": -0.09345794392523364
+  },
+  "verdict": "SOFT_FACE_HELPFUL"
+}

@@ -24,6 +24,7 @@
 | `data/05_test/labels/` | 真实视频人工角点标注 |
 | `data/05_test/result/` | 当前交付视频 / 图 / 指标 |
 | `data/05_test/config/b9_1_temporal/` | B9.1 推理所需 ref_bank 与 reliability 标定 |
+| `Mycode/H1_delivery/` | **H1 交付包**（设计、代码、权重、结果、复现脚本） |
 | `data/03_network/real_corner_mix_v1/` | B3b 微调 manifest |
 | `data/03_network/bb8_s9_amodal_sequence_v1/` | S9 amodal 序列标注 |
 | `论文/` | BoxDreamer / HCCEPose 参考论文 PDF |
@@ -159,6 +160,7 @@ RGB 视频
 │   ├── 03_network/        # manifest / schema
 │   ├── 04_train/          # 当前权重
 │   └── 05_test/           # 标注、结果、配置
+├── Mycode/H1_delivery/    # H1 交付归档（见 Mycode/README.md）
 ├── 论文/                  # 参考论文 PDF
 └── 开源代码/              # 需自行 clone（见上文）
 ```

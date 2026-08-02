@@ -13,8 +13,14 @@ __pycache__/
 
 # ── 本地杂项 ──
 其它/
-Mycode/
 提问/
+
+# ── Mycode 交付包：排除 symlink / 日志 / 原始视频引用 ──
+Mycode/**/**SYMLINK*/
+Mycode/**/08_inputs/
+Mycode/**/runtime_logs/
+Mycode/**/*.log
+Mycode/**/nohup.out
 *.code-workspace
 yolo*.pt
 

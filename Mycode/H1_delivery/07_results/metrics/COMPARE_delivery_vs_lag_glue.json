@@ -1,0 +1,44 @@
+{
+  "title": "交付方案 vs 低跳动高延迟对照（白话）",
+  "delivery": {
+    "name": "当前交付：单帧检测+单帧角点+形状先验结构+身份迟滞，无坐标EMA",
+    "full": {
+      "cross": 2.202,
+      "step": 35.2,
+      "ema": 0.0
+    },
+    "button_A_same_stack": {
+      "cross": 2.16,
+      "step": 41.54,
+      "ema": 0.0
+    },
+    "video_full": "Mycode/H1_delivery/07_results/full/VIEW_B9_1_T3.4_H1_full.mp4",
+    "verdict": "采用"
+  },
+  "lag_glue_short_best": {
+    "name": "短片数字最优胶：自适应融合+轻EMA+框跟踪+先验融合",
+    "button_A": {
+      "cross": 2.304,
+      "step": 9.5,
+      "ema": 0.25,
+      "adapt_alpha": true
+    },
+    "video": "data/05_test/stages/STAGE-S10_diff_causal_graph/button_A_g1_nolabel_gate/VIEW_s9_short.mp4",
+    "verdict": "主观延迟不可接受，负对照"
+  },
+  "lag_glue_full_stable": {
+    "name": "全片时序角点网+IoU跟踪+EMA",
+    "full": {
+      "cross": 2.611,
+      "step": 35.2,
+      "ema": true
+    },
+    "button_A": {
+      "cross": 2.371,
+      "step": 26.3
+    },
+    "video_full": "data/05_test/result/video/VIEW_S9_E3_stable_full_heatmap.mp4",
+    "verdict": "跳动≈交付但交叉更差，且含粘历史，未晋升"
+  },
+  "readout": "step低不等于可交付；交付价值是在EMA=0下达到可用cross/step。粘历史方案只作对照。"
+}

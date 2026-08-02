@@ -1,0 +1,104 @@
+{
+  "purpose": "B9.1 minimal fixed reference bank (2 clear full-8 numbered crops)",
+  "schema": "action4_bb8_v1",
+  "refs": [
+    {
+      "id": "frame_000000_full_det0",
+      "crop_image": "data/05_test/real_corner_label_crops/frame_000000_full_det0.jpg",
+      "corners_2d_crop": [
+        [
+          183.2,
+          162.8
+        ],
+        [
+          198.4,
+          188.4
+        ],
+        [
+          34.4,
+          174.4
+        ],
+        [
+          45.2,
+          149.2
+        ],
+        [
+          206.8,
+          80.0
+        ],
+        [
+          225.6,
+          113.2
+        ],
+        [
+          38.4,
+          104.0
+        ],
+        [
+          42.0,
+          74.0
+        ]
+      ],
+      "visib": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "source": "manual_full8_all_visible"
+    },
+    {
+      "id": "frame_000000_full_det1",
+      "crop_image": "data/05_test/real_corner_label_crops/frame_000000_full_det1.jpg",
+      "corners_2d_crop": [
+        [
+          168.4,
+          171.2
+        ],
+        [
+          188.0,
+          202.0
+        ],
+        [
+          34.4,
+          168.4
+        ],
+        [
+          30.8,
+          134.4
+        ],
+        [
+          203.6,
+          95.6
+        ],
+        [
+          224.8,
+          123.6
+        ],
+        [
+          60.4,
+          72.4
+        ],
+        [
+          58.0,
+          53.6
+        ]
+      ],
+      "visib": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "source": "manual_full8_all_visible"
+    }
+  ]
+}

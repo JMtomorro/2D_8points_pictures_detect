@@ -1,0 +1,7 @@
+total 24
+drwxrwxr-x  4 shennanfeng shennanfeng 4096  7月 29 16:35 .
+drwxrwxr-x 23 shennanfeng shennanfeng 4096  8月  1 23:50 ..
+-rw-rw-r--  1 shennanfeng shennanfeng  143  7月 29 16:35 data.yaml
+drwxrwxr-x  4 shennanfeng shennanfeng 4096  7月 29 16:35 images
+drwxrwxr-x  4 shennanfeng shennanfeng 4096  7月 29 16:35 labels
+-rw-rw-r--  1 shennanfeng shennanfeng 3085  7月 29 16:35 metadata.json
