@@ -112,6 +112,22 @@ class TemporalCornerNet(nn.Module):
             nn.ReLU(inplace=True),
             nn.Linear(64, n_obj),
         )
+        # S10 G2-lite: per-corner trust logits (optional; old ckpts load with strict=False)
+        self.gate_mlp = nn.Sequential(
+            nn.Linear(128 + 2, 64),
+            nn.ReLU(inplace=True),
+            nn.Linear(64, 1),
+        )
+        # prefer trusting current measurement initially (avoid laggy prior copy)
+        nn.init.constant_(self.gate_mlp[-1].bias, 2.0)
+        nn.init.zeros_(self.gate_mlp[-1].weight)
+
+    def gate_logits(self, g: torch.Tensor, peak: torch.Tensor, dist_norm: torch.Tensor) -> torch.Tensor:
+        """g: B,128; peak/dist_norm: B,8 → logits B,8."""
+        b = g.size(0)
+        g_exp = g[:, None, :].expand(-1, 8, -1)
+        x = torch.cat([g_exp, peak.unsqueeze(-1), dist_norm.unsqueeze(-1)], dim=-1)
+        return self.gate_mlp(x.reshape(b * 8, -1)).view(b, 8)
 
     def load_backbone_from_b812a(self, state: dict) -> None:
         """Load compatible ResNet-FPN + corner head weights from B8.12a ckpt."""
@@ -159,15 +175,38 @@ class TemporalCornerNet(nn.Module):
             "visibility": vis,
             "objectness": obj,
             "feat": fused,
+            "g": g,
         }
 
 
 def decode_heatmap_peaks(logits: torch.Tensor, crop: float = 256.0) -> torch.Tensor:
+    """Hard argmax decode (non-differentiable). Prefer for eval/inference."""
     b, k, h, w = logits.shape
     idx = logits.reshape(b, k, -1).argmax(-1)
     xs = (idx % w).float() * (crop / w)
     ys = (idx // w).float() * (crop / h)
     return torch.stack([xs, ys], dim=-1)
+
+
+def decode_heatmap_softargmax(
+    logits: torch.Tensor,
+    crop: float = 256.0,
+    temperature: float = 1.0,
+) -> torch.Tensor:
+    """Differentiable soft-argmax (S10 G1). Returns crop-px coords B×8×2."""
+    b, k, h, w = logits.shape
+    flat = logits.reshape(b, k, -1) / max(float(temperature), 1e-4)
+    prob = F.softmax(flat, dim=-1)
+    device = logits.device
+    dtype = logits.dtype
+    xs = torch.arange(w, device=device, dtype=dtype)
+    ys = torch.arange(h, device=device, dtype=dtype)
+    grid_y, grid_x = torch.meshgrid(ys, xs, indexing="ij")
+    grid_x = grid_x.reshape(-1)
+    grid_y = grid_y.reshape(-1)
+    x = (prob * grid_x).sum(dim=-1) * (crop / w)
+    y = (prob * grid_y).sum(dim=-1) * (crop / h)
+    return torch.stack([x, y], dim=-1)
 
 
 def decode_center_offset(

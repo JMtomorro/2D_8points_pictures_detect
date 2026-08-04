@@ -21,20 +21,21 @@ from scipy.spatial.distance import pdist
 
 TARGET_EXTENTS_MM = np.array([70.5, 32.8, 44.2], dtype=np.float64)
 COLORS = {
-    "body_shell": (31, 34, 36, 255),
-    "front_shell": (38, 41, 43, 255),
-    "rear_frame": (26, 29, 31, 255),
-    "front_screen": (7, 13, 16, 255),
-    "rear_screen": (6, 11, 14, 255),
-    "lens_outer": (48, 51, 53, 255),
-    "lens_housing": (24, 27, 29, 255),
-    "lens_glass": (12, 30, 38, 255),
-    "lens_core": (31, 69, 78, 255),
-    "shutter_ring": (145, 28, 31, 255),
-    "top_detail": (55, 57, 58, 255),
-    "side_detail": (46, 49, 51, 255),
-    "bottom_detail": (41, 44, 46, 255),
-    "front_detail": (18, 21, 23, 255),
+    # Closer to real Action4: near-black matte body, darker screens, cooler lens glass.
+    "body_shell": (18, 19, 21, 255),
+    "front_shell": (22, 23, 25, 255),
+    "rear_frame": (14, 15, 17, 255),
+    "front_screen": (4, 8, 10, 255),
+    "rear_screen": (3, 6, 8, 255),
+    "lens_outer": (40, 42, 44, 255),
+    "lens_housing": (16, 17, 19, 255),
+    "lens_glass": (20, 48, 58, 255),
+    "lens_core": (45, 95, 110, 255),
+    "shutter_ring": (168, 32, 36, 255),
+    "top_detail": (42, 44, 46, 255),
+    "side_detail": (34, 36, 38, 255),
+    "bottom_detail": (28, 30, 32, 255),
+    "front_detail": (12, 13, 15, 255),
 }
 
 

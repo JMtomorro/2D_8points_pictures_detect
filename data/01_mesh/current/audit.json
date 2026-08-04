@@ -1,358 +1,16 @@
 {
-  "official_dimensions_source": "https://www.dji.com/osmo-action-4/specs",
-  "official_dimensions_lwh_mm": [
-    70.5,
-    44.2,
-    32.8
-  ],
-  "product_photos": {
-    "path": "data/00_raw/photos_reconstruction/DJI_Action_4_real",
-    "count": 10,
-    "duplicate_count": 0,
-    "images": [
-      {
-        "path": "data/00_raw/photos_reconstruction/DJI_Action_4_real/view_01_front.png",
-        "readable": true,
-        "width": 1024,
-        "height": 576,
-        "megapixels": 0.59,
-        "brightness_mean": 173.507,
-        "sharpness_laplacian_var": 270.78,
-        "sha256": "49041e8ca7b39489a3d817eab03ffa8422de4c9104d556848ab1deea5d1eeedc"
-      },
-      {
-        "path": "data/00_raw/photos_reconstruction/DJI_Action_4_real/view_02_front_left.png",
-        "readable": true,
-        "width": 1024,
-        "height": 576,
-        "megapixels": 0.59,
-        "brightness_mean": 173.124,
-        "sharpness_laplacian_var": 276.719,
-        "sha256": "b84beee6f619414cc4525866448f2f7507bbfa62a970865c414d0d0418127687"
-      },
-      {
-        "path": "data/00_raw/photos_reconstruction/DJI_Action_4_real/view_03_left.png",
-        "readable": true,
-        "width": 1024,
-        "height": 576,
-        "megapixels": 0.59,
-        "brightness_mean": 208.196,
-        "sharpness_laplacian_var": 109.623,
-        "sha256": "21f6776d113ae5b90af4cf3491904a0aaf4f8263a33d5732decb18ce514bc485"
-      },
-      {
-        "path": "data/00_raw/photos_reconstruction/DJI_Action_4_real/view_04_back_right.png",
-        "readable": true,
-        "width": 1024,
-        "height": 576,
-        "megapixels": 0.59,
-        "brightness_mean": 187.756,
-        "sharpness_laplacian_var": 358.915,
-        "sha256": "a56d091371103b685c69b1638b2795ef1d190c9ae9a5c06aa861dbb8c98c3ed5"
-      },
-      {
-        "path": "data/00_raw/photos_reconstruction/DJI_Action_4_real/view_05_back.png",
-        "readable": true,
-        "width": 1024,
-        "height": 576,
-        "megapixels": 0.59,
-        "brightness_mean": 188.782,
-        "sharpness_laplacian_var": 467.206,
-        "sha256": "af468880e89b556af88b4d361083a29e9162de2017fd1c68694d923a3b0da76b"
-      },
-      {
-        "path": "data/00_raw/photos_reconstruction/DJI_Action_4_real/view_06_back_left.png",
-        "readable": true,
-        "width": 1024,
-        "height": 576,
-        "megapixels": 0.59,
-        "brightness_mean": 182.683,
-        "sharpness_laplacian_var": 342.539,
-        "sha256": "b046acd20622ba905208c14295bb2a13ac25f7cd22eca6d9c60051f50ad1a2b3"
-      },
-      {
-        "path": "data/00_raw/photos_reconstruction/DJI_Action_4_real/view_07_right.png",
-        "readable": true,
-        "width": 1024,
-        "height": 576,
-        "megapixels": 0.59,
-        "brightness_mean": 205.633,
-        "sharpness_laplacian_var": 54.136,
-        "sha256": "0f4950ddbd44a153710a720d4ce999735e2ce041b94a6963c2a69ff7e7cd6a1c"
-      },
-      {
-        "path": "data/00_raw/photos_reconstruction/DJI_Action_4_real/view_08_front_right.png",
-        "readable": true,
-        "width": 1024,
-        "height": 576,
-        "megapixels": 0.59,
-        "brightness_mean": 177.856,
-        "sharpness_laplacian_var": 259.93,
-        "sha256": "4e1f6a73911f51a3304a46f9390afa05d7f135bf7fdd69d4e3debb2b8d5f7c43"
-      },
-      {
-        "path": "data/00_raw/photos_reconstruction/DJI_Action_4_real/view_09_top_front_left.png",
-        "readable": true,
-        "width": 1024,
-        "height": 576,
-        "megapixels": 0.59,
-        "brightness_mean": 191.497,
-        "sharpness_laplacian_var": 207.429,
-        "sha256": "cc93cd50b9c86ce47680def2b6a95c79847928e14edbf4067462f3a762bec3e7"
-      },
-      {
-        "path": "data/00_raw/photos_reconstruction/DJI_Action_4_real/view_10_front_right_bottom.png",
-        "readable": true,
-        "width": 1024,
-        "height": 576,
-        "megapixels": 0.59,
-        "brightness_mean": 193.928,
-        "sharpness_laplacian_var": 218.597,
-        "sha256": "0d30c1b58f38db5825705bb735ca9fa842adb5fdea14c5089cdd9b566be95dfe"
-      }
-    ]
+  "source": {
+    "path": "data/01_mesh/stages/glb_files/action4_valid_mesh.glb",
+    "sha256": "cc62b5f5d19f04b2a6efa0c2184985a98ca83c00e1a8748060a825c3a1199bab",
+    "vertices": 26556,
+    "faces": 51511,
+    "components": 34,
+    "watertight": false
   },
-  "handheld_photos": {
-    "path": "data/00_raw/photos_handheld",
-    "count": 23,
-    "duplicate_count": 0,
-    "images": [
-      {
-        "path": "data/00_raw/photos_handheld/view_01.png",
-        "readable": true,
-        "width": 501,
-        "height": 298,
-        "megapixels": 0.149,
-        "brightness_mean": 128.273,
-        "sharpness_laplacian_var": 617.39,
-        "sha256": "c95ded93de605287903632a0267131884d24e2f769da193b45c2b4af40efc8cc"
-      },
-      {
-        "path": "data/00_raw/photos_handheld/view_02.png",
-        "readable": true,
-        "width": 510,
-        "height": 341,
-        "megapixels": 0.174,
-        "brightness_mean": 136.745,
-        "sharpness_laplacian_var": 67.259,
-        "sha256": "7b18987aa36d0ecda5659cd659f5ecc68fedaacbc45f96c5fedf8bd6159513fb"
-      },
-      {
-        "path": "data/00_raw/photos_handheld/view_03.png",
-        "readable": true,
-        "width": 441,
-        "height": 389,
-        "megapixels": 0.172,
-        "brightness_mean": 124.24,
-        "sharpness_laplacian_var": 644.439,
-        "sha256": "eb7b133e121a81bd76be65fe46235645caa16fa23b7154d1f6b7236f5dc1bd95"
-      },
-      {
-        "path": "data/00_raw/photos_handheld/view_04.png",
-        "readable": true,
-        "width": 551,
-        "height": 363,
-        "megapixels": 0.2,
-        "brightness_mean": 138.657,
-        "sharpness_laplacian_var": 289.927,
-        "sha256": "8ba37f46c4e35ec761890f6cd6278d8791cb1d0aed1cd8e65e109f0123743bbb"
-      },
-      {
-        "path": "data/00_raw/photos_handheld/view_05.png",
-        "readable": true,
-        "width": 443,
-        "height": 432,
-        "megapixels": 0.191,
-        "brightness_mean": 127.502,
-        "sharpness_laplacian_var": 486.833,
-        "sha256": "e4daf60f8b328fe5e9d90e4768cc04b67778f0d3da6ae031b43a9e1ef564519a"
-      },
-      {
-        "path": "data/00_raw/photos_handheld/view_06.png",
-        "readable": true,
-        "width": 495,
-        "height": 510,
-        "megapixels": 0.252,
-        "brightness_mean": 122.484,
-        "sharpness_laplacian_var": 103.005,
-        "sha256": "0e036d9497cdeb049578e5a6713eb5daaa4ebaa25a883ea269f7b8b7556e4d13"
-      },
-      {
-        "path": "data/00_raw/photos_handheld/view_07.png",
-        "readable": true,
-        "width": 387,
-        "height": 423,
-        "megapixels": 0.164,
-        "brightness_mean": 123.58,
-        "sharpness_laplacian_var": 1154.815,
-        "sha256": "4df554810602b52b7a5810137308252a2b1a88e7e05fafac0ea138cf3398768e"
-      },
-      {
-        "path": "data/00_raw/photos_handheld/view_08.png",
-        "readable": true,
-        "width": 553,
-        "height": 371,
-        "megapixels": 0.205,
-        "brightness_mean": 138.953,
-        "sharpness_laplacian_var": 463.496,
-        "sha256": "3d56ae9658b2e44067cc48436e1f5a0dd5cd34a8f6b7799a870c3d0dd7a0911f"
-      },
-      {
-        "path": "data/00_raw/photos_handheld/view_09.png",
-        "readable": true,
-        "width": 619,
-        "height": 379,
-        "megapixels": 0.235,
-        "brightness_mean": 142.446,
-        "sharpness_laplacian_var": 679.744,
-        "sha256": "27e858045eb06fbaa1e34730284615b09b130da773eb14d1047b615b6d269487"
-      },
-      {
-        "path": "data/00_raw/photos_handheld/view_10.png",
-        "readable": true,
-        "width": 610,
-        "height": 398,
-        "megapixels": 0.243,
-        "brightness_mean": 121.481,
-        "sharpness_laplacian_var": 23.631,
-        "sha256": "4362ee4a8eb039b3d746f3458e8fdaa2d2be62d7c81288cd4acc32c6d53e21a0"
-      },
-      {
-        "path": "data/00_raw/photos_handheld/view_11.png",
-        "readable": true,
-        "width": 519,
-        "height": 351,
-        "megapixels": 0.182,
-        "brightness_mean": 106.584,
-        "sharpness_laplacian_var": 135.417,
-        "sha256": "e714ba122fb225199af510fcf1115c847ce2268f8bb94f142977fd2366753a1c"
-      },
-      {
-        "path": "data/00_raw/photos_handheld/view_12.png",
-        "readable": true,
-        "width": 615,
-        "height": 405,
-        "megapixels": 0.249,
-        "brightness_mean": 108.243,
-        "sharpness_laplacian_var": 45.306,
-        "sha256": "e3a0a1eb0cb3528041266313941e3fe2cbd014b442e9c7e8cff5e0c60019c817"
-      },
-      {
-        "path": "data/00_raw/photos_handheld/view_13.png",
-        "readable": true,
-        "width": 571,
-        "height": 392,
-        "megapixels": 0.224,
-        "brightness_mean": 157.067,
-        "sharpness_laplacian_var": 26.041,
-        "sha256": "bbbb1489b3247f539fba24a366171f7440898fa984b74b14a7724dbb4e4bc241"
-      },
-      {
-        "path": "data/00_raw/photos_handheld/view_14.png",
-        "readable": true,
-        "width": 495,
-        "height": 377,
-        "megapixels": 0.187,
-        "brightness_mean": 129.127,
-        "sharpness_laplacian_var": 205.43,
-        "sha256": "838b7b2755f860ddc886f1c5ad0560394f6017f2619a04aaabf82144ce163179"
-      },
-      {
-        "path": "data/00_raw/photos_handheld/view_15.png",
-        "readable": true,
-        "width": 622,
-        "height": 384,
-        "megapixels": 0.239,
-        "brightness_mean": 135.315,
-        "sharpness_laplacian_var": 171.37,
-        "sha256": "b0e57013d61f0c794d6d0a3696b27b61ecf0dd72a716a56087a553a27b7fdfc8"
-      },
-      {
-        "path": "data/00_raw/photos_handheld/view_16.png",
-        "readable": true,
-        "width": 532,
-        "height": 348,
-        "megapixels": 0.185,
-        "brightness_mean": 133.3,
-        "sharpness_laplacian_var": 583.234,
-        "sha256": "4bf07cbbeb606b1378b87ca962d444900a16fa0278950e116bb026a5a2703aa9"
-      },
-      {
-        "path": "data/00_raw/photos_handheld/view_17.png",
-        "readable": true,
-        "width": 568,
-        "height": 428,
-        "megapixels": 0.243,
-        "brightness_mean": 139.434,
-        "sharpness_laplacian_var": 254.182,
-        "sha256": "284b5cbaffbddf40269996deb329149f4d58957615583d052c39376564a91ee7"
-      },
-      {
-        "path": "data/00_raw/photos_handheld/view_18.png",
-        "readable": true,
-        "width": 600,
-        "height": 362,
-        "megapixels": 0.217,
-        "brightness_mean": 139.929,
-        "sharpness_laplacian_var": 97.468,
-        "sha256": "9c5e863fed92b5b250b795d9335748ce3f22845c7a1d6fddd361e21645bf61dc"
-      },
-      {
-        "path": "data/00_raw/photos_handheld/view_19.png",
-        "readable": true,
-        "width": 606,
-        "height": 366,
-        "megapixels": 0.222,
-        "brightness_mean": 165.277,
-        "sharpness_laplacian_var": 214.713,
-        "sha256": "8a52c5af3428c826b475d9dd0e929e221457b4787b0acbba29a1979f8487c51e"
-      },
-      {
-        "path": "data/00_raw/photos_handheld/view_20.png",
-        "readable": true,
-        "width": 507,
-        "height": 451,
-        "megapixels": 0.229,
-        "brightness_mean": 160.01,
-        "sharpness_laplacian_var": 128.046,
-        "sha256": "8ac150126df52d4969400f9eebadb3607abb4c2998fba28a739ab3b49071f2c5"
-      },
-      {
-        "path": "data/00_raw/photos_handheld/view_21.png",
-        "readable": true,
-        "width": 522,
-        "height": 415,
-        "megapixels": 0.217,
-        "brightness_mean": 164.554,
-        "sharpness_laplacian_var": 98.61,
-        "sha256": "c1783679961613252139619e8846232f93bbfb963b82cd97018d5921331bdbe3"
-      },
-      {
-        "path": "data/00_raw/photos_handheld/view_22.png",
-        "readable": true,
-        "width": 473,
-        "height": 489,
-        "megapixels": 0.231,
-        "brightness_mean": 159.789,
-        "sharpness_laplacian_var": 91.622,
-        "sha256": "d6585ae8fb475fcb237db8a84c0e552fe831bfcf0634293611f7f0a2f19075b2"
-      },
-      {
-        "path": "data/00_raw/photos_handheld/view_23.png",
-        "readable": true,
-        "width": 561,
-        "height": 387,
-        "megapixels": 0.217,
-        "brightness_mean": 141.494,
-        "sharpness_laplacian_var": 105.354,
-        "sha256": "6374897975d45a2946c5c77d844c9d8dc08ea045c01dc7df5499060f040fcfec"
-      }
-    ]
-  },
-  "mesh": {
-    "path": "data/01_mesh/current/models/obj_000001.ply",
-    "vertices": 63744,
-    "faces": 127484,
+  "output": {
+    "path": "data/01_mesh/stages/candidates/action4_valid_repaired/models/obj_000001.ply",
+    "vertices": 26556,
+    "faces": 51508,
     "bounds": [
       [
         -35.25,
@@ -365,62 +23,1064 @@
         22.1
       ]
     ],
-    "raw_extents": [
-      70.5,
-      32.799999,
-      44.200001
-    ],
-    "centroid": [
-      1.089434,
-      2.566595,
-      0.293099
-    ],
-    "watertight": true,
-    "winding_consistent": true,
-    "components": 1,
-    "visual_kind": "vertex",
-    "official_coordinate_convention": {
-      "x": "camera body left-right / length",
-      "y": "camera front-back / depth",
-      "z": "camera bottom-top / height"
-    },
-    "official_extents_xyz_mm": [
+    "extents_xyz_mm": [
       70.5,
       32.8,
       44.2
     ],
-    "best_uniform_axis_fit": {
-      "canonical_axis_sources": {
-        "x": "x",
-        "y": "y",
-        "z": "z"
-      },
-      "source_axis_indices": [
-        0,
-        1,
+    "components": 34,
+    "watertight": false,
+    "winding_consistent": true,
+    "finite_vertices_and_normals": true,
+    "unique_vertex_colors": 14,
+    "role_counts": {
+      "body_shell": 1,
+      "bottom_detail": 1,
+      "front_detail": 4,
+      "front_screen": 2,
+      "front_shell": 1,
+      "lens_core": 4,
+      "lens_glass": 2,
+      "lens_housing": 4,
+      "lens_outer": 4,
+      "rear_frame": 1,
+      "rear_screen": 1,
+      "shutter_ring": 1,
+      "side_detail": 7,
+      "top_detail": 1
+    }
+  },
+  "gates": {
+    "exact_dimensions": true,
+    "centered_at_origin": true,
+    "finite_geometry": true,
+    "winding_consistent": true,
+    "at_least_6_semantic_colors": true,
+    "no_material_face_loss": true,
+    "passes_rgb_render_candidate_gate": true,
+    "passes_final_replacement_gate": false
+  },
+  "why_final_gate_is_false": "尚未完成HCCEPose小规模RGB、深度、掩码和真实视频A/B训练复核",
+  "components": [
+    {
+      "component_id_by_face_count": 0,
+      "role": "body_shell",
+      "color_rgba": [
+        31,
+        34,
+        36,
+        255
+      ],
+      "vertices_before_after": [
+        4243,
+        4243
+      ],
+      "faces_before_after": [
+        8012,
+        8012
+      ],
+      "center_xyz_mm": [
+        -0.3144,
+        2.4554,
+        -0.4836
+      ],
+      "extents_xyz_mm": [
+        69.1547,
+        21.9899,
+        43.2328
+      ],
+      "watertight": false,
+      "winding_consistent": true
+    },
+    {
+      "component_id_by_face_count": 1,
+      "role": "front_shell",
+      "color_rgba": [
+        38,
+        41,
+        43,
+        255
+      ],
+      "vertices_before_after": [
+        2969,
+        2969
+      ],
+      "faces_before_after": [
+        5667,
+        5667
+      ],
+      "center_xyz_mm": [
+        -0.3149,
+        -9.9912,
+        -0.4376
+      ],
+      "extents_xyz_mm": [
+        69.1528,
+        3.914,
+        43.1254
+      ],
+      "watertight": false,
+      "winding_consistent": true
+    },
+    {
+      "component_id_by_face_count": 2,
+      "role": "lens_outer",
+      "color_rgba": [
+        48,
+        51,
+        53,
+        255
+      ],
+      "vertices_before_after": [
+        2576,
+        2576
+      ],
+      "faces_before_after": [
+        4968,
+        4968
+      ],
+      "center_xyz_mm": [
+        19.2475,
+        -14.1178,
+        6.2239
+      ],
+      "extents_xyz_mm": [
+        32.0049,
+        4.5644,
+        31.7522
+      ],
+      "watertight": false,
+      "winding_consistent": true
+    },
+    {
+      "component_id_by_face_count": 3,
+      "role": "top_detail",
+      "color_rgba": [
+        55,
+        57,
+        58,
+        255
+      ],
+      "vertices_before_after": [
+        2262,
+        2262
+      ],
+      "faces_before_after": [
+        4940,
+        4940
+      ],
+      "center_xyz_mm": [
+        20.7356,
+        7.331,
+        19.6224
+      ],
+      "extents_xyz_mm": [
+        8.6015,
+        3.2272,
+        0.0758
+      ],
+      "watertight": true,
+      "winding_consistent": true
+    },
+    {
+      "component_id_by_face_count": 4,
+      "role": "side_detail",
+      "color_rgba": [
+        46,
+        49,
+        51,
+        255
+      ],
+      "vertices_before_after": [
+        1515,
+        1515
+      ],
+      "faces_before_after": [
+        2968,
+        2968
+      ],
+      "center_xyz_mm": [
+        -34.6267,
+        2.6783,
+        -6.6155
+      ],
+      "extents_xyz_mm": [
+        1.2465,
+        11.9293,
+        7.8337
+      ],
+      "watertight": false,
+      "winding_consistent": true
+    },
+    {
+      "component_id_by_face_count": 5,
+      "role": "lens_housing",
+      "color_rgba": [
+        24,
+        27,
+        29,
+        255
+      ],
+      "vertices_before_after": [
+        1476,
+        1476
+      ],
+      "faces_before_after": [
+        2880,
+        2880
+      ],
+      "center_xyz_mm": [
+        19.2475,
+        -3.6749,
+        6.2243
+      ],
+      "extents_xyz_mm": [
+        18.6752,
+        16.2298,
+        18.5277
+      ],
+      "watertight": false,
+      "winding_consistent": true
+    },
+    {
+      "component_id_by_face_count": 6,
+      "role": "front_detail",
+      "color_rgba": [
+        18,
+        21,
+        23,
+        255
+      ],
+      "vertices_before_after": [
+        1348,
+        1348
+      ],
+      "faces_before_after": [
+        2550,
+        2550
+      ],
+      "center_xyz_mm": [
+        17.7929,
+        -11.3361,
+        -15.1297
+      ],
+      "extents_xyz_mm": [
+        26.4737,
+        1.3073,
+        7.258
+      ],
+      "watertight": false,
+      "winding_consistent": true
+    },
+    {
+      "component_id_by_face_count": 7,
+      "role": "side_detail",
+      "color_rgba": [
+        46,
+        49,
+        51,
+        255
+      ],
+      "vertices_before_after": [
+        1119,
+        1119
+      ],
+      "faces_before_after": [
+        2110,
+        2110
+      ],
+      "center_xyz_mm": [
+        -31.8747,
+        2.6713,
+        1.0331
+      ],
+      "extents_xyz_mm": [
+        6.0334,
+        19.0135,
+        40.2091
+      ],
+      "watertight": false,
+      "winding_consistent": true
+    },
+    {
+      "component_id_by_face_count": 8,
+      "role": "lens_core",
+      "color_rgba": [
+        31,
+        69,
+        78,
+        255
+      ],
+      "vertices_before_after": [
+        1024,
+        1024
+      ],
+      "faces_before_after": [
+        2048,
+        2048
+      ],
+      "center_xyz_mm": [
+        19.2465,
+        -10.8921,
+        6.2255
+      ],
+      "extents_xyz_mm": [
+        4.6399,
+        0.1216,
+        4.6033
+      ],
+      "watertight": true,
+      "winding_consistent": true
+    },
+    {
+      "component_id_by_face_count": 9,
+      "role": "side_detail",
+      "color_rgba": [
+        46,
+        49,
+        51,
+        255
+      ],
+      "vertices_before_after": [
+        765,
+        765
+      ],
+      "faces_before_after": [
+        1480,
+        1480
+      ],
+      "center_xyz_mm": [
+        33.877,
+        2.6822,
+        -13.6151
+      ],
+      "extents_xyz_mm": [
+        1.4621,
+        9.0362,
+        5.4551
+      ],
+      "watertight": false,
+      "winding_consistent": true
+    },
+    {
+      "component_id_by_face_count": 10,
+      "role": "side_detail",
+      "color_rgba": [
+        46,
+        49,
+        51,
+        255
+      ],
+      "vertices_before_after": [
+        600,
+        600
+      ],
+      "faces_before_after": [
+        1196,
+        1196
+      ],
+      "center_xyz_mm": [
+        -31.2358,
+        2.6858,
+        -20.3482
+      ],
+      "extents_xyz_mm": [
+        5.2301,
+        18.6457,
+        2.916
+      ],
+      "watertight": true,
+      "winding_consistent": true
+    },
+    {
+      "component_id_by_face_count": 11,
+      "role": "lens_outer",
+      "color_rgba": [
+        48,
+        51,
+        53,
+        255
+      ],
+      "vertices_before_after": [
+        612,
+        612
+      ],
+      "faces_before_after": [
+        1152,
+        1152
+      ],
+      "center_xyz_mm": [
+        19.2476,
+        -13.2877,
+        6.2235
+      ],
+      "extents_xyz_mm": [
+        30.3211,
+        1.9018,
+        30.0816
+      ],
+      "watertight": false,
+      "winding_consistent": true
+    },
+    {
+      "component_id_by_face_count": 12,
+      "role": "lens_core",
+      "color_rgba": [
+        31,
+        69,
+        78,
+        255
+      ],
+      "vertices_before_after": [
+        578,
+        578
+      ],
+      "faces_before_after": [
+        1152,
+        1152
+      ],
+      "center_xyz_mm": [
+        19.2465,
+        -11.7198,
+        6.2253
+      ],
+      "extents_xyz_mm": [
+        3.7957,
+        1.5006,
+        3.7657
+      ],
+      "watertight": true,
+      "winding_consistent": true
+    },
+    {
+      "component_id_by_face_count": 13,
+      "role": "side_detail",
+      "color_rgba": [
+        46,
+        49,
+        51,
+        255
+      ],
+      "vertices_before_after": [
+        608,
+        608
+      ],
+      "faces_before_after": [
+        1118,
+        1118
+      ],
+      "center_xyz_mm": [
+        31.5633,
+        2.6839,
+        -11.2019
+      ],
+      "extents_xyz_mm": [
+        5.3985,
+        19.0226,
+        21.5582
+      ],
+      "watertight": false,
+      "winding_consistent": true
+    },
+    {
+      "component_id_by_face_count": 14,
+      "role": "lens_glass",
+      "color_rgba": [
+        12,
+        30,
+        38,
+        255
+      ],
+      "vertices_before_after": [
+        468,
+        468
+      ],
+      "faces_before_after": [
+        936,
+        936
+      ],
+      "center_xyz_mm": [
+        19.2474,
+        -6.218,
+        6.2263
+      ],
+      "extents_xyz_mm": [
+        11.6341,
+        0.8216,
+        11.5424
+      ],
+      "watertight": true,
+      "winding_consistent": true
+    },
+    {
+      "component_id_by_face_count": 15,
+      "role": "shutter_ring",
+      "color_rgba": [
+        145,
+        28,
+        31,
+        255
+      ],
+      "vertices_before_after": [
+        469,
+        469
+      ],
+      "faces_before_after": [
+        900,
+        900
+      ],
+      "center_xyz_mm": [
+        -18.0964,
+        2.5922,
+        20.991
+      ],
+      "extents_xyz_mm": [
+        14.2345,
+        14.4002,
+        1.8648
+      ],
+      "watertight": false,
+      "winding_consistent": true
+    },
+    {
+      "component_id_by_face_count": 16,
+      "role": "side_detail",
+      "color_rgba": [
+        46,
+        49,
+        51,
+        255
+      ],
+      "vertices_before_after": [
+        438,
+        438
+      ],
+      "faces_before_after": [
+        850,
+        850
+      ],
+      "center_xyz_mm": [
+        34.0148,
+        2.5974,
+        9.3585
+      ],
+      "extents_xyz_mm": [
+        1.6794,
+        10.5502,
+        10.3701
+      ],
+      "watertight": false,
+      "winding_consistent": true
+    },
+    {
+      "component_id_by_face_count": 17,
+      "role": "front_screen",
+      "color_rgba": [
+        7,
+        13,
+        16,
+        255
+      ],
+      "vertices_before_after": [
+        438,
+        438
+      ],
+      "faces_before_after": [
+        824,
+        824
+      ],
+      "center_xyz_mm": [
+        -15.1533,
+        -10.7379,
+        -0.41
+      ],
+      "extents_xyz_mm": [
+        32.5041,
+        0.3827,
+        36.2142
+      ],
+      "watertight": false,
+      "winding_consistent": true
+    },
+    {
+      "component_id_by_face_count": 18,
+      "role": "lens_glass",
+      "color_rgba": [
+        12,
+        30,
+        38,
+        255
+      ],
+      "vertices_before_after": [
+        386,
+        386
+      ],
+      "faces_before_after": [
+        768,
+        768
+      ],
+      "center_xyz_mm": [
+        19.2464,
+        -4.2678,
+        6.2279
+      ],
+      "extents_xyz_mm": [
+        7.8781,
+        2.1382,
+        7.8159
+      ],
+      "watertight": true,
+      "winding_consistent": true
+    },
+    {
+      "component_id_by_face_count": 19,
+      "role": "lens_core",
+      "color_rgba": [
+        31,
+        69,
+        78,
+        255
+      ],
+      "vertices_before_after": [
+        386,
+        386
+      ],
+      "faces_before_after": [
+        768,
+        768
+      ],
+      "center_xyz_mm": [
+        19.2465,
+        -9.9626,
+        6.2259
+      ],
+      "extents_xyz_mm": [
+        4.5548,
+        2.7701,
+        4.5188
+      ],
+      "watertight": true,
+      "winding_consistent": true
+    },
+    {
+      "component_id_by_face_count": 20,
+      "role": "lens_core",
+      "color_rgba": [
+        31,
+        69,
+        78,
+        255
+      ],
+      "vertices_before_after": [
+        386,
+        386
+      ],
+      "faces_before_after": [
+        768,
+        768
+      ],
+      "center_xyz_mm": [
+        19.2466,
+        -12.5303,
+        6.2249
+      ],
+      "extents_xyz_mm": [
+        1.6837,
+        1.7032,
+        1.6704
+      ],
+      "watertight": true,
+      "winding_consistent": true
+    },
+    {
+      "component_id_by_face_count": 21,
+      "role": "bottom_detail",
+      "color_rgba": [
+        41,
+        44,
+        46,
+        255
+      ],
+      "vertices_before_after": [
+        380,
+        380
+      ],
+      "faces_before_after": [
+        756,
+        756
+      ],
+      "center_xyz_mm": [
+        24.6793,
+        2.6789,
+        -21.376
+      ],
+      "extents_xyz_mm": [
+        7.4958,
+        19.001,
+        1.2902
+      ],
+      "watertight": true,
+      "winding_consistent": true
+    },
+    {
+      "component_id_by_face_count": 22,
+      "role": "lens_housing",
+      "color_rgba": [
+        24,
+        27,
+        29,
+        255
+      ],
+      "vertices_before_after": [
+        381,
+        381
+      ],
+      "faces_before_after": [
+        722,
+        722
+      ],
+      "center_xyz_mm": [
+        19.2468,
+        -14.0635,
+        6.2263
+      ],
+      "extents_xyz_mm": [
+        15.6142,
+        1.4897,
+        15.4742
+      ],
+      "watertight": false,
+      "winding_consistent": true
+    },
+    {
+      "component_id_by_face_count": 23,
+      "role": "rear_frame",
+      "color_rgba": [
+        26,
+        29,
+        31,
+        255
+      ],
+      "vertices_before_after": [
+        360,
+        360
+      ],
+      "faces_before_after": [
+        640,
+        640
+      ],
+      "center_xyz_mm": [
+        -0.3146,
+        14.8925,
+        -0.43
+      ],
+      "extents_xyz_mm": [
+        69.1471,
+        3.015,
+        43.1258
+      ],
+      "watertight": false,
+      "winding_consistent": true
+    },
+    {
+      "component_id_by_face_count": 24,
+      "role": "rear_screen",
+      "color_rgba": [
+        6,
+        11,
+        14,
+        255
+      ],
+      "vertices_before_after": [
+        200,
+        200
+      ],
+      "faces_before_after": [
+        396,
+        396
+      ],
+      "center_xyz_mm": [
+        -0.3147,
+        16.3275,
+        -0.4289
+      ],
+      "extents_xyz_mm": [
+        62.8531,
+        0.1324,
+        36.9254
+      ],
+      "watertight": true,
+      "winding_consistent": true
+    },
+    {
+      "component_id_by_face_count": 25,
+      "role": "lens_housing",
+      "color_rgba": [
+        24,
+        27,
+        29,
+        255
+      ],
+      "vertices_before_after": [
+        144,
+        144
+      ],
+      "faces_before_after": [
+        288,
+        288
+      ],
+      "center_xyz_mm": [
+        19.2475,
+        -10.7804,
+        6.2247
+      ],
+      "extents_xyz_mm": [
+        17.3959,
+        3.6443,
+        17.2598
+      ],
+      "watertight": true,
+      "winding_consistent": true
+    },
+    {
+      "component_id_by_face_count": 26,
+      "role": "lens_housing",
+      "color_rgba": [
+        24,
+        27,
+        29,
+        255
+      ],
+      "vertices_before_after": [
+        144,
+        144
+      ],
+      "faces_before_after": [
+        288,
+        288
+      ],
+      "center_xyz_mm": [
+        19.2475,
+        -10.9057,
+        6.2246
+      ],
+      "extents_xyz_mm": [
+        16.4541,
+        0.0262,
+        16.3241
+      ],
+      "watertight": true,
+      "winding_consistent": true
+    },
+    {
+      "component_id_by_face_count": 27,
+      "role": "front_screen",
+      "color_rgba": [
+        7,
+        13,
+        16,
+        255
+      ],
+      "vertices_before_after": [
+        100,
+        100
+      ],
+      "faces_before_after": [
+        196,
+        189
+      ],
+      "center_xyz_mm": [
+        -15.1532,
+        -11.0053,
+        -0.4101
+      ],
+      "extents_xyz_mm": [
+        30.9629,
+        0.0637,
+        34.6852
+      ],
+      "watertight": false,
+      "winding_consistent": true
+    },
+    {
+      "component_id_by_face_count": 28,
+      "role": "side_detail",
+      "color_rgba": [
+        46,
+        49,
+        51,
+        255
+      ],
+      "vertices_before_after": [
+        72,
+        72
+      ],
+      "faces_before_after": [
+        72,
+        72
+      ],
+      "center_xyz_mm": [
+        -30.0756,
+        2.0575,
+        -20.3542
+      ],
+      "extents_xyz_mm": [
+        0.9862,
+        23.988,
+        0.9868
+      ],
+      "watertight": false,
+      "winding_consistent": true
+    },
+    {
+      "component_id_by_face_count": 29,
+      "role": "lens_outer",
+      "color_rgba": [
+        48,
+        51,
+        53,
+        255
+      ],
+      "vertices_before_after": [
+        72,
+        72
+      ],
+      "faces_before_after": [
+        72,
+        72
+      ],
+      "center_xyz_mm": [
+        19.2476,
+        -13.7928,
+        6.2235
+      ],
+      "extents_xyz_mm": [
+        26.1563,
+        0.5652,
+        25.9497
+      ],
+      "watertight": false,
+      "winding_consistent": true
+    },
+    {
+      "component_id_by_face_count": 30,
+      "role": "lens_outer",
+      "color_rgba": [
+        48,
+        51,
+        53,
+        255
+      ],
+      "vertices_before_after": [
+        25,
+        25
+      ],
+      "faces_before_after": [
+        24,
+        24
+      ],
+      "center_xyz_mm": [
+        19.2476,
+        -16.1372,
+        6.2227
+      ],
+      "extents_xyz_mm": [
+        29.9277,
+        0.0113,
+        29.6913
+      ],
+      "watertight": false,
+      "winding_consistent": true
+    },
+    {
+      "component_id_by_face_count": 31,
+      "role": "front_detail",
+      "color_rgba": [
+        18,
+        21,
+        23,
+        255
+      ],
+      "vertices_before_after": [
+        4,
+        4
+      ],
+      "faces_before_after": [
+        2,
         2
       ],
-      "uniform_scale_to_mm": 1.0000000019997586,
-      "uniformly_scaled_extents_mm": [
-        70.5,
-        32.8,
-        44.2
+      "center_xyz_mm": [
+        25.8688,
+        -11.0128,
+        -15.2173
       ],
-      "relative_error_percent": [
-        0.0,
-        0.0,
-        0.0
+      "extents_xyz_mm": [
+        1.9759,
+        0.0008,
+        1.9603
       ],
-      "score": 2.756637979643e-16
+      "watertight": false,
+      "winding_consistent": true
     },
-    "issues": [],
-    "passes_geometry_gate": true
-  },
-  "manual_photo_gate": [
-    "all reconstruction images must show the same physical camera",
-    "no hand or accessory may occlude the camera silhouette",
-    "front, rear, left, right, top, and bottom must all be covered",
-    "exposure and focus must be stable and the full object must remain visible",
-    "include a ruler or measured dimensions for scale verification"
+    {
+      "component_id_by_face_count": 32,
+      "role": "front_detail",
+      "color_rgba": [
+        18,
+        21,
+        23,
+        255
+      ],
+      "vertices_before_after": [
+        4,
+        4
+      ],
+      "faces_before_after": [
+        2,
+        2
+      ],
+      "center_xyz_mm": [
+        6.6233,
+        -11.0131,
+        -15.2169
+      ],
+      "extents_xyz_mm": [
+        1.9759,
+        0.0008,
+        1.9603
+      ],
+      "watertight": false,
+      "winding_consistent": true
+    },
+    {
+      "component_id_by_face_count": 33,
+      "role": "front_detail",
+      "color_rgba": [
+        18,
+        21,
+        23,
+        255
+      ],
+      "vertices_before_after": [
+        4,
+        4
+      ],
+      "faces_before_after": [
+        2,
+        2
+      ],
+      "center_xyz_mm": [
+        19.2039,
+        -11.0129,
+        -15.2171
+      ],
+      "extents_xyz_mm": [
+        3.6904,
+        0.0013,
+        3.1897
+      ],
+      "watertight": false,
+      "winding_consistent": true
+    }
   ]
 }

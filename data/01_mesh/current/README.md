@@ -1,33 +1,20 @@
-# 当前使用的 Action 4 模型
+# 当前使用的 Action 4 模型（0804 晋升）
 
-这里是后续脚本应优先使用的稳定入口。
+稳定入口：`models/obj_000001.ply`
 
-完整生成方法、来源边界和答辩表述见：
+## 来源
 
-`md记录文档/当前Action4工程Mesh生成方法详解.md`
+- 候选：`data/01_mesh/stages/candidates/action4_valid_repaired/`
+- 原始 GLB：`data/01_mesh/stages/glb_files/action4_valid_mesh.glb`
+- 对应 PLY：`data/01_mesh/ply_files/action4_valid_mesh.ply`
 
-模型：
+## 为何晋升（相对其它 GLB/PLY）
 
-`models/obj_000001.ply`
+1. **物体身份正确**：外形是 Action 4 机身+镜头凸起，不是 489d 纹理里的 Mini 4 无人机。
+2. **几何可用**：官方尺寸 70.5×32.8×44.2 mm；48 帧 HCCEPose RGB/深度/掩码探针通过（掩码连通 48/48）。
+3. **相对旧 structured current**：外形更接近真实机身，保留部件级 CAD 细节与顶点着色。
+4. **明确拒绝**：`489d….glb` 虽有贴图但纹理含 **MINI 4**，身份错误；`osmo_action_4.glb` 损坏（0 mesh）；`download` 高模无贴图且非封闭、易 OOM。
 
-来源：
+旧 structured current 备份见 `stages/candidates/action4_structured_current_backup_*`。
 
-`data/01_mesh/candidates/action4_structured_reference/`
-
-该模型已通过严格几何检查和 HCCEPose 小规模渲染。历史
-`data/01_mesh/selected/mesh.obj` 仅保留作早期单图 TripoSR 对照，不应再用于
-生成新的正式数据。
-
-当前验收结果：
-
-- 63,744 个顶点，127,484 个三角面；
-- 1 个连通部件，封闭且法线绕序一致；
-- 外接框尺寸为 `70.5 × 32.8 × 44.2 mm`；
-- 严格检查没有发现问题；
-- 已完成 8 帧 HCCEPose 彩色图、深度图、掩码和 BOP 位姿标注测试。
-
-相关文件：
-
-- `audit.json`：最终自动检查报告；
-- `preview_axes.png`：正面、背面、右侧和顶部坐标方向预览；
-- `data/02_synthetic/pilot_structured_action4_v2/`：最终渲染冒烟结果。
+> 注意：本资产仍无照片级 PBR；0804 严格主线仍需产品图→生成式带纹理 mesh。本晋升是 **Action4 几何最优可用** 的工程入口。

@@ -1,0 +1,2242 @@
+{
+  "00_button_A_partial_f001220_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        109.2,
+        119.2
+      ],
+      [
+        130.4,
+        199.6
+      ],
+      [
+        232.0,
+        137.2
+      ],
+      [
+        205.6,
+        69.6
+      ],
+      [
+        23.6,
+        124.8
+      ],
+      [
+        32.8,
+        196.0
+      ],
+      [
+        142.0,
+        128.8
+      ],
+      [
+        127.2,
+        69.2
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "button_A_partial",
+    "track_id": 0,
+    "frame_idx": 1220,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1884,
+      1826,
+      2189,
+      2131
+    ],
+    "abs_path_orig": "/home/shennanfeng/Desktop/3D-vision_project/data/05_test/labels/amodal_batch1_crops/button_A_partial_f001220_t0.jpg",
+    "visibility": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "01_button_A_partial_f001300_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        136.0,
+        131.6
+      ],
+      [
+        175.2,
+        229.2
+      ],
+      [
+        223.6,
+        122.4
+      ],
+      [
+        186.0,
+        54.0
+      ],
+      [
+        12.4,
+        135.6
+      ],
+      [
+        34.4,
+        227.6
+      ],
+      [
+        106.4,
+        105.2
+      ],
+      [
+        76.0,
+        51.6
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "button_A_partial",
+    "track_id": 0,
+    "frame_idx": 1300,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1903,
+      1692,
+      2228,
+      2017
+    ],
+    "abs_path_orig": "/home/shennanfeng/Desktop/3D-vision_project/data/05_test/labels/amodal_batch1_crops/button_A_partial_f001300_t0.jpg",
+    "visibility": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "02_button_A_partial_f001340_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        232.4,
+        76.0
+      ],
+      [
+        228.4,
+        157.2
+      ],
+      [
+        136.8,
+        211.6
+      ],
+      [
+        116.8,
+        154.4
+      ],
+      [
+        103.6,
+        37.6
+      ],
+      [
+        105.2,
+        119.6
+      ],
+      [
+        17.2,
+        179.2
+      ],
+      [
+        17.2,
+        97.2
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "button_A_partial",
+    "track_id": 0,
+    "frame_idx": 1340,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1847,
+      1547,
+      2246,
+      1946
+    ],
+    "abs_path_orig": "/home/shennanfeng/Desktop/3D-vision_project/data/05_test/labels/amodal_batch1_crops/button_A_partial_f001340_t0.jpg",
+    "visibility": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "03_button_A_partial_f001370_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        13.6,
+        116.0
+      ],
+      [
+        20.8,
+        196.0
+      ],
+      [
+        92.8,
+        169.2
+      ],
+      [
+        83.6,
+        68.0
+      ],
+      [
+        156.4,
+        120.8
+      ],
+      [
+        125.6,
+        201.6
+      ],
+      [
+        212.8,
+        158.4
+      ],
+      [
+        209.2,
+        53.6
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "button_A_partial",
+    "track_id": 0,
+    "frame_idx": 1370,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1501,
+      1678,
+      1811,
+      1989
+    ],
+    "abs_path_orig": "/home/shennanfeng/Desktop/3D-vision_project/data/05_test/labels/amodal_batch1_crops/button_A_partial_f001370_t0.jpg",
+    "visibility": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "04_button_B_partial_f001498_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        179.6,
+        89.2
+      ],
+      [
+        185.6,
+        179.6
+      ],
+      [
+        181.2,
+        177.2
+      ],
+      [
+        167.2,
+        84.8
+      ],
+      [
+        44.8,
+        87.6
+      ],
+      [
+        49.6,
+        169.2
+      ],
+      [
+        89.6,
+        150.8
+      ],
+      [
+        88.0,
+        105.2
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "button_B_partial",
+    "track_id": 0,
+    "frame_idx": 1498,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1914,
+      1603,
+      2286,
+      1974
+    ],
+    "abs_path_orig": "/home/shennanfeng/Desktop/3D-vision_project/data/05_test/labels/amodal_batch1_crops/button_B_partial_f001498_t0.jpg",
+    "visibility": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "05_button_B_partial_f001530_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        194.8,
+        82.8
+      ],
+      [
+        201.6,
+        174.4
+      ],
+      [
+        147.2,
+        184.0
+      ],
+      [
+        147.2,
+        111.6
+      ],
+      [
+        53.6,
+        70.4
+      ],
+      [
+        52.0,
+        168.0
+      ],
+      [
+        42.4,
+        173.2
+      ],
+      [
+        36.0,
+        101.2
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "button_B_partial",
+    "track_id": 0,
+    "frame_idx": 1530,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1899,
+      1580,
+      2275,
+      1957
+    ],
+    "abs_path_orig": "/home/shennanfeng/Desktop/3D-vision_project/data/05_test/labels/amodal_batch1_crops/button_B_partial_f001530_t0.jpg",
+    "visibility": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "06_button_B_partial_f001560_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        163.6,
+        122.0
+      ],
+      [
+        178.4,
+        196.0
+      ],
+      [
+        212.4,
+        115.6
+      ],
+      [
+        184.0,
+        58.8
+      ],
+      [
+        40.0,
+        128.8
+      ],
+      [
+        39.6,
+        195.2
+      ],
+      [
+        96.4,
+        114.0
+      ],
+      [
+        69.6,
+        55.2
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "button_B_partial",
+    "track_id": 0,
+    "frame_idx": 1560,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1881,
+      1813,
+      2252,
+      2183
+    ],
+    "abs_path_orig": "/home/shennanfeng/Desktop/3D-vision_project/data/05_test/labels/amodal_batch1_crops/button_B_partial_f001560_t0.jpg",
+    "visibility": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "07_button_B_partial_f001590_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        134.8,
+        120.8
+      ],
+      [
+        167.6,
+        196.4
+      ],
+      [
+        227.2,
+        117.6
+      ],
+      [
+        195.2,
+        48.4
+      ],
+      [
+        26.8,
+        131.2
+      ],
+      [
+        50.4,
+        201.2
+      ],
+      [
+        111.2,
+        135.6
+      ],
+      [
+        86.4,
+        57.6
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "button_B_partial",
+    "track_id": 0,
+    "frame_idx": 1590,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1920,
+      1675,
+      2265,
+      2020
+    ],
+    "abs_path_orig": "/home/shennanfeng/Desktop/3D-vision_project/data/05_test/labels/amodal_batch1_crops/button_B_partial_f001590_t0.jpg",
+    "visibility": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "08_button_B_partial_f001620_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        178.8,
+        95.2
+      ],
+      [
+        191.6,
+        184.4
+      ],
+      [
+        153.6,
+        165.6
+      ],
+      [
+        148.4,
+        82.8
+      ],
+      [
+        49.2,
+        88.4
+      ],
+      [
+        51.2,
+        176.4
+      ],
+      [
+        72.8,
+        144.8
+      ],
+      [
+        66.8,
+        79.6
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "button_B_partial",
+    "track_id": 0,
+    "frame_idx": 1620,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1918,
+      1571,
+      2289,
+      1941
+    ],
+    "abs_path_orig": "/home/shennanfeng/Desktop/3D-vision_project/data/05_test/labels/amodal_batch1_crops/button_B_partial_f001620_t0.jpg",
+    "visibility": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "09_button_B_partial_f001640_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        212.0,
+        83.6
+      ],
+      [
+        220.0,
+        170.4
+      ],
+      [
+        152.8,
+        191.2
+      ],
+      [
+        144.0,
+        121.6
+      ],
+      [
+        84.0,
+        66.0
+      ],
+      [
+        84.8,
+        158.4
+      ],
+      [
+        39.6,
+        168.0
+      ],
+      [
+        34.4,
+        96.4
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "button_B_partial",
+    "track_id": 0,
+    "frame_idx": 1640,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1885,
+      1544,
+      2260,
+      1918
+    ],
+    "abs_path_orig": "/home/shennanfeng/Desktop/3D-vision_project/data/05_test/labels/amodal_batch1_crops/button_B_partial_f001640_t0.jpg",
+    "visibility": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "10_end_reacquire_f002550_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        166.4,
+        102.0
+      ],
+      [
+        153.2,
+        154.8
+      ],
+      [
+        109.2,
+        166.0
+      ],
+      [
+        122.0,
+        123.6
+      ],
+      [
+        67.6,
+        63.6
+      ],
+      [
+        60.8,
+        119.6
+      ],
+      [
+        36.0,
+        130.8
+      ],
+      [
+        34.4,
+        86.4
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "end_reacquire",
+    "track_id": 0,
+    "frame_idx": 2550,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      2185,
+      1814,
+      2728,
+      2357
+    ],
+    "abs_path_orig": "/home/shennanfeng/Desktop/3D-vision_project/data/05_test/labels/amodal_batch1_crops/end_reacquire_f002550_t0.jpg",
+    "visibility": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "11_end_reacquire_f002600_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        203.2,
+        75.2
+      ],
+      [
+        195.6,
+        139.6
+      ],
+      [
+        145.2,
+        204.0
+      ],
+      [
+        150.0,
+        149.2
+      ],
+      [
+        72.4,
+        38.4
+      ],
+      [
+        68.8,
+        100.0
+      ],
+      [
+        34.0,
+        160.0
+      ],
+      [
+        34.0,
+        106.4
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "end_reacquire",
+    "track_id": 0,
+    "frame_idx": 2600,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      2060,
+      1602,
+      2410,
+      1952
+    ],
+    "abs_path_orig": "/home/shennanfeng/Desktop/3D-vision_project/data/05_test/labels/amodal_batch1_crops/end_reacquire_f002600_t0.jpg",
+    "visibility": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "12_end_reacquire_f002650_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        147.2,
+        106.8
+      ],
+      [
+        171.6,
+        192.4
+      ],
+      [
+        220.0,
+        132.8
+      ],
+      [
+        188.8,
+        66.4
+      ],
+      [
+        34.0,
+        113.2
+      ],
+      [
+        52.8,
+        201.6
+      ],
+      [
+        93.2,
+        140.8
+      ],
+      [
+        83.6,
+        74.0
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "end_reacquire",
+    "track_id": 0,
+    "frame_idx": 2650,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1766,
+      1727,
+      2117,
+      2078
+    ],
+    "abs_path_orig": "/home/shennanfeng/Desktop/3D-vision_project/data/05_test/labels/amodal_batch1_crops/end_reacquire_f002650_t0.jpg",
+    "visibility": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "13_end_reacquire_f002700_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        195.2,
+        66.0
+      ],
+      [
+        187.2,
+        126.0
+      ],
+      [
+        147.6,
+        208.8
+      ],
+      [
+        149.6,
+        156.0
+      ],
+      [
+        74.4,
+        28.8
+      ],
+      [
+        59.2,
+        95.6
+      ],
+      [
+        36.8,
+        167.2
+      ],
+      [
+        46.4,
+        115.2
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "end_reacquire",
+    "track_id": 0,
+    "frame_idx": 2700,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1786,
+      1663,
+      2134,
+      2011
+    ],
+    "abs_path_orig": "/home/shennanfeng/Desktop/3D-vision_project/data/05_test/labels/amodal_batch1_crops/end_reacquire_f002700_t0.jpg",
+    "visibility": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "14_end_reacquire_f002750_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        96.8,
+        112.4
+      ],
+      [
+        148.4,
+        188.8
+      ],
+      [
+        255.2,
+        107.6
+      ],
+      [
+        215.6,
+        43.6
+      ],
+      [
+        32.4,
+        141.2
+      ],
+      [
+        77.2,
+        217.2
+      ],
+      [
+        177.6,
+        121.2
+      ],
+      [
+        146.4,
+        62.8
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "end_reacquire",
+    "track_id": 0,
+    "frame_idx": 2750,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1851,
+      1594,
+      2142,
+      1885
+    ],
+    "abs_path_orig": "/home/shennanfeng/Desktop/3D-vision_project/data/05_test/labels/amodal_batch1_crops/end_reacquire_f002750_t0.jpg",
+    "visibility": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "15_end_reacquire_f002800_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        86.0,
+        58.4
+      ],
+      [
+        70.4,
+        146.8
+      ],
+      [
+        75.6,
+        206.4
+      ],
+      [
+        99.6,
+        80.0
+      ],
+      [
+        191.2,
+        56.0
+      ],
+      [
+        186.8,
+        151.2
+      ],
+      [
+        221.2,
+        200.4
+      ],
+      [
+        224.8,
+        79.6
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "end_reacquire",
+    "track_id": 0,
+    "frame_idx": 2800,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1118,
+      1957,
+      1630,
+      2464
+    ],
+    "abs_path_orig": "/home/shennanfeng/Desktop/3D-vision_project/data/05_test/labels/amodal_batch1_crops/end_reacquire_f002800_t0.jpg",
+    "visibility": [
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "16_button_A_dense_f001140_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        176.8,
+        127.2
+      ],
+      [
+        179.6,
+        228.4
+      ],
+      [
+        166.4,
+        167.6
+      ],
+      [
+        181.2,
+        71.2
+      ],
+      [
+        39.2,
+        108.8
+      ],
+      [
+        39.2,
+        202.8
+      ],
+      [
+        66.0,
+        141.6
+      ],
+      [
+        59.2,
+        55.6
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "button_A_dense",
+    "track_id": 0,
+    "frame_idx": 1140,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1976,
+      1829,
+      2340,
+      2193
+    ],
+    "abs_path_orig": "/home/shennanfeng/Desktop/3D-vision_project/data/05_test/labels/amodal_batch2_crops/button_A_dense_f001140_t0.jpg",
+    "visibility": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "17_button_A_dense_f001160_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        135.6,
+        104.8
+      ],
+      [
+        130.4,
+        167.2
+      ],
+      [
+        236.8,
+        168.8
+      ],
+      [
+        234.8,
+        116.0
+      ],
+      [
+        53.6,
+        98.0
+      ],
+      [
+        53.2,
+        152.0
+      ],
+      [
+        179.6,
+        150.4
+      ],
+      [
+        178.0,
+        100.4
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "button_A_dense",
+    "track_id": 0,
+    "frame_idx": 1160,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      2153,
+      1584,
+      2549,
+      1980
+    ],
+    "abs_path_orig": "/home/shennanfeng/Desktop/3D-vision_project/data/05_test/labels/amodal_batch2_crops/button_A_dense_f001160_t0.jpg",
+    "visibility": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "18_button_A_dense_f001200_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        113.6,
+        123.6
+      ],
+      [
+        158.4,
+        208.8
+      ],
+      [
+        254.0,
+        116.4
+      ],
+      [
+        222.0,
+        44.4
+      ],
+      [
+        25.2,
+        122.4
+      ],
+      [
+        46.8,
+        207.6
+      ],
+      [
+        171.2,
+        114.8
+      ],
+      [
+        118.8,
+        45.6
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "button_A_dense",
+    "track_id": 0,
+    "frame_idx": 1200,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1931,
+      1844,
+      2225,
+      2138
+    ],
+    "abs_path_orig": "/home/shennanfeng/Desktop/3D-vision_project/data/05_test/labels/amodal_batch2_crops/button_A_dense_f001200_t0.jpg",
+    "visibility": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "19_button_A_dense_f001220_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        122.0,
+        114.4
+      ],
+      [
+        155.6,
+        200.0
+      ],
+      [
+        236.0,
+        145.2
+      ],
+      [
+        198.4,
+        59.2
+      ],
+      [
+        22.8,
+        118.0
+      ],
+      [
+        40.0,
+        205.2
+      ],
+      [
+        141.2,
+        128.0
+      ],
+      [
+        95.6,
+        59.2
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "button_A_dense",
+    "track_id": 0,
+    "frame_idx": 1220,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1884,
+      1826,
+      2189,
+      2131
+    ],
+    "abs_path_orig": "/home/shennanfeng/Desktop/3D-vision_project/data/05_test/labels/amodal_batch2_crops/button_A_dense_f001220_t0.jpg",
+    "visibility": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "20_button_A_dense_f001280_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        19.6,
+        100.4
+      ],
+      [
+        25.2,
+        171.6
+      ],
+      [
+        122.0,
+        164.8
+      ],
+      [
+        120.8,
+        80.4
+      ],
+      [
+        100.4,
+        119.6
+      ],
+      [
+        114.0,
+        177.6
+      ],
+      [
+        216.0,
+        162.4
+      ],
+      [
+        215.2,
+        84.4
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "button_A_dense",
+    "track_id": 0,
+    "frame_idx": 1280,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1432,
+      1666,
+      1783,
+      2017
+    ],
+    "abs_path_orig": "/home/shennanfeng/Desktop/3D-vision_project/data/05_test/labels/amodal_batch2_crops/button_A_dense_f001280_t0.jpg",
+    "visibility": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "21_button_A_dense_f001300_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        130.4,
+        132.8
+      ],
+      [
+        168.4,
+        221.2
+      ],
+      [
+        230.8,
+        122.4
+      ],
+      [
+        193.2,
+        58.8
+      ],
+      [
+        16.8,
+        136.0
+      ],
+      [
+        40.4,
+        217.6
+      ],
+      [
+        100.4,
+        153.6
+      ],
+      [
+        74.8,
+        56.8
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "button_A_dense",
+    "track_id": 0,
+    "frame_idx": 1300,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1903,
+      1692,
+      2228,
+      2017
+    ],
+    "abs_path_orig": "/home/shennanfeng/Desktop/3D-vision_project/data/05_test/labels/amodal_batch2_crops/button_A_dense_f001300_t0.jpg",
+    "visibility": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "22_button_A_dense_f001320_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        133.6,
+        135.2
+      ],
+      [
+        166.4,
+        225.2
+      ],
+      [
+        237.2,
+        132.0
+      ],
+      [
+        194.8,
+        40.0
+      ],
+      [
+        19.2,
+        137.2
+      ],
+      [
+        48.4,
+        225.2
+      ],
+      [
+        94.4,
+        152.0
+      ],
+      [
+        77.6,
+        46.0
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "button_A_dense",
+    "track_id": 0,
+    "frame_idx": 1320,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1916,
+      1730,
+      2228,
+      2042
+    ],
+    "abs_path_orig": "/home/shennanfeng/Desktop/3D-vision_project/data/05_test/labels/amodal_batch2_crops/button_A_dense_f001320_t0.jpg",
+    "visibility": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "23_button_A_dense_f001340_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        230.8,
+        76.8
+      ],
+      [
+        227.6,
+        149.2
+      ],
+      [
+        132.0,
+        211.2
+      ],
+      [
+        125.2,
+        148.4
+      ],
+      [
+        109.2,
+        40.0
+      ],
+      [
+        99.6,
+        114.8
+      ],
+      [
+        26.8,
+        174.0
+      ],
+      [
+        22.8,
+        104.8
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "button_A_dense",
+    "track_id": 0,
+    "frame_idx": 1340,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1847,
+      1547,
+      2246,
+      1946
+    ],
+    "abs_path_orig": "/home/shennanfeng/Desktop/3D-vision_project/data/05_test/labels/amodal_batch2_crops/button_A_dense_f001340_t0.jpg",
+    "visibility": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "24_button_A_dense_f001360_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        152.8,
+        114.0
+      ],
+      [
+        176.4,
+        200.0
+      ],
+      [
+        216.4,
+        140.8
+      ],
+      [
+        183.6,
+        65.6
+      ],
+      [
+        38.0,
+        122.0
+      ],
+      [
+        49.2,
+        203.6
+      ],
+      [
+        92.4,
+        140.8
+      ],
+      [
+        80.8,
+        72.4
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "button_A_dense",
+    "track_id": 0,
+    "frame_idx": 1360,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1922,
+      1603,
+      2309,
+      1991
+    ],
+    "abs_path_orig": "/home/shennanfeng/Desktop/3D-vision_project/data/05_test/labels/amodal_batch2_crops/button_A_dense_f001360_t0.jpg",
+    "visibility": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "25_button_B_dense_f001520_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        167.2,
+        84.8
+      ],
+      [
+        184.4,
+        176.4
+      ],
+      [
+        155.6,
+        154.0
+      ],
+      [
+        152.8,
+        74.4
+      ],
+      [
+        29.6,
+        94.8
+      ],
+      [
+        42.0,
+        182.0
+      ],
+      [
+        65.2,
+        143.6
+      ],
+      [
+        51.2,
+        83.6
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "button_B_dense",
+    "track_id": 0,
+    "frame_idx": 1520,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1873,
+      1674,
+      2231,
+      2032
+    ],
+    "abs_path_orig": "/home/shennanfeng/Desktop/3D-vision_project/data/05_test/labels/amodal_batch2_crops/button_B_dense_f001520_t0.jpg",
+    "visibility": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "26_button_B_dense_f001540_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        167.2,
+        106.0
+      ],
+      [
+        183.2,
+        186.0
+      ],
+      [
+        148.0,
+        140.0
+      ],
+      [
+        156.0,
+        75.2
+      ],
+      [
+        50.0,
+        109.2
+      ],
+      [
+        49.6,
+        186.8
+      ],
+      [
+        40.0,
+        134.4
+      ],
+      [
+        43.2,
+        67.6
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "button_B_dense",
+    "track_id": 0,
+    "frame_idx": 1540,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1868,
+      1685,
+      2286,
+      2103
+    ],
+    "abs_path_orig": "/home/shennanfeng/Desktop/3D-vision_project/data/05_test/labels/amodal_batch2_crops/button_B_dense_f001540_t0.jpg",
+    "visibility": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "27_button_B_dense_f001560_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        161.6,
+        120.0
+      ],
+      [
+        177.6,
+        196.8
+      ],
+      [
+        193.2,
+        107.2
+      ],
+      [
+        179.2,
+        55.2
+      ],
+      [
+        35.6,
+        121.6
+      ],
+      [
+        56.0,
+        198.8
+      ],
+      [
+        86.4,
+        104.8
+      ],
+      [
+        70.4,
+        52.0
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "button_B_dense",
+    "track_id": 0,
+    "frame_idx": 1560,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1881,
+      1813,
+      2252,
+      2183
+    ],
+    "abs_path_orig": "/home/shennanfeng/Desktop/3D-vision_project/data/05_test/labels/amodal_batch2_crops/button_B_dense_f001560_t0.jpg",
+    "visibility": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "28_button_B_dense_f001580_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        140.0,
+        119.2
+      ],
+      [
+        168.8,
+        207.2
+      ],
+      [
+        208.8,
+        130.4
+      ],
+      [
+        184.8,
+        51.6
+      ],
+      [
+        24.4,
+        126.8
+      ],
+      [
+        51.2,
+        210.4
+      ],
+      [
+        101.2,
+        144.8
+      ],
+      [
+        69.2,
+        60.0
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "button_B_dense",
+    "track_id": 0,
+    "frame_idx": 1580,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1921,
+      1719,
+      2272,
+      2070
+    ],
+    "abs_path_orig": "/home/shennanfeng/Desktop/3D-vision_project/data/05_test/labels/amodal_batch2_crops/button_B_dense_f001580_t0.jpg",
+    "visibility": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "29_button_B_dense_f001600_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        158.0,
+        104.4
+      ],
+      [
+        180.4,
+        192.0
+      ],
+      [
+        215.2,
+        128.8
+      ],
+      [
+        184.4,
+        58.0
+      ],
+      [
+        35.2,
+        104.8
+      ],
+      [
+        49.2,
+        188.8
+      ],
+      [
+        93.6,
+        130.0
+      ],
+      [
+        77.2,
+        61.6
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "button_B_dense",
+    "track_id": 0,
+    "frame_idx": 1600,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1893,
+      1641,
+      2249,
+      1997
+    ],
+    "abs_path_orig": "/home/shennanfeng/Desktop/3D-vision_project/data/05_test/labels/amodal_batch2_crops/button_B_dense_f001600_t0.jpg",
+    "visibility": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "30_button_B_dense_f001620_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        183.6,
+        94.0
+      ],
+      [
+        193.6,
+        182.4
+      ],
+      [
+        166.0,
+        165.6
+      ],
+      [
+        158.4,
+        81.6
+      ],
+      [
+        52.0,
+        90.8
+      ],
+      [
+        51.2,
+        176.8
+      ],
+      [
+        66.4,
+        156.4
+      ],
+      [
+        67.6,
+        81.2
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "button_B_dense",
+    "track_id": 0,
+    "frame_idx": 1620,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1918,
+      1571,
+      2289,
+      1941
+    ],
+    "abs_path_orig": "/home/shennanfeng/Desktop/3D-vision_project/data/05_test/labels/amodal_batch2_crops/button_B_dense_f001620_t0.jpg",
+    "visibility": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "31_button_B_dense_f001640_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        216.4,
+        80.4
+      ],
+      [
+        209.6,
+        170.8
+      ],
+      [
+        152.8,
+        189.6
+      ],
+      [
+        149.2,
+        134.8
+      ],
+      [
+        70.0,
+        63.2
+      ],
+      [
+        80.8,
+        152.0
+      ],
+      [
+        40.0,
+        166.0
+      ],
+      [
+        38.8,
+        95.2
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "button_B_dense",
+    "track_id": 0,
+    "frame_idx": 1640,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1885,
+      1544,
+      2260,
+      1918
+    ],
+    "abs_path_orig": "/home/shennanfeng/Desktop/3D-vision_project/data/05_test/labels/amodal_batch2_crops/button_B_dense_f001640_t0.jpg",
+    "visibility": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  }
+}

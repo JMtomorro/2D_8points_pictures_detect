@@ -1,0 +1,28 @@
+{
+  "knife": "G2-lite zero-new-label: scheduled sampling + per-corner K (z vs m closer to GT). No EMA.",
+  "ckpt": "data/04_train/corner_s10_g2_gate_ss/best.pt",
+  "resume": "data/04_train/corner_s10_g1_vis/best.pt",
+  "val_note": "seq prior_xy often unmapped (dm_mean≈117); q_mean polluted. Prefer video/raw + H1-shell over val-q.",
+  "val_best_epoch": {
+    "epoch": 2,
+    "z_mean": 16.79,
+    "z_pck10": 0.559,
+    "q_mean": 23.37,
+    "q_pck10": 0.303,
+    "k_mean": 0.89
+  },
+  "button_A_raw_no_ema": {
+    "G1_vis": {"cross": 2.812, "step": 171.2, "video": "data/05_test/stages/STAGE-S10_diff_causal_graph/button_A_g1_vis_raw/VIEW_s9_short.mp4"},
+    "G2_gate_ss": {"cross": 2.688, "step": 165.9, "video": "data/05_test/stages/STAGE-S10_diff_causal_graph/button_A_g2_gate_ss_raw/VIEW_s9_short.mp4"}
+  },
+  "clear_raw_no_ema": {
+    "G1_vis": {"cross": 2.633, "step": 203.4, "video": "data/05_test/stages/STAGE-S10_diff_causal_graph/clear_g1_vis_raw/VIEW_s9_short.mp4"},
+    "G2_gate_ss": {"cross": 2.823, "step": 198.3, "video": "data/05_test/stages/STAGE-S10_diff_causal_graph/clear_g2_gate_ss_raw/VIEW_s9_short.mp4"}
+  },
+  "vs_H1_delivery": {
+    "H1_full_approx": {"cross": 2.20, "step": 35},
+    "gate_gap": "raw detector path still ~2.7×cross / ~5×step vs H1; gate does not close it"
+  },
+  "promote": false,
+  "readout": "Zero-label gate: tiny button_A win (2.81→2.69), clear slightly worse. No EMA. Do not promote. Need Pack B true near-neighbor priors for real G2."
+}

@@ -1,0 +1,704 @@
+{
+  "n_suspect_frames": 28,
+  "n_with_suspect_boxes": 26,
+  "heuristic": "camera_score<0.30 | tiny | >2 boxes | overlap | user_flagged",
+  "note": "Review previews/; red=suspect box. Fix with manual_label_action4 then merge.",
+  "frames": [
+    {
+      "image": "real_frame_002268.jpg",
+      "split": "val",
+      "abs_path": "data/03_network/yolo_action4_b1c_mix/images/val/real_frame_002268.jpg",
+      "n_boxes": 2,
+      "suspect_ids": [
+        0,
+        1
+      ],
+      "reasons": [
+        "low_camera_score",
+        "user_flagged"
+      ],
+      "priority": 5,
+      "box_scores": [
+        {
+          "i": 0,
+          "camera_score": 0.24975931252593628,
+          "area": 37071.486146365496
+        },
+        {
+          "i": 1,
+          "camera_score": 0.26456417387536213,
+          "area": 41165.18664394751
+        }
+      ]
+    },
+    {
+      "image": "real_frame_000196.jpg",
+      "split": "train",
+      "abs_path": "data/03_network/yolo_action4_b1c_mix/images/train/real_frame_000196.jpg",
+      "n_boxes": 2,
+      "suspect_ids": [
+        0,
+        1
+      ],
+      "reasons": [
+        "low_camera_score",
+        "user_flagged"
+      ],
+      "priority": 5,
+      "box_scores": [
+        {
+          "i": 0,
+          "camera_score": 0.16670537817113956,
+          "area": 47477.82030879632
+        },
+        {
+          "i": 1,
+          "camera_score": 0.25955708469891775,
+          "area": 23502.84361964486
+        }
+      ]
+    },
+    {
+      "image": "real_frame_002016.jpg",
+      "split": "val",
+      "abs_path": "data/03_network/yolo_action4_b1c_mix/images/val/real_frame_002016.jpg",
+      "n_boxes": 2,
+      "suspect_ids": [
+        0
+      ],
+      "reasons": [
+        "user_flagged"
+      ],
+      "priority": 4,
+      "box_scores": [
+        {
+          "i": 0,
+          "camera_score": 0.3489166610998987,
+          "area": 32284.163976300497
+        },
+        {
+          "i": 1,
+          "camera_score": 0.5962579617834395,
+          "area": 79070.59401314292
+        }
+      ]
+    },
+    {
+      "image": "real_frame_000112.jpg",
+      "split": "train",
+      "abs_path": "data/03_network/yolo_action4_b1c_mix/images/train/real_frame_000112.jpg",
+      "n_boxes": 2,
+      "suspect_ids": [
+        1
+      ],
+      "reasons": [
+        "low_camera_score",
+        "user_flagged"
+      ],
+      "priority": 4,
+      "box_scores": [
+        {
+          "i": 0,
+          "camera_score": 0.9606452041516197,
+          "area": 392690.37017182144
+        },
+        {
+          "i": 1,
+          "camera_score": 0.22073393150901002,
+          "area": 45132.68391409265
+        }
+      ]
+    },
+    {
+      "image": "real_frame_000504.jpg",
+      "split": "val",
+      "abs_path": "data/03_network/yolo_action4_b1c_mix/images/val/real_frame_000504.jpg",
+      "n_boxes": 2,
+      "suspect_ids": [
+        0,
+        1
+      ],
+      "reasons": [
+        "low_camera_score"
+      ],
+      "priority": 3,
+      "box_scores": [
+        {
+          "i": 0,
+          "camera_score": 0.20241173110364463,
+          "area": 46355.635955413956
+        },
+        {
+          "i": 1,
+          "camera_score": 0.2008617603278976,
+          "area": 65479.412866914805
+        }
+      ]
+    },
+    {
+      "image": "real_frame_001008.jpg",
+      "split": "val",
+      "abs_path": "data/03_network/yolo_action4_b1c_mix/images/val/real_frame_001008.jpg",
+      "n_boxes": 2,
+      "suspect_ids": [
+        0,
+        1
+      ],
+      "reasons": [
+        "low_camera_score"
+      ],
+      "priority": 3,
+      "box_scores": [
+        {
+          "i": 0,
+          "camera_score": 0.19226603357644412,
+          "area": 43055.04074936061
+        },
+        {
+          "i": 1,
+          "camera_score": 0.2207930626621222,
+          "area": 35404.64590940571
+        }
+      ]
+    },
+    {
+      "image": "real_frame_001512.jpg",
+      "split": "val",
+      "abs_path": "data/03_network/yolo_action4_b1c_mix/images/val/real_frame_001512.jpg",
+      "n_boxes": 2,
+      "suspect_ids": [
+        0,
+        1
+      ],
+      "reasons": [
+        "low_camera_score"
+      ],
+      "priority": 3,
+      "box_scores": [
+        {
+          "i": 0,
+          "camera_score": 0.12745886296347675,
+          "area": 41081.8708229529
+        },
+        {
+          "i": 1,
+          "camera_score": 0.26412211664228336,
+          "area": 49753.31501935873
+        }
+      ]
+    },
+    {
+      "image": "real_frame_001624.jpg",
+      "split": "val",
+      "abs_path": "data/03_network/yolo_action4_b1c_mix/images/val/real_frame_001624.jpg",
+      "n_boxes": 2,
+      "suspect_ids": [
+        0,
+        1
+      ],
+      "reasons": [
+        "low_camera_score"
+      ],
+      "priority": 3,
+      "box_scores": [
+        {
+          "i": 0,
+          "camera_score": 0.2688237029256382,
+          "area": 69014.19943993363
+        },
+        {
+          "i": 1,
+          "camera_score": 0.08366234554586525,
+          "area": 39731.394319034895
+        }
+      ]
+    },
+    {
+      "image": "real_frame_000200.jpg",
+      "split": "train",
+      "abs_path": "data/03_network/yolo_action4_b1c_mix/images/train/real_frame_000200.jpg",
+      "n_boxes": 2,
+      "suspect_ids": [
+        0,
+        1
+      ],
+      "reasons": [
+        "low_camera_score"
+      ],
+      "priority": 3,
+      "box_scores": [
+        {
+          "i": 0,
+          "camera_score": 0.13813009617948496,
+          "area": 37203.32171179014
+        },
+        {
+          "i": 1,
+          "camera_score": 0.18876457312498213,
+          "area": 35364.50262830286
+        }
+      ]
+    },
+    {
+      "image": "real_frame_000308.jpg",
+      "split": "train",
+      "abs_path": "data/03_network/yolo_action4_b1c_mix/images/train/real_frame_000308.jpg",
+      "n_boxes": 2,
+      "suspect_ids": [
+        0,
+        1
+      ],
+      "reasons": [
+        "low_camera_score"
+      ],
+      "priority": 3,
+      "box_scores": [
+        {
+          "i": 0,
+          "camera_score": 0.2065016625031203,
+          "area": 75896.96568765701
+        },
+        {
+          "i": 1,
+          "camera_score": 0.18369806574267475,
+          "area": 45746.38969465238
+        }
+      ]
+    },
+    {
+      "image": "real_frame_000532.jpg",
+      "split": "train",
+      "abs_path": "data/03_network/yolo_action4_b1c_mix/images/train/real_frame_000532.jpg",
+      "n_boxes": 2,
+      "suspect_ids": [
+        0,
+        1
+      ],
+      "reasons": [
+        "low_camera_score"
+      ],
+      "priority": 3,
+      "box_scores": [
+        {
+          "i": 0,
+          "camera_score": 0.24101391675506295,
+          "area": 36524.444843138444
+        },
+        {
+          "i": 1,
+          "camera_score": 0.28596481912029703,
+          "area": 25304.01509199875
+        }
+      ]
+    },
+    {
+      "image": "real_frame_000728.jpg",
+      "split": "train",
+      "abs_path": "data/03_network/yolo_action4_b1c_mix/images/train/real_frame_000728.jpg",
+      "n_boxes": 2,
+      "suspect_ids": [],
+      "reasons": [
+        "user_flagged"
+      ],
+      "priority": 3,
+      "box_scores": [
+        {
+          "i": 0,
+          "camera_score": 1.295916971484616,
+          "area": 63433.80713583518
+        },
+        {
+          "i": 1,
+          "camera_score": 1.3840030335155353,
+          "area": 56444.333824327725
+        }
+      ]
+    },
+    {
+      "image": "real_frame_001596.jpg",
+      "split": "train",
+      "abs_path": "data/03_network/yolo_action4_b1c_mix/images/train/real_frame_001596.jpg",
+      "n_boxes": 2,
+      "suspect_ids": [
+        0,
+        1
+      ],
+      "reasons": [
+        "low_camera_score"
+      ],
+      "priority": 3,
+      "box_scores": [
+        {
+          "i": 0,
+          "camera_score": -0.005896367086408089,
+          "area": 44051.351329767975
+        },
+        {
+          "i": 1,
+          "camera_score": 0.152361976636548,
+          "area": 29952.490173247454
+        }
+      ]
+    },
+    {
+      "image": "real_frame_001820.jpg",
+      "split": "train",
+      "abs_path": "data/03_network/yolo_action4_b1c_mix/images/train/real_frame_001820.jpg",
+      "n_boxes": 2,
+      "suspect_ids": [
+        0,
+        1
+      ],
+      "reasons": [
+        "low_camera_score"
+      ],
+      "priority": 3,
+      "box_scores": [
+        {
+          "i": 0,
+          "camera_score": -0.04650258143103225,
+          "area": 19960.45130314195
+        },
+        {
+          "i": 1,
+          "camera_score": 0.22707110684317583,
+          "area": 62429.0697367717
+        }
+      ]
+    },
+    {
+      "image": "real_frame_002604.jpg",
+      "split": "train",
+      "abs_path": "data/03_network/yolo_action4_b1c_mix/images/train/real_frame_002604.jpg",
+      "n_boxes": 2,
+      "suspect_ids": [
+        0,
+        1
+      ],
+      "reasons": [
+        "low_camera_score"
+      ],
+      "priority": 3,
+      "box_scores": [
+        {
+          "i": 0,
+          "camera_score": 0.24060628580991777,
+          "area": 20589.297855526453
+        },
+        {
+          "i": 1,
+          "camera_score": 0.28545025743284685,
+          "area": 108928.44966868474
+        }
+      ]
+    },
+    {
+      "image": "real_frame_002828.jpg",
+      "split": "train",
+      "abs_path": "data/03_network/yolo_action4_b1c_mix/images/train/real_frame_002828.jpg",
+      "n_boxes": 1,
+      "suspect_ids": [],
+      "reasons": [
+        "user_flagged"
+      ],
+      "priority": 3,
+      "box_scores": [
+        {
+          "i": 0,
+          "camera_score": 1.1980917605371084,
+          "area": 143165.40612545714
+        }
+      ]
+    },
+    {
+      "image": "real_frame_000224.jpg",
+      "split": "train",
+      "abs_path": "data/03_network/yolo_action4_b1c_mix/images/train/real_frame_000224.jpg",
+      "n_boxes": 2,
+      "suspect_ids": [
+        1
+      ],
+      "reasons": [
+        "low_camera_score"
+      ],
+      "priority": 2,
+      "box_scores": [
+        {
+          "i": 0,
+          "camera_score": 1.358459892145726,
+          "area": 62985.64751659989
+        },
+        {
+          "i": 1,
+          "camera_score": 0.1943513139816067,
+          "area": 37346.56107859361
+        }
+      ]
+    },
+    {
+      "image": "real_frame_000500.jpg",
+      "split": "train",
+      "abs_path": "data/03_network/yolo_action4_b1c_mix/images/train/real_frame_000500.jpg",
+      "n_boxes": 2,
+      "suspect_ids": [
+        1
+      ],
+      "reasons": [
+        "low_camera_score"
+      ],
+      "priority": 2,
+      "box_scores": [
+        {
+          "i": 0,
+          "camera_score": 0.314809377127644,
+          "area": 57682.34019629311
+        },
+        {
+          "i": 1,
+          "camera_score": 0.2506887017308686,
+          "area": 21711.92060918994
+        }
+      ]
+    },
+    {
+      "image": "real_frame_000896.jpg",
+      "split": "train",
+      "abs_path": "data/03_network/yolo_action4_b1c_mix/images/train/real_frame_000896.jpg",
+      "n_boxes": 2,
+      "suspect_ids": [
+        1
+      ],
+      "reasons": [
+        "low_camera_score"
+      ],
+      "priority": 2,
+      "box_scores": [
+        {
+          "i": 0,
+          "camera_score": 0.6566585887028176,
+          "area": 43143.94214639309
+        },
+        {
+          "i": 1,
+          "camera_score": 0.27413016785267935,
+          "area": 32958.148599050786
+        }
+      ]
+    },
+    {
+      "image": "real_frame_000952.jpg",
+      "split": "train",
+      "abs_path": "data/03_network/yolo_action4_b1c_mix/images/train/real_frame_000952.jpg",
+      "n_boxes": 2,
+      "suspect_ids": [
+        1
+      ],
+      "reasons": [
+        "low_camera_score"
+      ],
+      "priority": 2,
+      "box_scores": [
+        {
+          "i": 0,
+          "camera_score": 0.5375065349149036,
+          "area": 44189.784123555895
+        },
+        {
+          "i": 1,
+          "camera_score": 0.19502409049612798,
+          "area": 34119.62016893339
+        }
+      ]
+    },
+    {
+      "image": "real_frame_001036.jpg",
+      "split": "train",
+      "abs_path": "data/03_network/yolo_action4_b1c_mix/images/train/real_frame_001036.jpg",
+      "n_boxes": 2,
+      "suspect_ids": [
+        0
+      ],
+      "reasons": [
+        "low_camera_score"
+      ],
+      "priority": 2,
+      "box_scores": [
+        {
+          "i": 0,
+          "camera_score": 0.21612371224969953,
+          "area": 58364.12198800688
+        },
+        {
+          "i": 1,
+          "camera_score": 0.815794075508088,
+          "area": 29638.467971008435
+        }
+      ]
+    },
+    {
+      "image": "real_frame_001068.jpg",
+      "split": "train",
+      "abs_path": "data/03_network/yolo_action4_b1c_mix/images/train/real_frame_001068.jpg",
+      "n_boxes": 2,
+      "suspect_ids": [
+        0
+      ],
+      "reasons": [
+        "low_camera_score"
+      ],
+      "priority": 2,
+      "box_scores": [
+        {
+          "i": 0,
+          "camera_score": 0.21852056770363704,
+          "area": 47729.78760309764
+        },
+        {
+          "i": 1,
+          "camera_score": 1.2138519262706824,
+          "area": 97329.0383724933
+        }
+      ]
+    },
+    {
+      "image": "real_frame_001148.jpg",
+      "split": "train",
+      "abs_path": "data/03_network/yolo_action4_b1c_mix/images/train/real_frame_001148.jpg",
+      "n_boxes": 2,
+      "suspect_ids": [
+        1
+      ],
+      "reasons": [
+        "low_camera_score"
+      ],
+      "priority": 2,
+      "box_scores": [
+        {
+          "i": 0,
+          "camera_score": 0.6482801988523277,
+          "area": 79662.57170131808
+        },
+        {
+          "i": 1,
+          "camera_score": 0.17627072777562605,
+          "area": 75634.04912645115
+        }
+      ]
+    },
+    {
+      "image": "real_frame_001260.jpg",
+      "split": "train",
+      "abs_path": "data/03_network/yolo_action4_b1c_mix/images/train/real_frame_001260.jpg",
+      "n_boxes": 1,
+      "suspect_ids": [
+        0
+      ],
+      "reasons": [
+        "low_camera_score"
+      ],
+      "priority": 2,
+      "box_scores": [
+        {
+          "i": 0,
+          "camera_score": 0.15806820771004498,
+          "area": 36809.06635984794
+        }
+      ]
+    },
+    {
+      "image": "real_frame_001988.jpg",
+      "split": "train",
+      "abs_path": "data/03_network/yolo_action4_b1c_mix/images/train/real_frame_001988.jpg",
+      "n_boxes": 1,
+      "suspect_ids": [
+        0
+      ],
+      "reasons": [
+        "low_camera_score"
+      ],
+      "priority": 2,
+      "box_scores": [
+        {
+          "i": 0,
+          "camera_score": 0.25571090405610153,
+          "area": 39685.78189058558
+        }
+      ]
+    },
+    {
+      "image": "real_frame_002212.jpg",
+      "split": "train",
+      "abs_path": "data/03_network/yolo_action4_b1c_mix/images/train/real_frame_002212.jpg",
+      "n_boxes": 2,
+      "suspect_ids": [
+        1
+      ],
+      "reasons": [
+        "low_camera_score"
+      ],
+      "priority": 2,
+      "box_scores": [
+        {
+          "i": 0,
+          "camera_score": 0.31922353976593854,
+          "area": 24675.64581081597
+        },
+        {
+          "i": 1,
+          "camera_score": 0.25908240356415374,
+          "area": 50305.57130036848
+        }
+      ]
+    },
+    {
+      "image": "real_frame_002492.jpg",
+      "split": "train",
+      "abs_path": "data/03_network/yolo_action4_b1c_mix/images/train/real_frame_002492.jpg",
+      "n_boxes": 2,
+      "suspect_ids": [
+        1
+      ],
+      "reasons": [
+        "low_camera_score"
+      ],
+      "priority": 2,
+      "box_scores": [
+        {
+          "i": 0,
+          "camera_score": 1.3967229037179028,
+          "area": 99811.181781696
+        },
+        {
+          "i": 1,
+          "camera_score": 0.18989576509675288,
+          "area": 12934.19672104803
+        }
+      ]
+    },
+    {
+      "image": "real_frame_002576.jpg",
+      "split": "train",
+      "abs_path": "data/03_network/yolo_action4_b1c_mix/images/train/real_frame_002576.jpg",
+      "n_boxes": 2,
+      "suspect_ids": [
+        1
+      ],
+      "reasons": [
+        "low_camera_score"
+      ],
+      "priority": 2,
+      "box_scores": [
+        {
+          "i": 0,
+          "camera_score": 0.3269944325544548,
+          "area": 21744.575583886817
+        },
+        {
+          "i": 1,
+          "camera_score": 0.19736685161221884,
+          "area": 19391.03297843711
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "knife": "Fair shell: same H1 draw=True boxes; B8.12a ± soft-face vs G1_vis / G2-gate measurement. No EMA. No H1 corner coords.",
+  "telemetry": "data/05_test/stages/STAGE-B9_1_temporal_trial/S9_0_family_hyst/H1_hyst/FINAL_H1_hyst.jsonl",
+  "script": "scripts/05_test/eval_s10_h1_shell.py",
+  "button_A": {
+    "n_h1_accepted": 33,
+    "b8_raw": {"cross": 3.455, "step": 109.5},
+    "b8_softface": {"cross": 3.455, "step": 109.5, "note": "soft-face noop/identical under e_temporal=0 in this run"},
+    "G1_vis": {"cross": 2.364, "step": 93.6, "file": "data/05_test/stages/STAGE-S10_diff_causal_graph/h1_shell/button_A_g1_vis.json"},
+    "G2_gate_ss": {"cross": 2.545, "step": 93.9, "file": "data/05_test/stages/STAGE-S10_diff_causal_graph/h1_shell/button_A_g2_gate.json"},
+    "H1_delivery_ref": {"cross": 2.20, "step": 35}
+  },
+  "clear_control": {
+    "n_h1_accepted": 55,
+    "b8_raw": {"cross": 3.600, "step": 53.4},
+    "G1_vis": {"cross": 2.873, "step": 40.1, "file": "data/05_test/stages/STAGE-S10_diff_causal_graph/h1_shell/clear_g1_vis.json"},
+    "G2_gate_ss": {"cross": 2.982, "step": 40.7, "file": "data/05_test/stages/STAGE-S10_diff_causal_graph/h1_shell/clear_g2_gate.json"}
+  },
+  "readout": "On H1 boxes, G1_vis cross 2.36≈H1 2.20 (structure nearly matched); step 94≫35 (H1 temporal glue still dominates lag). Gate does not beat G1_vis on shell. Detector-path gap (raw ~2.8) is partly box/track, not only corner net."
+}

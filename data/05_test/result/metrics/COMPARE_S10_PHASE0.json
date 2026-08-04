@@ -1,0 +1,59 @@
+{
+  "stage": "S10 Phase0 after G1",
+  "plan": "md记录文档/规划/0801_可微闭环逐角置信图校正破局规划.md",
+  "g1_ckpt": "data/04_train/corner_s10_g1_diff/best.pt",
+  "fuse_ckpt": "data/04_train/corner_s9_e3_fuse/best.pt",
+  "audits": {
+    "gradient": "data/05_test/stages/STAGE-S10_diff_causal_graph/audit_gradient.json",
+    "prior_pairs": "data/05_test/stages/STAGE-S10_diff_causal_graph/audit_prior_pairs.json"
+  },
+  "prior_quality": {
+    "train_sources": {"amodal_mapped": 23, "real_crop_seq": 103, "synth_motion": 16},
+    "amodal_mapped_gap_le_5": 0,
+    "real_crop_gap_le_5": 7,
+    "real_crop_gap_median": 40,
+    "amodal_n": 48,
+    "track_id_all_zero": true,
+    "partial_visibility_all_ones": "32/32",
+    "path_leak_n": 0,
+    "seq_adjacent_split": ["clear_control", "button_A_dense"],
+    "g2_data_admission": false
+  },
+  "prior_modes_val_seqs": {
+    "S10_G1": {
+      "zero": {"mean": 17.11, "pck10": 0.559},
+      "gt": {"mean": 16.39, "pck10": 0.605},
+      "causal": {"mean": 17.21, "pck10": 0.579},
+      "readout": "GT prior helps (−0.71 mean / +4.6pp PCK); causal falls back toward zero (exposure bias)."
+    },
+    "E3_fuse": {
+      "zero": {"mean": 16.82, "pck10": 0.566},
+      "gt": {"mean": 17.31, "pck10": 0.605},
+      "causal": {"mean": 17.45, "pck10": 0.586},
+      "readout": "PCK rises with GT prior but mean worsens (outlier-sensitive); prior utilization weaker/less consistent than G1."
+    }
+  },
+  "button_A_raw_no_ema_no_fuse": {
+    "note": "Network-only closed-loop prior via encoder; corner_ema=0 fuse_prior=0 track_iou=0",
+    "G1": {"cross": 2.692, "collapse": 0.027, "step": 172.9},
+    "fuse": {"cross": 2.853, "collapse": 0.049, "step": 171.1},
+    "T34_ref_approx": {"cross": 2.16, "step": 41.7},
+    "videos": {
+      "G1": "data/05_test/stages/STAGE-S10_diff_causal_graph/button_A_g1_raw/VIEW_s9_short.mp4",
+      "fuse": "data/05_test/stages/STAGE-S10_diff_causal_graph/button_A_fuse_raw/VIEW_s9_short.mp4"
+    }
+  },
+  "clear_control_raw": {
+    "G1": {"cross": 2.745, "step": 214.8},
+    "fuse": {"cross": 2.800, "step": 215.5}
+  },
+  "verdict": {
+    "g1_identity_still_best": true,
+    "g1_raw_video_slightly_better_structure_than_fuse": true,
+    "raw_step_still_far_from_h1_without_ema": true,
+    "open_g2": false,
+    "reason_block_g2": "No high-trust gap≤5 amodal priors; PARTIAL vis unusable; track_id all 0; G2 admission FAIL.",
+    "next_single_knife": "Phase1 data repair: re-label PARTIAL visibility/supervision + build true 4–8 frame sequences with persistent track (gap≤5). Until then, optional: train on amodal_mapped-only prior subset as G1.5 ablation — not full G2 gate."
+  },
+  "promote": false
+}

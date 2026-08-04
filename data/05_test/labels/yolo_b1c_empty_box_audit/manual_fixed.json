@@ -1,0 +1,618 @@
+{
+  "real_frame_002268.jpg": {
+    "image": "data/05_test/labels/yolo_b1c_empty_box_audit/images_flat/real_frame_002268.jpg",
+    "size": [
+      3248,
+      2464
+    ],
+    "boxes_xyxy": [
+      [
+        1085,
+        1274,
+        1348,
+        1494
+      ],
+      [
+        2140,
+        1242,
+        2500,
+        1537
+      ]
+    ],
+    "source": "manual"
+  },
+  "real_frame_000196.jpg": {
+    "image": "data/05_test/labels/yolo_b1c_empty_box_audit/images_flat/real_frame_000196.jpg",
+    "size": [
+      3248,
+      2464
+    ],
+    "boxes_xyxy": [
+      [
+        1251,
+        1411,
+        1657,
+        1625
+      ],
+      [
+        2040,
+        1474,
+        2448,
+        1717
+      ]
+    ],
+    "source": "manual"
+  },
+  "real_frame_002016.jpg": {
+    "image": "data/05_test/labels/yolo_b1c_empty_box_audit/images_flat/real_frame_002016.jpg",
+    "size": [
+      3248,
+      2464
+    ],
+    "boxes_xyxy": [
+      [
+        1454,
+        1345,
+        1805,
+        1702
+      ],
+      [
+        1860,
+        1611,
+        2142,
+        1874
+      ]
+    ],
+    "source": "manual"
+  },
+  "real_frame_000112.jpg": {
+    "image": "data/05_test/labels/yolo_b1c_empty_box_audit/images_flat/real_frame_000112.jpg",
+    "size": [
+      3248,
+      2464
+    ],
+    "boxes_xyxy": [
+      [
+        1896.4081359999998,
+        1383.97336,
+        2688.4361839999997,
+        1879.7769759999999
+      ],
+      [
+        1260,
+        1208,
+        1871,
+        1817
+      ]
+    ],
+    "source": "manual"
+  },
+  "real_frame_000504.jpg": {
+    "image": "data/05_test/labels/yolo_b1c_empty_box_audit/images_flat/real_frame_000504.jpg",
+    "size": [
+      3248,
+      2464
+    ],
+    "boxes_xyxy": [
+      [
+        1460,
+        1714,
+        1811,
+        1971
+      ],
+      [
+        1857,
+        1822,
+        2200,
+        2191
+      ]
+    ],
+    "source": "manual"
+  },
+  "real_frame_001008.jpg": {
+    "image": "data/05_test/labels/yolo_b1c_empty_box_audit/images_flat/real_frame_001008.jpg",
+    "size": [
+      3248,
+      2464
+    ],
+    "boxes_xyxy": [
+      [
+        1300,
+        1617,
+        1640,
+        1920
+      ],
+      [
+        1868,
+        1740,
+        2217,
+        2145
+      ]
+    ],
+    "source": "manual"
+  },
+  "real_frame_001512.jpg": {
+    "image": "data/05_test/labels/yolo_b1c_empty_box_audit/images_flat/real_frame_001512.jpg",
+    "size": [
+      3248,
+      2464
+    ],
+    "boxes_xyxy": [
+      [
+        1368,
+        1645,
+        1788,
+        1900
+      ],
+      [
+        1894,
+        1617,
+        2251,
+        1880
+      ]
+    ],
+    "source": "manual"
+  },
+  "real_frame_001624.jpg": {
+    "image": "data/05_test/labels/yolo_b1c_empty_box_audit/images_flat/real_frame_001624.jpg",
+    "size": [
+      3248,
+      2464
+    ],
+    "boxes_xyxy": [
+      [
+        1402,
+        1628,
+        1794,
+        1880
+      ],
+      [
+        1914,
+        1634,
+        2274,
+        1920
+      ]
+    ],
+    "source": "manual"
+  },
+  "real_frame_000200.jpg": {
+    "image": "data/05_test/labels/yolo_b1c_empty_box_audit/images_flat/real_frame_000200.jpg",
+    "size": [
+      3248,
+      2464
+    ],
+    "boxes_xyxy": [
+      [
+        1357,
+        1357,
+        1717,
+        1591
+      ],
+      [
+        2068,
+        1448,
+        2397,
+        1705
+      ]
+    ],
+    "source": "manual"
+  },
+  "real_frame_000308.jpg": {
+    "image": "data/05_test/labels/yolo_b1c_empty_box_audit/images_flat/real_frame_000308.jpg",
+    "size": [
+      3248,
+      2464
+    ],
+    "boxes_xyxy": [
+      [
+        1208,
+        1628,
+        1517,
+        1788
+      ],
+      [
+        1848,
+        1791,
+        2142,
+        2040
+      ]
+    ],
+    "source": "manual"
+  },
+  "real_frame_000532.jpg": {
+    "image": "data/05_test/labels/yolo_b1c_empty_box_audit/images_flat/real_frame_000532.jpg",
+    "size": [
+      3248,
+      2464
+    ],
+    "boxes_xyxy": [
+      [
+        1448,
+        1665,
+        1822,
+        1985
+      ],
+      [
+        1868,
+        1685,
+        2331,
+        2020
+      ]
+    ],
+    "source": "manual"
+  },
+  "real_frame_000728.jpg": {
+    "image": "data/05_test/labels/yolo_b1c_empty_box_audit/images_flat/real_frame_000728.jpg",
+    "size": [
+      3248,
+      2464
+    ],
+    "boxes_xyxy": [
+      [
+        2079.9997120000003,
+        1954.0000479999999,
+        2401.9999359999997,
+        2150.9993120000004
+      ],
+      [
+        1207.999408,
+        1831.000864,
+        1482.000688,
+        2037.0011200000001
+      ]
+    ],
+    "source": "manual"
+  },
+  "real_frame_001596.jpg": {
+    "image": "data/05_test/labels/yolo_b1c_empty_box_audit/images_flat/real_frame_001596.jpg",
+    "size": [
+      3248,
+      2464
+    ],
+    "boxes_xyxy": [
+      [
+        1362,
+        1511,
+        1802,
+        1851
+      ],
+      [
+        1894,
+        1671,
+        2248,
+        2005
+      ]
+    ],
+    "source": "manual"
+  },
+  "real_frame_001820.jpg": {
+    "image": "data/05_test/labels/yolo_b1c_empty_box_audit/images_flat/real_frame_001820.jpg",
+    "size": [
+      3248,
+      2464
+    ],
+    "boxes_xyxy": [
+      [
+        1402,
+        1474,
+        1848,
+        1791
+      ],
+      [
+        1797,
+        1705,
+        2137,
+        2025
+      ]
+    ],
+    "source": "manual"
+  },
+  "real_frame_002604.jpg": {
+    "image": "data/05_test/labels/yolo_b1c_empty_box_audit/images_flat/real_frame_002604.jpg",
+    "size": [
+      3248,
+      2464
+    ],
+    "boxes_xyxy": [
+      [
+        1554,
+        1797,
+        1942,
+        2037
+      ],
+      [
+        2031,
+        1680,
+        2537,
+        1951
+      ]
+    ],
+    "source": "manual"
+  },
+  "real_frame_002828.jpg": {
+    "image": "data/05_test/labels/yolo_b1c_empty_box_audit/images_flat/real_frame_002828.jpg",
+    "size": [
+      3248,
+      2464
+    ],
+    "boxes_xyxy": [
+      [
+        1108.490432,
+        2081.96912,
+        1544.5539199999998,
+        2410.2823359999998
+      ],
+      [
+        2180,
+        2120,
+        3040,
+        2491
+      ]
+    ],
+    "source": "manual"
+  },
+  "real_frame_000224.jpg": {
+    "image": "data/05_test/labels/yolo_b1c_empty_box_audit/images_flat/real_frame_000224.jpg",
+    "size": [
+      3248,
+      2464
+    ],
+    "boxes_xyxy": [
+      [
+        1222.431896,
+        1881.5756959999999,
+        1549.203432,
+        2074.327024
+      ],
+      [
+        1700,
+        1740,
+        2031,
+        2017
+      ]
+    ],
+    "source": "manual"
+  },
+  "real_frame_000500.jpg": {
+    "image": "data/05_test/labels/yolo_b1c_empty_box_audit/images_flat/real_frame_000500.jpg",
+    "size": [
+      3248,
+      2464
+    ],
+    "boxes_xyxy": [
+      [
+        1448,
+        1685,
+        1805,
+        1971
+      ],
+      [
+        1868,
+        1785,
+        2262,
+        2114
+      ]
+    ],
+    "source": "manual"
+  },
+  "real_frame_000896.jpg": {
+    "image": "data/05_test/labels/yolo_b1c_empty_box_audit/images_flat/real_frame_000896.jpg",
+    "size": [
+      3248,
+      2464
+    ],
+    "boxes_xyxy": [
+      [
+        1365,
+        1588,
+        1865,
+        1948
+      ],
+      [
+        1908,
+        1562,
+        2297,
+        1988
+      ]
+    ],
+    "source": "manual"
+  },
+  "real_frame_000952.jpg": {
+    "image": "data/05_test/labels/yolo_b1c_empty_box_audit/images_flat/real_frame_000952.jpg",
+    "size": [
+      3248,
+      2464
+    ],
+    "boxes_xyxy": [
+      [
+        1337,
+        1511,
+        1822,
+        1805
+      ],
+      [
+        1894,
+        1614,
+        2405,
+        1991
+      ]
+    ],
+    "source": "manual"
+  },
+  "real_frame_001036.jpg": {
+    "image": "data/05_test/labels/yolo_b1c_empty_box_audit/images_flat/real_frame_001036.jpg",
+    "size": [
+      3248,
+      2464
+    ],
+    "boxes_xyxy": [
+      [
+        1437,
+        1625,
+        1711,
+        1957
+      ],
+      [
+        1785,
+        1757,
+        2217,
+        2257
+      ]
+    ],
+    "source": "manual"
+  },
+  "real_frame_001068.jpg": {
+    "image": "data/05_test/labels/yolo_b1c_empty_box_audit/images_flat/real_frame_001068.jpg",
+    "size": [
+      3248,
+      2464
+    ],
+    "boxes_xyxy": [
+      [
+        1494,
+        1628,
+        1822,
+        1905
+      ],
+      [
+        1931,
+        1588,
+        2471,
+        2017
+      ]
+    ],
+    "source": "manual"
+  },
+  "real_frame_001148.jpg": {
+    "image": "data/05_test/labels/yolo_b1c_empty_box_audit/images_flat/real_frame_001148.jpg",
+    "size": [
+      3248,
+      2464
+    ],
+    "boxes_xyxy": [
+      [
+        1488,
+        1697,
+        1888,
+        2111
+      ],
+      [
+        1937,
+        1708,
+        2482,
+        2142
+      ]
+    ],
+    "source": "manual"
+  },
+  "real_frame_001260.jpg": {
+    "image": "data/05_test/labels/yolo_b1c_empty_box_audit/images_flat/real_frame_001260.jpg",
+    "size": [
+      3248,
+      2464
+    ],
+    "boxes_xyxy": [
+      [
+        1528,
+        1714,
+        1820,
+        2065
+      ],
+      [
+        1860,
+        1671,
+        2271,
+        1982
+      ]
+    ],
+    "source": "manual"
+  },
+  "real_frame_001988.jpg": {
+    "image": "data/05_test/labels/yolo_b1c_empty_box_audit/images_flat/real_frame_001988.jpg",
+    "size": [
+      3248,
+      2464
+    ],
+    "boxes_xyxy": [
+      [
+        1408,
+        1508,
+        1805,
+        1702
+      ],
+      [
+        1628,
+        1780,
+        2120,
+        2060
+      ]
+    ],
+    "source": "manual"
+  },
+  "real_frame_002212.jpg": {
+    "image": "data/05_test/labels/yolo_b1c_empty_box_audit/images_flat/real_frame_002212.jpg",
+    "size": [
+      3248,
+      2464
+    ],
+    "boxes_xyxy": [
+      [
+        1317,
+        1331,
+        1742,
+        1594
+      ],
+      [
+        1920,
+        1285,
+        2417,
+        1591
+      ]
+    ],
+    "source": "manual"
+  },
+  "real_frame_002492.jpg": {
+    "image": "data/05_test/labels/yolo_b1c_empty_box_audit/images_flat/real_frame_002492.jpg",
+    "size": [
+      3248,
+      2464
+    ],
+    "boxes_xyxy": [
+      [
+        2115.118712,
+        1673.670768,
+        2532.892712,
+        1912.582672
+      ],
+      [
+        997,
+        1200,
+        1377,
+        1528
+      ]
+    ],
+    "source": "manual"
+  },
+  "real_frame_002576.jpg": {
+    "image": "data/05_test/labels/yolo_b1c_empty_box_audit/images_flat/real_frame_002576.jpg",
+    "size": [
+      3248,
+      2464
+    ],
+    "boxes_xyxy": [
+      [
+        1291,
+        1402,
+        1562,
+        1760
+      ],
+      [
+        1925,
+        1420,
+        2357,
+        1805
+      ]
+    ],
+    "source": "manual"
+  }
+}

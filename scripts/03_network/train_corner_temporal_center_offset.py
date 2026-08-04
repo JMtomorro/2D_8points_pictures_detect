@@ -20,7 +20,12 @@ import torch
 import torch.nn.functional as F
 from torch.utils.data import DataLoader, Dataset, WeightedRandomSampler
 
-from s9_temporal_model import TemporalCornerNet, decode_center_offset, decode_heatmap_peaks
+from s9_temporal_model import (
+    TemporalCornerNet,
+    decode_center_offset,
+    decode_heatmap_peaks,
+    decode_heatmap_softargmax,
+)
 
 OBJ2ID = {"ABSENT": 0, "PRESENT_PARTIAL": 1, "PRESENT_CLEAR": 2}
 
@@ -52,7 +57,7 @@ def parse_args():
     p.add_argument("--w-obj", type=float, default=0.5)
     p.add_argument(
         "--select-metric",
-        choices=["combo", "off_pck10", "hm_pck10"],
+        choices=["combo", "off_pck10", "hm_pck10", "hm_mean"],
         default="combo",
         help="checkpoint selection metric",
     )
@@ -63,6 +68,36 @@ def parse_args():
         "--stable-preset",
         action="store_true",
         help="E3 stability knife: w_temp=0.25 w_struct=0.15 select hm_pck10",
+    )
+    p.add_argument(
+        "--stable2-preset",
+        action="store_true",
+        help="Stronger temporal knife: w_temp=0.45 w_struct=0.20, mild off, select hm_pck10",
+    )
+    p.add_argument("--w-fuse", type=float, default=0.0, help="uncertainty fuse loss weight (plan §9.2)")
+    p.add_argument("--prior-dropout", type=float, default=0.25)
+    p.add_argument(
+        "--fuse-preset",
+        action="store_true",
+        help="Plan §9.2 p_temporal knife: train visibility-gated hm↔prior fusion",
+    )
+    p.add_argument(
+        "--g1-preset",
+        action="store_true",
+        help="S10 G1: soft-argmax decode for temp/struct/fuse + spatial hm norm + L_coord",
+    )
+    p.add_argument("--w-coord", type=float, default=0.0, help="differentiable coord L2 weight (S10 G1)")
+    p.add_argument(
+        "--diff-decode",
+        choices=["hard", "soft"],
+        default="hard",
+        help="training decode for temp/struct/fuse/coord; eval still uses hard argmax",
+    )
+    p.add_argument("--softargmax-tau", type=float, default=1.0, help="soft-argmax temperature")
+    p.add_argument(
+        "--spatial-hm-norm",
+        action="store_true",
+        help="divide heatmap BCE by H*W so aux losses are not buried",
     )
     return p.parse_args()
 
@@ -99,14 +134,14 @@ def make_center_hm(corners, mask, size=64, sigma=2.4):
     return g[None].astype(np.float32)
 
 
-def build_prior16(corners, vis, mode: str, rng: random.Random, hm_size=64):
+def build_prior16(corners, vis, mode: str, rng: random.Random, hm_size=64, prior_dropout=0.25):
     """Return prior16 = concat(8 hm, 8 rel maps)."""
     corners = np.asarray(corners, dtype=np.float64).copy()
     vis = np.asarray(vis, dtype=np.float64).copy()
     amps = vis.copy()
 
     if mode == "zero":
-        return np.zeros((16, hm_size, hm_size), dtype=np.float32)
+        return np.zeros((16, hm_size, hm_size), dtype=np.float32), False
 
     # jitter (skip for clean seq_prev; mild for seq_prev_jitter)
     if mode in {"gt_jitter", "wrong", "pred_like", "seq_prev_jitter"}:
@@ -129,20 +164,22 @@ def build_prior16(corners, vis, mode: str, rng: random.Random, hm_size=64):
             amps[i] = 0.0
 
     # prior dropout whole
-    if rng.random() < 0.25 and mode not in {"zero", "seq_prev"}:
-        return np.zeros((16, hm_size, hm_size), dtype=np.float32)
+    if rng.random() < float(prior_dropout) and mode not in {"zero", "seq_prev"}:
+        return np.zeros((16, hm_size, hm_size), dtype=np.float32), False
 
     hm = render_gauss(corners, amps, size=hm_size)
     rel = np.stack([np.full((hm_size, hm_size), float(a), dtype=np.float32) for a in amps], 0)
-    return np.concatenate([hm, rel], axis=0)
+    return np.concatenate([hm, rel], axis=0), True
 
 
 class S9Dataset(Dataset):
-    def __init__(self, rows, mode: str, hm_size=64, train=True):
+    def __init__(self, rows, mode: str, hm_size=64, train=True, prior_dropout=0.25, occ_prob=0.35):
         self.rows = rows
         self.mode = mode
         self.hm_size = hm_size
         self.train = train
+        self.prior_dropout = float(prior_dropout)
+        self.occ_prob = float(occ_prob)
 
     def __len__(self):
         return len(self.rows)
@@ -161,8 +198,8 @@ class S9Dataset(Dataset):
         state = r.get("object_state") or "PRESENT_CLEAR"
         obj = OBJ2ID.get(state, 2)
 
-        # synthetic occlusion patches (plan §9.5) — light
-        if self.train and rng.random() < 0.35 and state != "ABSENT":
+        # synthetic occlusion patches (plan §9.5)
+        if self.train and rng.random() < self.occ_prob and state != "ABSENT":
             x0, y0 = rng.randint(0, 180), rng.randint(0, 180)
             w, h = rng.randint(40, 90), rng.randint(40, 90)
             color = tuple(int(v) for v in rng.sample(range(40, 200), 3))
@@ -204,10 +241,10 @@ class S9Dataset(Dataset):
                     prior_mode = "seq_prev_jitter"
                 prior_corners = np.asarray(pick["prev_corners_2d"], dtype=np.float64)
                 prior_vis = np.asarray(pick.get("prev_visibility") or vis, dtype=np.float64)
-            elif u < 0.15:
+            elif u < 0.12:
                 prior_mode = "zero"
                 prior_corners, prior_vis = corners, vis
-            elif u < 0.25:
+            elif u < 0.22:
                 prior_mode = "wrong"
                 prior_corners, prior_vis = corners, vis
             elif u < 0.45:
@@ -217,9 +254,14 @@ class S9Dataset(Dataset):
                 prior_mode = "gt_jitter"
                 prior_corners, prior_vis = corners, vis
 
-        prior16 = build_prior16(prior_corners, prior_vis, prior_mode, rng, self.hm_size)
-        hm = render_gauss(corners, mask, size=self.hm_size)  # amp=mask for supervised peaks
-        # better: amp 1 for supervised
+        prior16, prior_ok = build_prior16(
+            prior_corners,
+            prior_vis,
+            prior_mode,
+            rng,
+            self.hm_size,
+            prior_dropout=self.prior_dropout,
+        )
         hm = render_gauss(corners, np.where(mask >= 0.5, 1.0, 0.0), size=self.hm_size)
         ctr = make_center_hm(corners, mask, size=self.hm_size)
         center = corners[mask >= 0.5].mean(0) if (mask >= 0.5).any() else np.array([128.0, 128.0])
@@ -239,6 +281,9 @@ class S9Dataset(Dataset):
         else:
             prev_c = corners.astype(np.float32)
             has_prev = 0.0
+        prior_xy = np.nan_to_num(np.asarray(prior_corners, dtype=np.float64), nan=128.0).astype(
+            np.float32
+        )
         return {
             "rgb": x,
             "prior": torch.from_numpy(prior16),
@@ -251,6 +296,8 @@ class S9Dataset(Dataset):
             "corners": torch.from_numpy(corners.astype(np.float32)),
             "prev_corners": torch.from_numpy(prev_c),
             "has_prev": torch.tensor(has_prev, dtype=torch.float32),
+            "prior_xy": torch.from_numpy(prior_xy),
+            "prior_ok": torch.tensor(1.0 if prior_ok else 0.0, dtype=torch.float32),
             "weight": torch.tensor(float(r.get("weight") or 1.0), dtype=torch.float32),
         }
 
@@ -295,8 +342,9 @@ def soft_structure_loss(pred_corners, gt_corners, mask, edges=None):
     return torch.stack(losses).mean()
 
 
-def temporal_consistency_loss(pred_corners, prev_corners, gt_corners, mask, has_prev):
+def temporal_consistency_loss(pred_corners, prev_corners, gt_corners, mask, has_prev, crop: float = 256.0):
     """Only when true seq prev exists and motion is not huge (plan §9.6)."""
+    scale = max(float(crop), 1.0)
     # per-sample gate
     with torch.no_grad():
         m = mask  # B,8
@@ -308,9 +356,36 @@ def temporal_consistency_loss(pred_corners, prev_corners, gt_corners, mask, has_
     if float(gate.sum()) < 1e-6:
         return pred_corners.new_tensor(0.0)
     # pull prediction toward previous when motion small; residual freedom via GT still main loss
-    err = torch.linalg.norm(pred_corners - prev_corners, dim=-1)  # B,8
+    err = torch.linalg.norm(pred_corners - prev_corners, dim=-1) / scale  # B,8
     err = (err * mask).sum(dim=1) / mask.sum(dim=1).clamp_min(1.0)
     return (err * gate).sum() / gate.sum().clamp_min(1.0)
+
+
+def uncertainty_fuse_loss(pred_hm, prior_xy, prior_ok, vis_logits, gt, mask, crop: float = 256.0):
+    """Plan §9.2: p_temporal = α·hm + (1-α)·prior, α=sigmoid(visibility)."""
+    scale = max(float(crop), 1.0)
+    alpha = torch.sigmoid(vis_logits).clamp(0.05, 0.95)  # B,8 trust current observation
+    # if prior dropped/zero, force α=1
+    ok = prior_ok.view(-1, 1)
+    alpha = torch.where(ok > 0.5, alpha, torch.ones_like(alpha))
+    fused = alpha.unsqueeze(-1) * pred_hm + (1.0 - alpha).unsqueeze(-1) * prior_xy
+    err = ((fused - gt) / scale) ** 2
+    err = err.sum(dim=-1)  # B,8
+    return (err * mask).sum() / mask.sum().clamp_min(1.0)
+
+
+def coord_loss(pred_hm, gt, mask, crop: float = 256.0):
+    """Normalized L2 on differentiable coords (S10 G1)."""
+    scale = max(float(crop), 1.0)
+    err = ((pred_hm - gt) / scale) ** 2
+    err = err.sum(dim=-1)
+    return (err * mask).sum() / mask.sum().clamp_min(1.0)
+
+
+def decode_train_corners(logits, mode: str, tau: float):
+    if mode == "soft":
+        return decode_heatmap_softargmax(logits, temperature=tau)
+    return decode_heatmap_peaks(logits)
 
 
 def eval_same_id(model, loader, device):
@@ -366,6 +441,49 @@ def main():
         args.w_ctr = 1.0
         args.w_off = 8.0
         args.select_metric = "hm_pck10"
+    if args.stable2_preset:
+        args.w_temp = 0.45
+        args.w_struct = 0.20
+        args.w_hm = 1.2
+        args.w_ctr = 1.2
+        args.w_off = 6.0
+        args.w_vis = 0.4
+        args.select_metric = "hm_pck10"
+    if args.fuse_preset:
+        # plan §9.2 p_temporal + §14.3 anti-copy
+        args.w_fuse = 1.5
+        args.w_temp = 0.20
+        args.w_struct = 0.15
+        args.w_hm = 1.0
+        args.w_ctr = 1.0
+        args.w_off = 5.0
+        args.w_vis = 0.8
+        args.prior_dropout = 0.40
+        args.select_metric = "hm_pck10"
+    if args.g1_preset:
+        # S10 G1: only change decode path + scales; keep fuse weights family
+        args.diff_decode = "soft"
+        args.spatial_hm_norm = True
+        args.w_coord = 1.0
+        args.w_fuse = 0.8
+        args.w_temp = 0.15
+        args.w_struct = 0.15
+        args.w_hm = 1.0
+        args.w_ctr = 1.0
+        args.w_off = 4.0
+        args.w_vis = 1.0  # real PARTIAL visibility now available (S10 pack A)
+        args.w_obj = 0.4
+        args.prior_dropout = 0.35
+        args.softargmax_tau = 0.8
+        args.select_metric = "hm_mean"  # G1 gate prioritizes same-ID mean; hard-argmax PCK as guard
+        args.mode = "e3"
+        args.stage = "B"
+        args.unfreeze_layer4 = True
+        args.lr = 5e-5  # gentler from fuse ckpt
+        args.backbone_lr = 5e-6
+    # allow CLI to bump vis weight after preset (S10 relabel)
+    # re-read: if user passed --w-vis explicitly we can't know; keep preset value.
+    occ_prob = 0.55 if (args.fuse_preset or args.g1_preset) else 0.35
     random.seed(args.seed)
     np.random.seed(args.seed)
     torch.manual_seed(args.seed)
@@ -391,6 +509,16 @@ def main():
         args.w_temp,
         "w_struct",
         args.w_struct,
+        "w_fuse",
+        args.w_fuse,
+        "w_coord",
+        args.w_coord,
+        "diff_decode",
+        args.diff_decode,
+        "spatial_hm_norm",
+        bool(args.spatial_hm_norm),
+        "prior_dropout",
+        args.prior_dropout,
     )
 
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
@@ -427,14 +555,28 @@ def main():
     weights = [float(r.get("weight") or 1.0) for r in train_rows]
     sampler = WeightedRandomSampler(weights, num_samples=len(train_rows), replacement=True)
     tr = DataLoader(
-        S9Dataset(train_rows, args.mode, args.heatmap_size, train=True),
+        S9Dataset(
+            train_rows,
+            args.mode,
+            args.heatmap_size,
+            train=True,
+            prior_dropout=args.prior_dropout,
+            occ_prob=occ_prob,
+        ),
         batch_size=args.batch_size,
         sampler=sampler,
         collate_fn=collate,
         num_workers=2,
     )
     va = DataLoader(
-        S9Dataset(val_rows, args.mode, args.heatmap_size, train=False),
+        S9Dataset(
+            val_rows,
+            args.mode,
+            args.heatmap_size,
+            train=False,
+            prior_dropout=0.0,
+            occ_prob=0.0,
+        ),
         batch_size=args.batch_size,
         shuffle=False,
         collate_fn=collate,
@@ -460,20 +602,33 @@ def main():
             gt = batch["corners"].to(device)
             prev_c = batch["prev_corners"].to(device)
             has_prev = batch["has_prev"].to(device)
+            prior_xy = batch["prior_xy"].to(device)
+            prior_ok = batch["prior_ok"].to(device)
 
             out = model(rgb, prior)
             m4 = mask[:, :, None, None]
             loss_hm = (F.binary_cross_entropy_with_logits(out["heatmap"], hm, reduction="none") * m4).sum()
-            loss_hm = loss_hm / m4.sum().clamp_min(1.0)
+            if args.spatial_hm_norm:
+                _, _, hh, ww = out["heatmap"].shape
+                loss_hm = loss_hm / (m4.sum() * hh * ww).clamp_min(1.0)
+            else:
+                loss_hm = loss_hm / m4.sum().clamp_min(1.0)
             loss_ctr = F.binary_cross_entropy_with_logits(out["center"], ctr)
             mo = mask[:, :, None]
             off_tgt = off.clamp(-model.offset_tanh_scale, model.offset_tanh_scale)
             loss_off = ((out["offset"] - off_tgt) ** 2 * mo).sum() / mo.sum().clamp_min(1.0)
             loss_vis = F.binary_cross_entropy_with_logits(out["visibility"], vis)
             loss_obj = F.cross_entropy(out["objectness"], obj)
-            pred_hm = decode_heatmap_peaks(out["heatmap"])
+            # anneal tau mildly over epochs (plan G1)
+            tau = float(args.softargmax_tau)
+            if args.diff_decode == "soft" and args.epochs > 1:
+                t = (ep - 1) / max(args.epochs - 1, 1)
+                tau = float(args.softargmax_tau) * (1.0 - 0.5 * t)  # e.g. 1.5 → 0.75
+            pred_hm = decode_train_corners(out["heatmap"], args.diff_decode, tau)
             loss_temp = temporal_consistency_loss(pred_hm, prev_c, gt, mask, has_prev)
             loss_struct = soft_structure_loss(pred_hm, gt, mask)
+            loss_fuse = uncertainty_fuse_loss(pred_hm, prior_xy, prior_ok, out["visibility"], gt, mask)
+            loss_coord = coord_loss(pred_hm, gt, mask) if args.w_coord > 0 else pred_hm.new_tensor(0.0)
             loss = (
                 args.w_hm * loss_hm
                 + args.w_ctr * loss_ctr
@@ -482,6 +637,8 @@ def main():
                 + args.w_obj * loss_obj
                 + args.w_temp * loss_temp
                 + args.w_struct * loss_struct
+                + args.w_fuse * loss_fuse
+                + args.w_coord * loss_coord
             )
             loss = loss * w.mean()
 
@@ -499,6 +656,11 @@ def main():
             score = float(metrics.get("off_pck10") or 0) + 0.15 * float(metrics.get("hm_pck10") or 0)
         elif args.select_metric == "hm_pck10":
             score = float(metrics.get("hm_pck10") or 0) + 0.10 * float(metrics.get("off_pck10") or 0)
+        elif args.select_metric == "hm_mean":
+            # lower mean is better; require PCK not crash >3pp vs typical 0.60
+            mean = float(metrics.get("hm_mean") or 1e9)
+            pck = float(metrics.get("hm_pck10") or 0)
+            score = -mean + 5.0 * max(0.0, pck - 0.55)
         else:
             score = float(metrics.get("hm_pck10") or 0) + 0.5 * float(metrics.get("off_pck10") or 0)
         if best is None or score >= best["score"]:
@@ -519,8 +681,14 @@ def main():
                         "obj": args.w_obj,
                         "temp": args.w_temp,
                         "struct": args.w_struct,
+                        "fuse": args.w_fuse,
+                        "coord": args.w_coord,
                     },
-                    "note": f"S9.3 {args.mode} stage-{args.stage}; stable={args.stable_preset}",
+                    "note": (
+                        f"S10 G1 softargmax; g1={args.g1_preset}"
+                        if args.g1_preset
+                        else f"S9.3 {args.mode} stage-{args.stage}; fuse={args.fuse_preset}"
+                    ),
                 },
                 args.output / "best.pt",
             )
@@ -530,6 +698,12 @@ def main():
         "stage": args.stage,
         "focus_offset": bool(args.focus_offset),
         "stable_preset": bool(args.stable_preset),
+        "stable2_preset": bool(args.stable2_preset),
+        "fuse_preset": bool(args.fuse_preset),
+        "g1_preset": bool(args.g1_preset),
+        "diff_decode": args.diff_decode,
+        "spatial_hm_norm": bool(args.spatial_hm_norm),
+        "softargmax_tau": args.softargmax_tau,
         "select_metric": args.select_metric,
         "loss_weights": {
             "hm": args.w_hm,
@@ -539,13 +713,20 @@ def main():
             "obj": args.w_obj,
             "temp": args.w_temp,
             "struct": args.w_struct,
+            "fuse": args.w_fuse,
+            "coord": args.w_coord,
         },
+        "prior_dropout": args.prior_dropout,
         "train_seq_prior": n_prior,
         "best": best,
         "history": hist,
         "train_n": len(train_rows),
         "val_n": len(val_rows),
-        "plan_ref": "0801 leap plan §9.6 temporal+structure stability knife",
+        "plan_ref": (
+            "0801 S10 G1 differentiable soft-argmax"
+            if args.g1_preset
+            else "0801 leap plan §9.2 p_temporal uncertainty fusion"
+        ),
     }
     (args.output / "TRAIN_SUMMARY.json").write_text(json.dumps(summary, indent=2) + "\n")
     print(json.dumps(summary, indent=2))

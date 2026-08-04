@@ -95,6 +95,32 @@ def parse_args():
     )
     p.add_argument("--corner-ema", type=float, default=0.0, help="0=off; else blend with prev corners in full frame")
     p.add_argument("--track-iou", action="store_true", help="Match detections to tracks by IoU instead of conf rank")
+    p.add_argument("--draw-det", action="store_true", help="Draw YOLO xyxy boxes (pipeline still uses YOLO even if off)")
+    p.add_argument(
+        "--ema-adapt",
+        action="store_true",
+        help="Adaptive EMA: higher peak confidence → more weight on new frame (less lag)",
+    )
+    p.add_argument(
+        "--fuse-prior",
+        action="store_true",
+        help="Plan §9.2 p_temporal: visibility-gated fuse of heatmap with mapped prior",
+    )
+    p.add_argument(
+        "--adapt-alpha",
+        action="store_true",
+        help="Label-free: α from heatmap peak (+ prior disagreement), not visibility. Use with --fuse-prior.",
+    )
+    p.add_argument(
+        "--no-label-gate-preset",
+        action="store_true",
+        help="REJECTED preset (lag). Kept for repro only.",
+    )
+    p.add_argument(
+        "--learned-gate",
+        action="store_true",
+        help="S10 G2-lite: per-corner K from gate_mlp; fuse z with mapped prior. No EMA.",
+    )
     return p.parse_args()
 
 
@@ -197,13 +223,23 @@ def corners_to_full(c256, box):
 
 def main():
     args = parse_args()
+    if args.no_label_gate_preset:
+        args.fuse_prior = True
+        args.adapt_alpha = True
+        args.track_iou = True
+        if float(args.corner_ema) <= 0:
+            args.corner_ema = 0.25
+        args.ema_adapt = True
     out = args.output_dir
     out.mkdir(parents=True, exist_ok=True)
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
     model = TemporalCornerNet(64).to(device)
     ckpt = torch.load(args.s9_ckpt, map_location=device, weights_only=False)
-    model.load_state_dict(ckpt["model"], strict=True)
+    # strict=False: G1_vis ckpts lack gate_mlp; G2-lite has it
+    missing, unexpected = model.load_state_dict(ckpt["model"], strict=False)
+    if missing or unexpected:
+        print("load_state_dict missing=", [m for m in missing if "gate" in m], "unexpected=", unexpected[:4])
     model.eval()
     mode = ckpt.get("mode", "unknown")
 
@@ -255,10 +291,47 @@ def main():
                 off = decode_center_offset(outp["center"], outp["offset"])[0].cpu().numpy()
                 vis = torch.sigmoid(outp["visibility"])[0].cpu().numpy()
 
+                # plan §9.2 / S10 G2-lite learned gate (no EMA)
+                if (args.fuse_prior or args.learned_gate) and prior_corners is not None:
+                    xa, ya, xb, yb = box
+                    w, h = max(xb - xa, 1.0), max(yb - ya, 1.0)
+                    mapped = np.empty_like(hm)
+                    mapped[:, 0] = (prior_corners[:, 0] - xa) / w * 256.0
+                    mapped[:, 1] = (prior_corners[:, 1] - ya) / h * 256.0
+                    if args.learned_gate and hasattr(model, "gate_logits") and "g" in outp:
+                        peak = torch.sigmoid(outp["heatmap"]).amax(dim=(-1, -2))[0]
+                        dist_px = np.linalg.norm(hm - mapped, axis=1).astype(np.float32)
+                        dist = torch.from_numpy(dist_px / 256.0).to(device)
+                        k = torch.sigmoid(model.gate_logits(outp["g"], peak.unsqueeze(0), dist.unsqueeze(0)))[
+                            0
+                        ].detach().cpu().numpy()
+                        # large jump → trust measurement (matches train dm>40 → K*)
+                        k = np.where(dist_px > 35.0, 1.0, k)
+                        k = np.clip(k, 0.05, 0.98)[:, None]
+                        hm = k * hm + (1.0 - k) * mapped
+                    elif args.adapt_alpha:
+                        pk = torch.sigmoid(outp["heatmap"]).amax(dim=(-1, -2))[0].cpu().numpy()
+                        dist = np.linalg.norm(hm - mapped, axis=1)
+                        alpha = 0.15 + 0.80 * np.clip((pk - 0.20) / 0.55, 0.0, 1.0)
+                        snap = (pk > 0.45) & (dist > 18.0)
+                        alpha = np.where(snap, np.maximum(alpha, 0.85), alpha)
+                        weak = pk < 0.25
+                        alpha = np.where(weak, np.minimum(alpha, 0.35), alpha)
+                        alpha = np.clip(alpha, 0.05, 0.95)[:, None]
+                        hm = alpha * hm + (1.0 - alpha) * mapped
+                    elif args.fuse_prior:
+                        alpha = np.clip(vis, 0.05, 0.95)[:, None]
+                        hm = alpha * hm + (1.0 - alpha) * mapped
+
                 for name, c256 in [("hm", hm), ("off", off)]:
                     full = corners_to_full(c256, box)
                     # EMA in full-frame coordinates to reduce flicker
                     a = float(args.corner_ema)
+                    if args.ema_adapt and a > 0:
+                        # peak confidence proxy from visibility + heatmap peak mass
+                        pk = float(torch.sigmoid(outp["heatmap"]).amax(dim=(-1, -2)).mean().cpu())
+                        # map pk~0.2..0.8 → blend toward new (less lag when confident)
+                        a = float(np.clip(a + 0.35 * (pk - 0.35), 0.20, 0.75))
                     if a > 0 and ema_corners[name][ti] is not None:
                         full = a * full + (1.0 - a) * ema_corners[name][ti]
                     ema_corners[name][ti] = full
@@ -290,6 +363,20 @@ def main():
                 prev_boxes[ti] = [float(v) for v in xyxys[bi]]
 
                 if panel_hm is not None:
+                    if args.draw_det:
+                        x1, y1, x2, y2 = [int(v) for v in xyxys[bi]]
+                        cv2.rectangle(panel_hm, (x1, y1), (x2, y2), (255, 255, 0), 2)
+                        cv2.rectangle(panel_off, (x1, y1), (x2, y2), (255, 255, 0), 2)
+                        cv2.putText(
+                            panel_hm,
+                            f"YOLO t{ti} {float(confs[bi]):.2f}",
+                            (x1, max(20, y1 - 8)),
+                            cv2.FONT_HERSHEY_SIMPLEX,
+                            0.7,
+                            (255, 255, 0),
+                            2,
+                            cv2.LINE_AA,
+                        )
                     draw_bb8(panel_hm, corners_to_full(hm, box), edge_color=(0, 220, 0), thickness=2)
                     draw_bb8(panel_off, corners_to_full(off, box), edge_color=(0, 140, 255), thickness=2)
 
@@ -316,7 +403,8 @@ def main():
 
             mode = args.viz_mode
             if mode == "heatmap":
-                visf = _scale(_label(panel_hm, "heatmap BB8", (0, 220, 0)))
+                title = "p_temporal BB8" if args.fuse_prior else "heatmap BB8"
+                visf = _scale(_label(panel_hm, title, (0, 220, 0)))
             elif mode == "offset":
                 visf = _scale(_label(panel_off, "offset BB8", (0, 140, 255)))
             elif mode == "both_overlay":
@@ -398,7 +486,13 @@ def main():
         "mode": ckpt.get("mode", "unknown"),
         "viz_mode": args.viz_mode,
         "corner_ema": args.corner_ema,
+        "ema_adapt": bool(args.ema_adapt),
+        "fuse_prior": bool(args.fuse_prior),
+        "adapt_alpha": bool(args.adapt_alpha),
+        "learned_gate": bool(args.learned_gate),
+        "no_label_gate_preset": bool(args.no_label_gate_preset),
         "track_iou": bool(args.track_iou),
+        "draw_det": bool(args.draw_det),
         "s9_ckpt": str(args.s9_ckpt),
         "segment": {
             "start_frame": args.start_frame,

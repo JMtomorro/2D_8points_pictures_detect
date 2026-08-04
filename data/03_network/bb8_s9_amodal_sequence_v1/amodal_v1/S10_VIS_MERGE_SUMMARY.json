@@ -1,0 +1,13 @@
+{
+  "n_fixed_file": 32,
+  "updated_amodal_sequences_json": 32,
+  "updated_amodal_v1_rows": 32,
+  "vis_sum_mean": 6.59375,
+  "vis_sum_hist": {
+    "7": 24,
+    "4": 2,
+    "6": 5,
+    "5": 1
+  },
+  "note": "PARTIAL visibility no longer all-ones; supervision mostly kept as labeled."
+}

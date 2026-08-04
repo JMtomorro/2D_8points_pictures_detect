@@ -1,0 +1,37 @@
+{
+  "replaced_video": "data/05_test/result/video/VIEW_S9_E3_stable_full_heatmap.mp4",
+  "now_includes_yolo_box": true,
+  "ckpt": "data/04_train/corner_s9_e3_stable2/best.pt",
+  "inference": {
+    "track_iou": true,
+    "corner_ema": 0.4,
+    "ema_adapt": true,
+    "draw_det": true
+  },
+  "val": {
+    "stable": {
+      "hm_pck10": 0.625,
+      "hm_mean": 17.49
+    },
+    "stable2": {
+      "hm_pck10": 0.618,
+      "hm_mean": 17.0
+    }
+  },
+  "full_hm": {
+    "stable_v1": {
+      "cross": 2.611,
+      "step": 35.2
+    },
+    "stable2": {
+      "cross": 2.587,
+      "step": 37.0
+    },
+    "H1": {
+      "cross": 2.202,
+      "step": 35.2
+    }
+  },
+  "promote": false,
+  "note": "全量已换为带 YOLO 黄框；stable2 全片 cross 2.61→2.59，step≈37；仍不晋升。"
+}

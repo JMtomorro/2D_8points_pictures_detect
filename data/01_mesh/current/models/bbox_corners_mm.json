@@ -2,11 +2,11 @@
   "obj_id": 1,
   "unit": "mm",
   "coordinate_convention": {
-    "x": "camera body left-right / length",
-    "y": "camera front-back / depth",
-    "z": "camera bottom-top / height"
+    "x": "机身左右/长度",
+    "y": "机身前后/深度，正面（镜头侧）为 -Y",
+    "z": "机身上下/高度"
   },
-  "corner_order": "0-3 are the lower-Z rectangle and 4-7 are the upper-Z rectangle; within each loop: (-X,-Y), (-X,+Y), (+X,+Y), (+X,-Y)",
+  "corner_order": "0-3为下层矩形、4-7为上层矩形；每层依次为(-X,-Y)、(-X,+Y)、(+X,+Y)、(+X,-Y)",
   "corners": [
     [
       -35.25,

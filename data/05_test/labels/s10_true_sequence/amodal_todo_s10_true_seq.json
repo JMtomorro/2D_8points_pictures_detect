@@ -1,0 +1,342 @@
+[
+  {
+    "sequence_id": "s10_button_A_g25_q00",
+    "track_id": 0,
+    "physical_track_hint": "iou_chain_0",
+    "object_state_hint": "PRESENT_PARTIAL",
+    "frames": [
+      1140,
+      1142,
+      1144,
+      1148,
+      1150,
+      1152,
+      1154,
+      1156
+    ],
+    "notes": "S10 true seq gap∈[2,5]; mean_iou=0.62"
+  },
+  {
+    "sequence_id": "s10_button_A_g25_q01",
+    "track_id": 1,
+    "physical_track_hint": "iou_chain_1",
+    "object_state_hint": "PRESENT_PARTIAL",
+    "frames": [
+      1146,
+      1148,
+      1150,
+      1152,
+      1154,
+      1156,
+      1158,
+      1160
+    ],
+    "notes": "S10 true seq gap∈[2,5]; mean_iou=0.78"
+  },
+  {
+    "sequence_id": "s10_button_A_g25_q02",
+    "track_id": 0,
+    "physical_track_hint": "iou_chain_2",
+    "object_state_hint": "PRESENT_PARTIAL",
+    "frames": [
+      1158,
+      1160,
+      1162,
+      1164,
+      1166,
+      1168,
+      1170,
+      1172
+    ],
+    "notes": "S10 true seq gap∈[2,5]; mean_iou=0.51"
+  },
+  {
+    "sequence_id": "s10_button_A_g25_q03",
+    "track_id": 0,
+    "physical_track_hint": "iou_chain_3",
+    "object_state_hint": "PRESENT_PARTIAL",
+    "frames": [
+      1192,
+      1194,
+      1196,
+      1198,
+      1200,
+      1202,
+      1204,
+      1206
+    ],
+    "notes": "S10 true seq gap∈[2,5]; mean_iou=0.89"
+  },
+  {
+    "sequence_id": "s10_button_B_g25_q04",
+    "track_id": 0,
+    "physical_track_hint": "iou_chain_4",
+    "object_state_hint": "PRESENT_PARTIAL",
+    "frames": [
+      1498,
+      1502,
+      1504,
+      1506,
+      1508,
+      1510,
+      1512,
+      1514
+    ],
+    "notes": "S10 true seq gap∈[2,5]; mean_iou=0.86"
+  },
+  {
+    "sequence_id": "s10_button_B_g25_q05",
+    "track_id": 1,
+    "physical_track_hint": "iou_chain_5",
+    "object_state_hint": "PRESENT_PARTIAL",
+    "frames": [
+      1504,
+      1506,
+      1508,
+      1510,
+      1512,
+      1514,
+      1516,
+      1518
+    ],
+    "notes": "S10 true seq gap∈[2,5]; mean_iou=0.85"
+  },
+  {
+    "sequence_id": "s10_button_B_g25_q06",
+    "track_id": 0,
+    "physical_track_hint": "iou_chain_6",
+    "object_state_hint": "PRESENT_PARTIAL",
+    "frames": [
+      1516,
+      1518,
+      1520,
+      1522,
+      1524,
+      1526,
+      1528,
+      1530
+    ],
+    "notes": "S10 true seq gap∈[2,5]; mean_iou=0.76"
+  },
+  {
+    "sequence_id": "s10_button_B_g25_q07",
+    "track_id": 1,
+    "physical_track_hint": "iou_chain_7",
+    "object_state_hint": "PRESENT_PARTIAL",
+    "frames": [
+      1520,
+      1522,
+      1524,
+      1526,
+      1528,
+      1530,
+      1532,
+      1534
+    ],
+    "notes": "S10 true seq gap∈[2,5]; mean_iou=0.86"
+  },
+  {
+    "sequence_id": "s10_end_g25_q08",
+    "track_id": 1,
+    "physical_track_hint": "iou_chain_8",
+    "object_state_hint": "PRESENT_PARTIAL",
+    "frames": [
+      2550,
+      2552,
+      2554,
+      2556,
+      2558,
+      2560,
+      2562,
+      2564
+    ],
+    "notes": "S10 true seq gap∈[2,5]; mean_iou=0.50"
+  },
+  {
+    "sequence_id": "s10_end_g25_q09",
+    "track_id": 0,
+    "physical_track_hint": "iou_chain_9",
+    "object_state_hint": "PRESENT_PARTIAL",
+    "frames": [
+      2550,
+      2552,
+      2554,
+      2556,
+      2558,
+      2560,
+      2562,
+      2564
+    ],
+    "notes": "S10 true seq gap∈[2,5]; mean_iou=0.50"
+  },
+  {
+    "sequence_id": "s10_end_g25_q10",
+    "track_id": 1,
+    "physical_track_hint": "iou_chain_10",
+    "object_state_hint": "PRESENT_PARTIAL",
+    "frames": [
+      2588,
+      2590,
+      2592,
+      2594,
+      2596,
+      2598,
+      2600,
+      2602
+    ],
+    "notes": "S10 true seq gap∈[2,5]; mean_iou=0.75"
+  },
+  {
+    "sequence_id": "s10_end_g25_q11",
+    "track_id": 0,
+    "physical_track_hint": "iou_chain_11",
+    "object_state_hint": "PRESENT_PARTIAL",
+    "frames": [
+      2592,
+      2594,
+      2596,
+      2598,
+      2600,
+      2602,
+      2604,
+      2606
+    ],
+    "notes": "S10 true seq gap∈[2,5]; mean_iou=0.79"
+  },
+  {
+    "sequence_id": "s10_clear_control_g25_q12",
+    "track_id": 1,
+    "physical_track_hint": "iou_chain_12",
+    "object_state_hint": "PRESENT_CLEAR",
+    "frames": [
+      300,
+      304,
+      306,
+      308,
+      310,
+      312,
+      314,
+      316
+    ],
+    "notes": "S10 true seq gap∈[2,5]; mean_iou=0.77"
+  },
+  {
+    "sequence_id": "s10_clear_control_g25_q13",
+    "track_id": 0,
+    "physical_track_hint": "iou_chain_13",
+    "object_state_hint": "PRESENT_CLEAR",
+    "frames": [
+      300,
+      302,
+      304,
+      306,
+      308,
+      310,
+      312,
+      314
+    ],
+    "notes": "S10 true seq gap∈[2,5]; mean_iou=0.72"
+  },
+  {
+    "sequence_id": "s10_clear_control_g25_q14",
+    "track_id": 0,
+    "physical_track_hint": "iou_chain_14",
+    "object_state_hint": "PRESENT_CLEAR",
+    "frames": [
+      316,
+      318,
+      320,
+      322,
+      324,
+      326,
+      328,
+      330
+    ],
+    "notes": "S10 true seq gap∈[2,5]; mean_iou=0.74"
+  },
+  {
+    "sequence_id": "s10_clear_control_g25_q15",
+    "track_id": 1,
+    "physical_track_hint": "iou_chain_15",
+    "object_state_hint": "PRESENT_CLEAR",
+    "frames": [
+      318,
+      320,
+      322,
+      324,
+      326,
+      328,
+      330,
+      332
+    ],
+    "notes": "S10 true seq gap∈[2,5]; mean_iou=0.77"
+  },
+  {
+    "sequence_id": "s10_open_g25_q16",
+    "track_id": 1,
+    "physical_track_hint": "iou_chain_16",
+    "object_state_hint": "PRESENT_CLEAR",
+    "frames": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14
+    ],
+    "notes": "S10 true seq gap∈[2,5]; mean_iou=0.95"
+  },
+  {
+    "sequence_id": "s10_open_g25_q17",
+    "track_id": 0,
+    "physical_track_hint": "iou_chain_17",
+    "object_state_hint": "PRESENT_CLEAR",
+    "frames": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14
+    ],
+    "notes": "S10 true seq gap∈[2,5]; mean_iou=0.95"
+  },
+  {
+    "sequence_id": "s10_open_g25_q18",
+    "track_id": 0,
+    "physical_track_hint": "iou_chain_18",
+    "object_state_hint": "PRESENT_CLEAR",
+    "frames": [
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30
+    ],
+    "notes": "S10 true seq gap∈[2,5]; mean_iou=0.98"
+  },
+  {
+    "sequence_id": "s10_open_g25_q19",
+    "track_id": 1,
+    "physical_track_hint": "iou_chain_19",
+    "object_state_hint": "PRESENT_CLEAR",
+    "frames": [
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30
+    ],
+    "notes": "S10 true seq gap∈[2,5]; mean_iou=0.97"
+  }
+]

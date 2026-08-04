@@ -1,0 +1,1796 @@
+{
+  "s10_button_B_g25_q06_f001520_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        172.0,
+        88.0
+      ],
+      [
+        182.8,
+        181.6
+      ],
+      [
+        189.6,
+        149.2
+      ],
+      [
+        177.2,
+        74.8
+      ],
+      [
+        33.6,
+        91.6
+      ],
+      [
+        36.4,
+        185.6
+      ],
+      [
+        63.2,
+        140.0
+      ],
+      [
+        61.2,
+        74.4
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "s10_button_B_g25_q06",
+    "track_id": 0,
+    "frame_idx": 1520,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1873,
+      1674,
+      2231,
+      2032
+    ],
+    "visibility": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "s10_button_B_g25_q06_f001522_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        167.6,
+        90.8
+      ],
+      [
+        176.8,
+        168.4
+      ],
+      [
+        166.8,
+        159.2
+      ],
+      [
+        161.6,
+        72.0
+      ],
+      [
+        34.4,
+        92.8
+      ],
+      [
+        44.0,
+        176.4
+      ],
+      [
+        64.0,
+        142.0
+      ],
+      [
+        64.0,
+        75.2
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "s10_button_B_g25_q06",
+    "track_id": 0,
+    "frame_idx": 1522,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1861,
+      1671,
+      2248,
+      2057
+    ],
+    "visibility": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "s10_button_B_g25_q06_f001524_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        181.6,
+        83.6
+      ],
+      [
+        192.0,
+        178.4
+      ],
+      [
+        170.4,
+        142.4
+      ],
+      [
+        157.6,
+        71.6
+      ],
+      [
+        43.6,
+        84.0
+      ],
+      [
+        44.0,
+        174.0
+      ],
+      [
+        65.2,
+        131.2
+      ],
+      [
+        59.6,
+        68.4
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "s10_button_B_g25_q06",
+    "track_id": 0,
+    "frame_idx": 1524,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1869,
+      1659,
+      2245,
+      2035
+    ],
+    "visibility": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "s10_button_B_g25_q06_f001526_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        178.4,
+        83.6
+      ],
+      [
+        185.6,
+        173.6
+      ],
+      [
+        169.2,
+        162.0
+      ],
+      [
+        163.6,
+        88.8
+      ],
+      [
+        44.4,
+        80.8
+      ],
+      [
+        49.6,
+        162.0
+      ],
+      [
+        60.0,
+        143.2
+      ],
+      [
+        58.4,
+        91.2
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "s10_button_B_g25_q06",
+    "track_id": 0,
+    "frame_idx": 1526,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1880,
+      1614,
+      2284,
+      2018
+    ],
+    "visibility": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "s10_button_B_g25_q06_f001528_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        183.6,
+        88.0
+      ],
+      [
+        192.0,
+        172.4
+      ],
+      [
+        177.6,
+        161.6
+      ],
+      [
+        170.0,
+        95.6
+      ],
+      [
+        49.2,
+        83.2
+      ],
+      [
+        51.2,
+        169.2
+      ],
+      [
+        68.0,
+        156.0
+      ],
+      [
+        61.2,
+        97.6
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "s10_button_B_g25_q06",
+    "track_id": 0,
+    "frame_idx": 1528,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1886,
+      1584,
+      2290,
+      1987
+    ],
+    "visibility": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "s10_button_B_g25_q06_f001530_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        194.0,
+        80.8
+      ],
+      [
+        206.0,
+        174.0
+      ],
+      [
+        147.2,
+        182.8
+      ],
+      [
+        142.4,
+        118.0
+      ],
+      [
+        61.6,
+        73.2
+      ],
+      [
+        58.0,
+        157.6
+      ],
+      [
+        42.8,
+        172.8
+      ],
+      [
+        37.6,
+        96.4
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "s10_button_B_g25_q06",
+    "track_id": 0,
+    "frame_idx": 1530,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1899,
+      1580,
+      2275,
+      1957
+    ],
+    "visibility": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "s10_button_B_g25_q07_f001520_t1.jpg": {
+    "corners_2d_amodal": [
+      [
+        33.2,
+        116.4
+      ],
+      [
+        31.6,
+        181.6
+      ],
+      [
+        122.8,
+        168.8
+      ],
+      [
+        120.4,
+        86.4
+      ],
+      [
+        106.4,
+        122.4
+      ],
+      [
+        114.8,
+        186.8
+      ],
+      [
+        223.2,
+        166.4
+      ],
+      [
+        220.0,
+        88.0
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "s10_button_B_g25_q07",
+    "track_id": 1,
+    "frame_idx": 1520,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1463,
+      1610,
+      1857,
+      2004
+    ],
+    "visibility": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "s10_button_B_g25_q07_f001522_t1.jpg": {
+    "corners_2d_amodal": [
+      [
+        39.6,
+        108.8
+      ],
+      [
+        42.0,
+        183.2
+      ],
+      [
+        134.4,
+        163.2
+      ],
+      [
+        122.8,
+        88.0
+      ],
+      [
+        111.2,
+        130.4
+      ],
+      [
+        123.2,
+        184.0
+      ],
+      [
+        224.8,
+        165.2
+      ],
+      [
+        217.6,
+        90.0
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "s10_button_B_g25_q07",
+    "track_id": 1,
+    "frame_idx": 1522,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1457,
+      1606,
+      1865,
+      2014
+    ],
+    "visibility": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "s10_button_B_g25_q07_f001524_t1.jpg": {
+    "corners_2d_amodal": [
+      [
+        33.2,
+        121.2
+      ],
+      [
+        30.4,
+        187.2
+      ],
+      [
+        124.8,
+        168.4
+      ],
+      [
+        120.8,
+        94.0
+      ],
+      [
+        105.6,
+        131.6
+      ],
+      [
+        116.4,
+        193.6
+      ],
+      [
+        221.2,
+        169.6
+      ],
+      [
+        210.8,
+        92.4
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "s10_button_B_g25_q07",
+    "track_id": 1,
+    "frame_idx": 1524,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1461,
+      1600,
+      1849,
+      1988
+    ],
+    "visibility": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "s10_button_B_g25_q07_f001526_t1.jpg": {
+    "corners_2d_amodal": [
+      [
+        20.8,
+        111.6
+      ],
+      [
+        20.0,
+        182.8
+      ],
+      [
+        115.6,
+        162.4
+      ],
+      [
+        111.6,
+        84.4
+      ],
+      [
+        93.2,
+        129.2
+      ],
+      [
+        105.2,
+        185.6
+      ],
+      [
+        216.4,
+        163.2
+      ],
+      [
+        209.2,
+        83.6
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "s10_button_B_g25_q07",
+    "track_id": 1,
+    "frame_idx": 1526,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1452,
+      1608,
+      1829,
+      1985
+    ],
+    "visibility": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "s10_button_B_g25_q07_f001528_t1.jpg": {
+    "corners_2d_amodal": [
+      [
+        28.8,
+        109.6
+      ],
+      [
+        26.8,
+        175.6
+      ],
+      [
+        120.0,
+        161.2
+      ],
+      [
+        113.2,
+        80.0
+      ],
+      [
+        96.0,
+        121.2
+      ],
+      [
+        104.8,
+        179.6
+      ],
+      [
+        222.0,
+        156.0
+      ],
+      [
+        208.8,
+        80.0
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "s10_button_B_g25_q07",
+    "track_id": 1,
+    "frame_idx": 1528,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1417,
+      1590,
+      1804,
+      1978
+    ],
+    "visibility": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "s10_button_B_g25_q07_f001530_t1.jpg": {
+    "corners_2d_amodal": [
+      [
+        6.8,
+        118.4
+      ],
+      [
+        14.8,
+        187.2
+      ],
+      [
+        110.0,
+        164.4
+      ],
+      [
+        104.8,
+        82.8
+      ],
+      [
+        78.4,
+        127.6
+      ],
+      [
+        101.6,
+        190.0
+      ],
+      [
+        217.2,
+        158.4
+      ],
+      [
+        208.8,
+        76.0
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "s10_button_B_g25_q07",
+    "track_id": 1,
+    "frame_idx": 1530,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1426,
+      1587,
+      1780,
+      1940
+    ],
+    "visibility": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "s10_button_B_g25_q07_f001532_t1.jpg": {
+    "corners_2d_amodal": [
+      [
+        9.6,
+        112.4
+      ],
+      [
+        10.8,
+        178.0
+      ],
+      [
+        116.0,
+        166.4
+      ],
+      [
+        108.4,
+        88.4
+      ],
+      [
+        87.6,
+        132.8
+      ],
+      [
+        88.8,
+        188.4
+      ],
+      [
+        221.6,
+        162.0
+      ],
+      [
+        215.2,
+        81.6
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "s10_button_B_g25_q07",
+    "track_id": 1,
+    "frame_idx": 1532,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1424,
+      1591,
+      1766,
+      1934
+    ],
+    "visibility": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "s10_button_B_g25_q07_f001534_t1.jpg": {
+    "corners_2d_amodal": [
+      [
+        10.0,
+        109.6
+      ],
+      [
+        6.4,
+        171.2
+      ],
+      [
+        119.6,
+        172.0
+      ],
+      [
+        117.6,
+        88.8
+      ],
+      [
+        82.8,
+        123.6
+      ],
+      [
+        78.8,
+        179.6
+      ],
+      [
+        222.8,
+        172.4
+      ],
+      [
+        212.8,
+        84.0
+      ]
+    ],
+    "object_state": "PRESENT_PARTIAL",
+    "sequence_id": "s10_button_B_g25_q07",
+    "track_id": 1,
+    "frame_idx": 1534,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1427,
+      1604,
+      1763,
+      1941
+    ],
+    "visibility": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "s10_clear_control_g25_q12_f000300_t1.jpg": {
+    "corners_2d_amodal": [
+      [
+        140.8,
+        114.4
+      ],
+      [
+        157.6,
+        213.2
+      ],
+      [
+        225.2,
+        155.2
+      ],
+      [
+        204.4,
+        80.8
+      ],
+      [
+        22.0,
+        114.0
+      ],
+      [
+        33.6,
+        213.2
+      ],
+      [
+        92.8,
+        157.6
+      ],
+      [
+        88.0,
+        80.0
+      ]
+    ],
+    "object_state": "PRESENT_CLEAR",
+    "sequence_id": "s10_clear_control_g25_q12",
+    "track_id": 1,
+    "frame_idx": 300,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1874,
+      1821,
+      2184,
+      2131
+    ],
+    "visibility": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "s10_clear_control_g25_q12_f000304_t1.jpg": {
+    "corners_2d_amodal": [
+      [
+        122.0,
+        106.0
+      ],
+      [
+        142.4,
+        190.4
+      ],
+      [
+        219.6,
+        151.2
+      ],
+      [
+        198.0,
+        78.4
+      ],
+      [
+        25.2,
+        111.6
+      ],
+      [
+        39.6,
+        198.0
+      ],
+      [
+        98.8,
+        144.8
+      ],
+      [
+        100.8,
+        82.8
+      ]
+    ],
+    "object_state": "PRESENT_CLEAR",
+    "sequence_id": "s10_clear_control_g25_q12",
+    "track_id": 1,
+    "frame_idx": 304,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1826,
+      1802,
+      2167,
+      2143
+    ],
+    "visibility": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "s10_clear_control_g25_q12_f000306_t1.jpg": {
+    "corners_2d_amodal": [
+      [
+        128.8,
+        103.2
+      ],
+      [
+        139.2,
+        178.8
+      ],
+      [
+        220.8,
+        148.8
+      ],
+      [
+        205.6,
+        84.0
+      ],
+      [
+        30.0,
+        112.8
+      ],
+      [
+        48.0,
+        194.4
+      ],
+      [
+        111.6,
+        141.6
+      ],
+      [
+        105.2,
+        87.6
+      ]
+    ],
+    "object_state": "PRESENT_CLEAR",
+    "sequence_id": "s10_clear_control_g25_q12",
+    "track_id": 1,
+    "frame_idx": 306,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1816,
+      1773,
+      2168,
+      2125
+    ],
+    "visibility": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "s10_clear_control_g25_q12_f000308_t1.jpg": {
+    "corners_2d_amodal": [
+      [
+        117.2,
+        98.4
+      ],
+      [
+        132.0,
+        176.8
+      ],
+      [
+        216.8,
+        146.0
+      ],
+      [
+        199.2,
+        80.8
+      ],
+      [
+        28.0,
+        106.0
+      ],
+      [
+        43.6,
+        186.0
+      ],
+      [
+        102.0,
+        142.8
+      ],
+      [
+        104.0,
+        83.2
+      ]
+    ],
+    "object_state": "PRESENT_CLEAR",
+    "sequence_id": "s10_clear_control_g25_q12",
+    "track_id": 1,
+    "frame_idx": 308,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1833,
+      1759,
+      2172,
+      2098
+    ],
+    "visibility": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "s10_clear_control_g25_q12_f000310_t1.jpg": {
+    "corners_2d_amodal": [
+      [
+        123.2,
+        91.2
+      ],
+      [
+        141.6,
+        164.8
+      ],
+      [
+        222.8,
+        129.6
+      ],
+      [
+        210.8,
+        75.6
+      ],
+      [
+        40.0,
+        100.4
+      ],
+      [
+        48.4,
+        176.0
+      ],
+      [
+        114.8,
+        134.8
+      ],
+      [
+        116.0,
+        78.8
+      ]
+    ],
+    "object_state": "PRESENT_CLEAR",
+    "sequence_id": "s10_clear_control_g25_q12",
+    "track_id": 1,
+    "frame_idx": 310,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1837,
+      1739,
+      2197,
+      2098
+    ],
+    "visibility": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "s10_clear_control_g25_q12_f000312_t1.jpg": {
+    "corners_2d_amodal": [
+      [
+        126.0,
+        93.2
+      ],
+      [
+        140.4,
+        174.0
+      ],
+      [
+        230.4,
+        142.8
+      ],
+      [
+        216.0,
+        80.0
+      ],
+      [
+        24.8,
+        100.8
+      ],
+      [
+        44.4,
+        186.0
+      ],
+      [
+        110.8,
+        135.2
+      ],
+      [
+        110.4,
+        78.0
+      ]
+    ],
+    "object_state": "PRESENT_CLEAR",
+    "sequence_id": "s10_clear_control_g25_q12",
+    "track_id": 1,
+    "frame_idx": 312,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1873,
+      1732,
+      2202,
+      2061
+    ],
+    "visibility": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "s10_clear_control_g25_q12_f000314_t1.jpg": {
+    "corners_2d_amodal": [
+      [
+        126.8,
+        109.6
+      ],
+      [
+        144.8,
+        184.8
+      ],
+      [
+        232.4,
+        150.4
+      ],
+      [
+        205.2,
+        74.8
+      ],
+      [
+        33.2,
+        116.0
+      ],
+      [
+        54.8,
+        202.0
+      ],
+      [
+        120.0,
+        143.6
+      ],
+      [
+        118.8,
+        80.8
+      ]
+    ],
+    "object_state": "PRESENT_CLEAR",
+    "sequence_id": "s10_clear_control_g25_q12",
+    "track_id": 1,
+    "frame_idx": 314,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1889,
+      1733,
+      2231,
+      2075
+    ],
+    "visibility": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "s10_clear_control_g25_q12_f000316_t1.jpg": {
+    "corners_2d_amodal": [
+      [
+        125.6,
+        131.2
+      ],
+      [
+        157.6,
+        212.4
+      ],
+      [
+        246.4,
+        141.6
+      ],
+      [
+        197.2,
+        71.6
+      ],
+      [
+        30.0,
+        136.4
+      ],
+      [
+        60.8,
+        218.0
+      ],
+      [
+        117.6,
+        154.0
+      ],
+      [
+        109.2,
+        84.4
+      ]
+    ],
+    "object_state": "PRESENT_CLEAR",
+    "sequence_id": "s10_clear_control_g25_q12",
+    "track_id": 1,
+    "frame_idx": 316,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1924,
+      1730,
+      2240,
+      2046
+    ],
+    "visibility": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "s10_clear_control_g25_q13_f000300_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        32.0,
+        121.2
+      ],
+      [
+        43.6,
+        181.2
+      ],
+      [
+        148.0,
+        166.4
+      ],
+      [
+        133.6,
+        98.0
+      ],
+      [
+        109.6,
+        116.0
+      ],
+      [
+        110.8,
+        166.0
+      ],
+      [
+        224.8,
+        156.4
+      ],
+      [
+        220.4,
+        98.4
+      ]
+    ],
+    "object_state": "PRESENT_CLEAR",
+    "sequence_id": "s10_clear_control_g25_q13",
+    "track_id": 0,
+    "frame_idx": 300,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1206,
+      1475,
+      1567,
+      1836
+    ],
+    "visibility": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "s10_clear_control_g25_q13_f000302_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        20.0,
+        118.4
+      ],
+      [
+        22.8,
+        182.4
+      ],
+      [
+        138.8,
+        166.0
+      ],
+      [
+        129.6,
+        95.2
+      ],
+      [
+        93.2,
+        122.0
+      ],
+      [
+        92.0,
+        178.0
+      ],
+      [
+        214.0,
+        152.4
+      ],
+      [
+        206.8,
+        89.6
+      ]
+    ],
+    "object_state": "PRESENT_CLEAR",
+    "sequence_id": "s10_clear_control_g25_q13",
+    "track_id": 0,
+    "frame_idx": 302,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1212,
+      1459,
+      1571,
+      1817
+    ],
+    "visibility": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "s10_clear_control_g25_q13_f000304_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        22.4,
+        120.4
+      ],
+      [
+        27.2,
+        178.0
+      ],
+      [
+        147.2,
+        164.8
+      ],
+      [
+        125.2,
+        100.8
+      ],
+      [
+        95.6,
+        118.8
+      ],
+      [
+        96.0,
+        174.8
+      ],
+      [
+        214.4,
+        152.8
+      ],
+      [
+        208.4,
+        86.8
+      ]
+    ],
+    "object_state": "PRESENT_CLEAR",
+    "sequence_id": "s10_clear_control_g25_q13",
+    "track_id": 0,
+    "frame_idx": 304,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1191,
+      1466,
+      1543,
+      1817
+    ],
+    "visibility": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  },
+  "s10_clear_control_g25_q13_f000306_t0.jpg": {
+    "corners_2d_amodal": [
+      [
+        8.4,
+        121.2
+      ],
+      [
+        12.0,
+        187.6
+      ],
+      [
+        136.0,
+        178.0
+      ],
+      [
+        125.6,
+        106.8
+      ],
+      [
+        82.8,
+        123.2
+      ],
+      [
+        80.4,
+        177.2
+      ],
+      [
+        222.4,
+        167.2
+      ],
+      [
+        220.0,
+        89.2
+      ]
+    ],
+    "object_state": "PRESENT_CLEAR",
+    "sequence_id": "s10_clear_control_g25_q13",
+    "track_id": 0,
+    "frame_idx": 306,
+    "schema_id": "action4_bb8_v1",
+    "bbox_definition": "action4_body_v1",
+    "xyxy_frame": [
+      1193,
+      1505,
+      1505,
+      1818
+    ],
+    "visibility": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "supervision_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relabel": "s10_visibility_only"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "knife": "S10 pack A merged: PARTIAL visibility re-label → G1_vis finetune (no EMA gate)",
+  "labels": {
+    "n": 32,
+    "vis_sum_mean": 6.59,
+    "vis_all_ones_before": 32,
+    "vis_all_ones_after": 0,
+    "file": "data/05_test/labels/s10_partial_vis_relabel/amodal_partial_vis_fixed.json"
+  },
+  "ckpt": "data/04_train/corner_s10_g1_vis/best.pt",
+  "val_identity": {
+    "G1": {"hm_mean": 16.30, "hm_pck10": 0.618},
+    "G1_vis": {"hm_mean": 16.56, "hm_pck10": 0.586, "off_pck10": 0.125}
+  },
+  "prior_modes_val": {
+    "G1": {"zero_mean": 17.11, "gt_mean": 16.39, "causal_mean": 17.21},
+    "G1_vis": {"zero_mean": 17.07, "gt_mean": 16.56, "causal_mean": 16.34},
+    "note": "G1_vis: causal no longer worse than GT (exposure gap closed on mean)."
+  },
+  "button_A_raw_no_ema": {
+    "G1": {"cross": 2.692, "step": 172.9},
+    "G1_vis": {"cross": 2.812, "step": 171.2},
+    "video": "data/05_test/stages/STAGE-S10_diff_causal_graph/button_A_g1_vis_raw/VIEW_s9_short.mp4"
+  },
+  "rejected": "no-label-gate EMA preset",
+  "promote": false,
+  "readout": "Visibility labels absorbed (0 all-ones). Identity PCK mildly down; closed-loop mean improved. Keep as vis-aware checkpoint; do not add EMA glue. Pack B optional."
+}

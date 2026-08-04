@@ -1,0 +1,29 @@
+{
+  "max_real_gap": 10,
+  "train": {
+    "n": 142,
+    "kept": {
+      "zeroed_synth": 16,
+      "amodal_mapped": 23,
+      "zeroed_real_large_gap": 79,
+      "real_crop_kept": 24
+    },
+    "dropped_or_zeroed": {
+      "synth_motion": 16,
+      "real_gap_too_large": 79
+    }
+  },
+  "val": {
+    "n": 19,
+    "kept": {
+      "amodal_mapped": 17,
+      "no_prior": 2
+    },
+    "dropped_or_zeroed": {}
+  },
+  "outputs": [
+    "data/03_network/bb8_s9_amodal_sequence_v1/s9_3_manifest/train_trusted_prior.jsonl",
+    "data/03_network/bb8_s9_amodal_sequence_v1/s9_3_manifest/val_trusted_prior.jsonl"
+  ],
+  "note": "No new labels; synth and large-gap real priors zeroed. amodal_mapped upweighted."
+}

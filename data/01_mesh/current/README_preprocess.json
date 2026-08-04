@@ -1,61 +1,54 @@
 {
-  "source_mesh": "/home/shennanfeng/Desktop/3D-vision_project/data/01_mesh/candidates/action4_structured_reference/models/obj_000001.ply",
+  "source_mesh": "/home/shennanfeng/Desktop/3D-vision_project/data/01_mesh/stages/glb_files/action4_valid_mesh.glb",
+  "source_sha256": "cc62b5f5d19f04b2a6efa0c2184985a98ca83c00e1a8748060a825c3a1199bab",
+  "source_format_finding": "GLB内单一STL来源白模；无材质、UV或纹理",
   "source_bounds": [
     [
-      -35.25,
-      -16.399999618530273,
-      -22.100000381469727
+      89.78162384033203,
+      88.83283996582031,
+      -1.104792594909668
     ],
     [
-      35.25,
-      16.399999618530273,
-      22.100000381469727
+      160.28216552734375,
+      121.25662231445312,
+      43.447425842285156
     ]
   ],
-  "obj_id": 1,
-  "unit": "mm",
-  "output_dimensions_xyz_mm": [
-    70.5,
-    32.8,
-    44.2
+  "source_extents": [
+    70.50054168701172,
+    32.42378234863281,
+    44.552218437194824
   ],
-  "requested_dimensions_xyz_mm": [
-    70.5,
-    32.8,
-    44.2
-  ],
-  "alignment": {
-    "method": "axis-map",
-    "axis_map_output_xyz_from_source": [
-      "x",
-      "y",
-      "z"
+  "source_components": 34,
+  "coordinate_transform": {
+    "translation_before_scale": [
+      -125.03189468383789,
+      -105.04473114013672,
+      -21.171316623687744
     ],
-    "source_to_output_basis_columns": [
-      [
-        1.0,
-        0.0,
-        0.0
-      ],
-      [
-        0.0,
-        1.0,
-        0.0
-      ],
-      [
-        0.0,
-        0.0,
-        1.0
-      ]
-    ]
+    "per_axis_scale_to_mm": [
+      0.9999923165553235,
+      1.0116031389343152,
+      0.9920942559192346
+    ],
+    "target_extents_xyz_mm": [
+      70.5,
+      32.8,
+      44.2
+    ],
+    "front_direction": "-Y",
+    "alignment": "保留原CAD轴向，不使用PCA"
   },
-  "per_output_axis_scale": [
-    1.0,
-    1.0000000232603496,
-    0.9999999827389268
+  "repair_strategy": [
+    "逐连通部件删除退化面和重复面",
+    "合并部件内部重复顶点并删除未引用顶点",
+    "修复各部件法线绕序",
+    "保留34个有组织的CAD松散零件，不做破坏细节的全体素并集",
+    "根据规范坐标和零件空间位置分配结构化顶点颜色"
   ],
-  "uniform_scale": false,
-  "watertight": true,
-  "winding_consistent": true,
-  "note": "Dimensions use the DJI specification 70.5 x 44.2 x 32.8 mm (L x W x H), represented here as X=70.5, Y=32.8, Z=44.2. Source: https://www.dji.com/osmo-action-4/specs"
+  "limitations": [
+    "输出仍是多部件、非封闭的RGB渲染候选，不是物理仿真实体",
+    "正式训练前必须通过HCCEPose RGB/深度/掩码小规模渲染审计",
+    "模型来源和许可需由数据提供者补充确认"
+  ]
 }

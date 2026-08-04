@@ -1,0 +1,40 @@
+{
+  "knife": "G2 learned per-corner K + SS on mapped true_seq priors. No EMA. Resume b1_full←b1_true.",
+  "labels": {
+    "vis_fix_first50": 50,
+    "vis_fix_later26": 26,
+    "vis_all_ones": 0,
+    "vis_mean": 6.39
+  },
+  "pack": {
+    "prior_dm_mean": 23.0,
+    "n_with_prior": 84,
+    "val_seqs": ["s10_button_A_g25_q03", "s10_clear_control_g25_q15"]
+  },
+  "ckpts": {
+    "b1_full": "data/04_train/corner_s10_b1_full/best.pt",
+    "g2_true_k": "data/04_train/corner_s10_g2_true_k/best.pt"
+  },
+  "true_val_holdout_gate": {
+    "dm_mean": 14.5,
+    "z_mean": 20.26,
+    "q_mean": 18.89,
+    "q_better_frac": 0.594,
+    "k_mean": 0.89,
+    "note": "On mapped true priors, fusion helps holdout (q < z)."
+  },
+  "button_A_raw_no_ema": {
+    "G1_vis": {"cross": 2.812, "step": 171.2},
+    "B1_true": {"cross": 2.763, "step": 171.4},
+    "B1_full": {"cross": 2.804, "step": 171.4},
+    "G2_true_K": {"cross": 2.848, "step": 167.6, "video": "data/05_test/stages/STAGE-S10_diff_causal_graph/button_A_g2_true_k_raw/VIEW_s9_short.mp4"}
+  },
+  "clear_raw_no_ema": {
+    "G1_vis": {"cross": 2.633, "step": 203.4},
+    "B1_full": {"cross": 2.768, "step": 204.3},
+    "G2_true_K": {"cross": 2.814, "step": 198.4, "video": "data/05_test/stages/STAGE-S10_diff_causal_graph/clear_g2_true_k_raw/VIEW_s9_short.mp4"}
+  },
+  "vs_H1": {"cross": 2.20, "step": 35},
+  "promote": false,
+  "readout": "G2 K helps on true-seq holdout (q beats z) and slightly cuts step on video, but raw cross still worse than B1_true/G1_vis and far from H1. Keep B1_true as best raw baseline; do not promote G2."
+}

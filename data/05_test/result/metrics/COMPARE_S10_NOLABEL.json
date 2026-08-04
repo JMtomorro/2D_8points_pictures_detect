@@ -1,0 +1,37 @@
+{
+  "route": "no-label first (user choice); label packs frozen for fallback",
+  "g1_ckpt": "data/04_train/corner_s10_g1_diff/best.pt",
+  "button_A": {
+    "g1_raw": {"cross": 2.692, "step": 172.9, "ema": 0.0},
+    "fuse_raw": {"cross": 2.853, "step": 171.1, "ema": 0.0},
+    "g1_adapt_alpha_no_ema": {
+      "cross": 4.304,
+      "step": 68.7,
+      "ema": 0.0,
+      "verdict": "FAIL — step↓ but cross explode; adapt-α alone not enough"
+    },
+    "g1_nolabel_gate": {
+      "cross": 2.304,
+      "step": 9.5,
+      "ema": 0.25,
+      "adapt_alpha": true,
+      "fuse_prior": true,
+      "track_iou": true,
+      "video": "data/05_test/stages/STAGE-S10_diff_causal_graph/button_A_g1_nolabel_gate/VIEW_s9_short.mp4",
+      "verdict": "BEST no-label short so far on cross/step; watch lag (EMA still on)"
+    }
+  },
+  "g1_5_trusted_prior_train": {
+    "ckpt": "data/04_train/corner_s10_g1_5_trusted/best.pt",
+    "hm_mean": 16.85,
+    "hm_pck10": 0.579,
+    "vs_g1": {"mean": "+0.55", "pck": "-0.039"},
+    "verdict": "FAIL identity — filtering dirty prior without new labels did not beat G1"
+  },
+  "promote": false,
+  "user_reject": "2026-08-01: nolabel_gate latency unacceptable — abandon EMA/adapt-alpha glue; return to PARTIAL visibility re-label.",
+  "next": [
+    "Label pack A: s10_partial_vis_relabel (visibility only)",
+    "Merge → retrain without no-label-gate preset"
+  ]
+}

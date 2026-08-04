@@ -1,0 +1,35 @@
+{
+  "knife": "Full B1 (96) + first50 vis_fix merged; true_seq_mapped priors; resume G1_vis; no EMA.",
+  "labels": {
+    "n": 96,
+    "vis_fix_merged": 50,
+    "vis_sum_mean_in_fix": 6.58,
+    "still_all_ones": 26,
+    "note": "later 26 still optional spot-check"
+  },
+  "pack": {
+    "prior_dm_mean": 23.0,
+    "n_with_prior": 84,
+    "val_seqs": ["s10_button_A_g25_q03", "s10_clear_control_g25_q15"]
+  },
+  "ckpt": "data/04_train/corner_s10_b1_vis/best.pt",
+  "val_mix_best": {"epoch": 16, "hm_mean": 16.92, "hm_pck10": 0.507},
+  "true_val_causal_holdout": {
+    "G1_vis": {"mean": 20.72, "pck10": 0.445},
+    "B1_true": {"mean": 22.80, "pck10": 0.445},
+    "B1_vis": {"mean": 18.51, "pck10": 0.414},
+    "note": "holdout now includes clear q15 — not comparable to earlier B1_true knife numbers"
+  },
+  "button_A_raw_no_ema": {
+    "G1_vis": {"cross": 2.812, "step": 171.2},
+    "B1_true": {"cross": 2.763, "step": 171.4},
+    "B1_vis": {"cross": 2.897, "step": 172.1, "video": "data/05_test/stages/STAGE-S10_diff_causal_graph/button_A_b1_vis_raw/VIEW_s9_short.mp4"}
+  },
+  "clear_raw_no_ema": {
+    "G1_vis": {"cross": 2.633, "step": 203.4},
+    "B1_true": {"cross": 2.755, "step": 202.9},
+    "B1_vis": {"cross": 2.772, "step": 204.6, "video": "data/05_test/stages/STAGE-S10_diff_causal_graph/clear_b1_vis_raw/VIEW_s9_short.mp4"}
+  },
+  "promote": false,
+  "readout": "Holdout causal improved vs G1_vis, but raw button_A/clear worse than G1_vis and B1_true. Do not promote. Next: spot-check later 26 vis, then either milder finetune or open G2-K on mapped true priors only."
+}

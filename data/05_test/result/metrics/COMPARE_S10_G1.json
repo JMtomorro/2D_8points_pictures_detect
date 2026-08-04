@@ -1,0 +1,38 @@
+{
+  "knife": "S10 G1 differentiable soft-argmax (+ spatial hm norm + crop-normalized aux losses)",
+  "plan": "md记录文档/规划/0801_可微闭环逐角置信图校正破局规划.md",
+  "ckpt": "data/04_train/corner_s10_g1_diff/best.pt",
+  "init": "data/04_train/corner_s9_e3_fuse/best.pt",
+  "phase0_audit": "data/05_test/stages/STAGE-S10_diff_causal_graph/audit_gradient.json",
+  "baseline_e3_fuse": {
+    "hm_mean": 17.071,
+    "hm_pck10": 0.6118
+  },
+  "g1_best": {
+    "epoch": 11,
+    "hm_mean": 16.297,
+    "hm_pck10": 0.6184,
+    "off_mean": 39.66,
+    "off_pck10": 0.0658
+  },
+  "g1_hist_best_pck": {
+    "epoch": 15,
+    "hm_mean": 16.555,
+    "hm_pck10": 0.625
+  },
+  "delta_vs_fuse": {
+    "hm_mean_pct": -4.53,
+    "hm_pck10": 0.0066
+  },
+  "gates": {
+    "mean_improve_5pct": false,
+    "pck_improve_or_stable_up": true,
+    "g1_pass": true,
+    "note": "PCK 0.612→0.618 (hist peak 0.625); mean −4.5% 接近 −5% 闸但未满。按规划 OR 条件过 G1。"
+  },
+  "v1_fail": "corner_s10_g1_diff_v1_fail_scale: fuse 仍用像素²，train_loss~1e3–1e4，PCK 崩到 0.57",
+  "v2": "corner_s10_g1_diff_v2_pck_select: 归一化后 PCK 选点，最佳约 0.605",
+  "v3": "当前: crop 归一化 + select hm_mean + tau0.8",
+  "promote_over_h1": false,
+  "next": "G2 不开；先做 Phase0 prior/split 止血 + zero/GT/causal 三模式；再短视频 raw（关 EMA）对照"
+}

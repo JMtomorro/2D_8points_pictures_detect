@@ -1,0 +1,28 @@
+{
+  "knife": "Pack B1 first knife: complete button_A(+partial B) true_seq_mapped priors mixed into G1_vis train. No EMA. No learned gate.",
+  "pack": {
+    "script": "scripts/03_network/pack_s10_B1_true_sequence.py",
+    "audit": "data/03_network/bb8_s10_true_sequence_v1/manifest/AUDIT_B1_pack.json",
+    "complete_seqs": 6,
+    "prior_dm_mean": 26.5,
+    "vis_all_ones": 48,
+    "note": "dm 26 vs old unmapped ~117; vis still all-ones — occlusion supervision weak"
+  },
+  "ckpt": "data/04_train/corner_s10_b1_true/best.pt",
+  "val_mix_best": {"epoch": 7, "hm_mean": 16.21, "hm_pck10": 0.532},
+  "true_val_causal": {
+    "G1_vis": {"mean": 16.96, "pck10": 0.438},
+    "B1_true": {"mean": 16.47, "pck10": 0.453}
+  },
+  "button_A_raw_no_ema": {
+    "G1_vis": {"cross": 2.812, "step": 171.2},
+    "B1_true": {"cross": 2.763, "step": 171.4, "video": "data/05_test/stages/STAGE-S10_diff_causal_graph/button_A_b1_true_raw/VIEW_s9_short.mp4"}
+  },
+  "clear_raw_no_ema": {
+    "G1_vis": {"cross": 2.633, "step": 203.4},
+    "B1_true": {"cross": 2.755, "step": 202.9, "note": "no clear labels in this knife yet"}
+  },
+  "promote": false,
+  "readout": "True mapped prior helps a little on button_A; far from H1. Finish B1 (esp. clear) + fix vis with v/i before G2 gate.",
+  "labeling_todo": "button_B remain + clear_control 32; press v on occluded corners (currently all vis=1)"
+}
