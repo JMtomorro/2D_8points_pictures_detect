@@ -46,6 +46,8 @@ data/00_raw/*
 !data/00_raw/camera_calibration/
 !data/00_raw/photos_reconstruction/README.md
 !data/00_raw/photos_reconstruction/DJI_Action_4_real/
+!data/00_raw/online_model/
+!data/00_raw/online_model/**
 
 # ── 训练权重与训练可视化：本地保留，不上传 ──
 data/04_train/*
