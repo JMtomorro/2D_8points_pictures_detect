@@ -1,0 +1,404 @@
+{
+  "predictions": "data/04_train/corner_heatmap_v2_resnet_b3b_geo/val_predictions.jsonl",
+  "mixed_all": {
+    "n": 88,
+    "same_id_mean_px": 10.616540181042573,
+    "same_id_median_px": 6.99619955838525,
+    "true_hungarian_mean_px": 9.353574051282346,
+    "same_minus_hungarian_px": 1.262966129760228,
+    "non_identity_ratio": 0.22727272727272727,
+    "pck@5px_per_corner": 0.5142045454545454,
+    "pck@10px_per_corner": 0.7244318181818182,
+    "pck@15px_per_corner": 0.8125,
+    "pck@25px_per_corner": 0.8991477272727273,
+    "pck@0.1_image_mean_legacy": 0.8977272727272727,
+    "top_permutations": [
+      {
+        "perm": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "count": 68,
+        "ratio": 0.7727272727272727
+      },
+      {
+        "perm": [
+          5,
+          1,
+          2,
+          3,
+          4,
+          0,
+          6,
+          7
+        ],
+        "count": 3,
+        "ratio": 0.03409090909090909
+      },
+      {
+        "perm": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          4,
+          6,
+          7
+        ],
+        "count": 2,
+        "ratio": 0.022727272727272728
+      },
+      {
+        "perm": [
+          3,
+          2,
+          0,
+          1,
+          4,
+          5,
+          7,
+          6
+        ],
+        "count": 1,
+        "ratio": 0.011363636363636364
+      },
+      {
+        "perm": [
+          0,
+          1,
+          2,
+          7,
+          4,
+          5,
+          6,
+          3
+        ],
+        "count": 1,
+        "ratio": 0.011363636363636364
+      }
+    ]
+  },
+  "real": {
+    "n": 8,
+    "same_id_mean_px": 32.75040186284603,
+    "same_id_median_px": 37.1140192021143,
+    "true_hungarian_mean_px": 23.276380180869225,
+    "same_minus_hungarian_px": 9.474021681976808,
+    "non_identity_ratio": 0.75,
+    "pck@5px_per_corner": 0.125,
+    "pck@10px_per_corner": 0.375,
+    "pck@15px_per_corner": 0.421875,
+    "pck@25px_per_corner": 0.515625,
+    "pck@0.1_image_mean_legacy": 0.25,
+    "top_permutations": [
+      {
+        "perm": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "count": 2,
+        "ratio": 0.25
+      },
+      {
+        "perm": [
+          3,
+          2,
+          0,
+          1,
+          4,
+          5,
+          7,
+          6
+        ],
+        "count": 1,
+        "ratio": 0.125
+      },
+      {
+        "perm": [
+          0,
+          1,
+          2,
+          7,
+          4,
+          5,
+          6,
+          3
+        ],
+        "count": 1,
+        "ratio": 0.125
+      },
+      {
+        "perm": [
+          3,
+          6,
+          1,
+          2,
+          4,
+          5,
+          7,
+          0
+        ],
+        "count": 1,
+        "ratio": 0.125
+      },
+      {
+        "perm": [
+          3,
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "count": 1,
+        "ratio": 0.125
+      }
+    ]
+  },
+  "synth": {
+    "n": 80,
+    "same_id_mean_px": 8.403154012862228,
+    "same_id_median_px": 6.806598720459862,
+    "true_hungarian_mean_px": 7.961293438323658,
+    "same_minus_hungarian_px": 0.44186057453856975,
+    "non_identity_ratio": 0.175,
+    "pck@5px_per_corner": 0.553125,
+    "pck@10px_per_corner": 0.759375,
+    "pck@15px_per_corner": 0.8515625,
+    "pck@25px_per_corner": 0.9375,
+    "pck@0.1_image_mean_legacy": 0.9625,
+    "top_permutations": [
+      {
+        "perm": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "count": 66,
+        "ratio": 0.825
+      },
+      {
+        "perm": [
+          5,
+          1,
+          2,
+          3,
+          4,
+          0,
+          6,
+          7
+        ],
+        "count": 3,
+        "ratio": 0.0375
+      },
+      {
+        "perm": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          4,
+          6,
+          7
+        ],
+        "count": 2,
+        "ratio": 0.025
+      },
+      {
+        "perm": [
+          4,
+          5,
+          2,
+          3,
+          0,
+          1,
+          6,
+          7
+        ],
+        "count": 1,
+        "ratio": 0.0125
+      },
+      {
+        "perm": [
+          5,
+          1,
+          2,
+          3,
+          0,
+          4,
+          6,
+          7
+        ],
+        "count": 1,
+        "ratio": 0.0125
+      }
+    ]
+  },
+  "real_by_time_split_proposal": {
+    "real_adapt": {
+      "n": 3,
+      "same_id_mean_px": 13.310220092805528,
+      "same_id_median_px": 7.050593503838494,
+      "true_hungarian_mean_px": 11.897734464198438,
+      "same_minus_hungarian_px": 1.4124856286070901,
+      "non_identity_ratio": 0.3333333333333333,
+      "pck@5px_per_corner": 0.25,
+      "pck@10px_per_corner": 0.75,
+      "pck@15px_per_corner": 0.75,
+      "pck@25px_per_corner": 0.7916666666666666,
+      "pck@0.1_image_mean_legacy": 0.6666666666666666,
+      "top_permutations": [
+        {
+          "perm": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "count": 2,
+          "ratio": 0.6666666666666666
+        },
+        {
+          "perm": [
+            0,
+            1,
+            5,
+            3,
+            4,
+            2,
+            6,
+            7
+          ],
+          "count": 1,
+          "ratio": 0.3333333333333333
+        }
+      ]
+    },
+    "real_final": {
+      "n": 4,
+      "same_id_mean_px": 42.321379530638815,
+      "same_id_median_px": 45.50916411610319,
+      "true_hungarian_mean_px": 26.57994988888388,
+      "same_minus_hungarian_px": 15.741429641754934,
+      "non_identity_ratio": 1.0,
+      "pck@5px_per_corner": 0.0625,
+      "pck@10px_per_corner": 0.1875,
+      "pck@15px_per_corner": 0.25,
+      "pck@25px_per_corner": 0.375,
+      "pck@0.1_image_mean_legacy": 0.0,
+      "top_permutations": [
+        {
+          "perm": [
+            3,
+            2,
+            0,
+            1,
+            4,
+            5,
+            7,
+            6
+          ],
+          "count": 1,
+          "ratio": 0.25
+        },
+        {
+          "perm": [
+            0,
+            1,
+            2,
+            7,
+            4,
+            5,
+            6,
+            3
+          ],
+          "count": 1,
+          "ratio": 0.25
+        },
+        {
+          "perm": [
+            3,
+            6,
+            1,
+            2,
+            4,
+            5,
+            7,
+            0
+          ],
+          "count": 1,
+          "ratio": 0.25
+        },
+        {
+          "perm": [
+            3,
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7
+          ],
+          "count": 1,
+          "ratio": 0.25
+        }
+      ]
+    },
+    "real_val": {
+      "n": 1,
+      "same_id_mean_px": 52.787036501796436,
+      "same_id_median_px": 52.787036501796436,
+      "true_hungarian_mean_px": 44.19803849882293,
+      "same_minus_hungarian_px": 8.588998002973504,
+      "non_identity_ratio": 1.0,
+      "pck@5px_per_corner": 0.0,
+      "pck@10px_per_corner": 0.0,
+      "pck@15px_per_corner": 0.125,
+      "pck@25px_per_corner": 0.25,
+      "pck@0.1_image_mean_legacy": 0.0,
+      "top_permutations": [
+        {
+          "perm": [
+            0,
+            6,
+            2,
+            3,
+            1,
+            5,
+            4,
+            7
+          ],
+          "count": 1,
+          "ratio": 1.0
+        }
+      ]
+    }
+  },
+  "note": "real_* here still uses labels that may include guessed occluded corners; treat as diagnostic until ChArUco auto-GT exists."
+}

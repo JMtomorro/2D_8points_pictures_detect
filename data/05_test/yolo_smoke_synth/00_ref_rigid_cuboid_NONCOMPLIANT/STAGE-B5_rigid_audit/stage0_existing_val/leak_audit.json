@@ -1,0 +1,103 @@
+{
+  "n_samples": 38,
+  "n_unique_frames": 19,
+  "split_counts": {
+    "val": 8,
+    "train": 30
+  },
+  "cross_split_same_frame": [
+    {
+      "frame": 28,
+      "splits": [
+        "train",
+        "val"
+      ],
+      "samples": [
+        "real_frame_000028_det0",
+        "real_frame_000028_det1"
+      ]
+    },
+    {
+      "frame": 56,
+      "splits": [
+        "train",
+        "val"
+      ],
+      "samples": [
+        "real_frame_000056_det1",
+        "real_frame_000056_det0"
+      ]
+    },
+    {
+      "frame": 500,
+      "splits": [
+        "train",
+        "val"
+      ],
+      "samples": [
+        "real_frame_000500_det0",
+        "real_frame_000500_det1"
+      ]
+    },
+    {
+      "frame": 1200,
+      "splits": [
+        "train",
+        "val"
+      ],
+      "samples": [
+        "real_frame_001200_det0",
+        "real_frame_001200_det1"
+      ]
+    },
+    {
+      "frame": 2700,
+      "splits": [
+        "train",
+        "val"
+      ],
+      "samples": [
+        "real_frame_002700_det1",
+        "real_frame_002700_det0"
+      ]
+    }
+  ],
+  "multi_crop_in_val": [
+    {
+      "frame": 2493,
+      "n_val": 2,
+      "samples": [
+        "real_frame_002493_full_det0",
+        "real_frame_002493_det0"
+      ]
+    }
+  ],
+  "time_split_proposal": {
+    "real_adapt": [
+      0,
+      28,
+      56,
+      84,
+      112,
+      168,
+      308,
+      500,
+      712,
+      896
+    ],
+    "real_val": [
+      1068,
+      1200,
+      1425,
+      1596,
+      2000,
+      2137
+    ],
+    "real_final": [
+      2493,
+      2576,
+      2700
+    ]
+  },
+  "warning": "Existing train/val splits leak same-frame L/R instances across splits."
+}

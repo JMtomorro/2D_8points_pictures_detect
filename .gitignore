@@ -97,4 +97,7 @@ data/05_test/result/video/*
 # ── 杂项 ──
 *.bak*
 **/Untitled
-论文/Single-Stage_Keypoint-Based_Category-Level.pdf
+
+# ── 刚体长方体历史参考包（实体视频/metrics 可推送；测试视频仍放 00_raw）──
+!data/05_test/yolo_smoke_synth/00_ref_rigid_cuboid_NONCOMPLIANT/
+!data/05_test/yolo_smoke_synth/00_ref_rigid_cuboid_NONCOMPLIANT/**

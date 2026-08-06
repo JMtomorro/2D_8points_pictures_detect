@@ -1,0 +1,298 @@
+{
+  "purpose": "STAGE-B5 push of 0730 rigid-box plan: stage0 audit + stage2 rigid videos + stage3 padding (no calibrated K yet)",
+  "blocked": {
+    "stage1_calibration": "data/00_raw/camera_calibration/ has README only — no ChArUco images/yaml yet",
+    "metric_pose": "cannot claim mm-accurate 6D until real K + auto GT"
+  },
+  "stage0_existing_val8_real": {
+    "corner_heatmap_v2_resnet_b3_real": {
+      "n": 8,
+      "same_id_mean_px": 35.17161350067301,
+      "same_id_median_px": 37.56995803856785,
+      "true_hungarian_mean_px": 22.8093184664328,
+      "non_identity_ratio": 0.5,
+      "pck@10px_per_corner": 0.375,
+      "pck@25px_per_corner": 0.53125
+    },
+    "corner_heatmap_v2_resnet_b3b_geo": {
+      "n": 8,
+      "same_id_mean_px": 32.75040186284603,
+      "same_id_median_px": 37.1140192021143,
+      "true_hungarian_mean_px": 23.276380180869225,
+      "non_identity_ratio": 0.75,
+      "pck@10px_per_corner": 0.375,
+      "pck@25px_per_corner": 0.515625
+    },
+    "corner_heatmap_v2_resnet_glb_b3style": {
+      "n": 8,
+      "same_id_mean_px": 36.94634358269662,
+      "same_id_median_px": 35.044255615991624,
+      "true_hungarian_mean_px": 28.713584729942063,
+      "non_identity_ratio": 0.5,
+      "pck@10px_per_corner": 0.375,
+      "pck@25px_per_corner": 0.5625
+    }
+  },
+  "stage0_all_real_by_time_split": {
+    "COMPARE_B3_B3b_GLB": {},
+    "b3_real_all_real_pred": {
+      "real_adapt": {
+        "n": 22,
+        "same_id_mean_px": 5.022338882198942,
+        "same_id_median_px": 4.684292629153642,
+        "true_hungarian_mean_px": 5.022338882198942,
+        "non_identity_ratio": 0.0,
+        "pck@10px_per_corner": 0.9375,
+        "pck@25px_per_corner": 0.9829545454545454
+      },
+      "real_final": {
+        "n": 5,
+        "same_id_mean_px": 39.064159841574174,
+        "same_id_median_px": 50.06060460883972,
+        "true_hungarian_mean_px": 25.052057638090023,
+        "non_identity_ratio": 0.6,
+        "pck@10px_per_corner": 0.325,
+        "pck@25px_per_corner": 0.45
+      },
+      "real_val": {
+        "n": 11,
+        "same_id_mean_px": 10.291750454665207,
+        "same_id_median_px": 4.300505100613861,
+        "true_hungarian_mean_px": 7.670127794983304,
+        "non_identity_ratio": 0.09090909090909091,
+        "pck@10px_per_corner": 0.8295454545454546,
+        "pck@25px_per_corner": 0.9318181818181818
+      }
+    },
+    "b3b_geo_all_real_pred": {
+      "real_adapt": {
+        "n": 22,
+        "same_id_mean_px": 10.242628197974897,
+        "same_id_median_px": 10.200989804481116,
+        "true_hungarian_mean_px": 10.05001652134666,
+        "non_identity_ratio": 0.045454545454545456,
+        "pck@10px_per_corner": 0.6363636363636364,
+        "pck@25px_per_corner": 0.9318181818181818
+      },
+      "real_final": {
+        "n": 5,
+        "same_id_mean_px": 36.08585407972585,
+        "same_id_median_px": 44.80335915382994,
+        "true_hungarian_mean_px": 23.492710366321905,
+        "non_identity_ratio": 0.8,
+        "pck@10px_per_corner": 0.225,
+        "pck@25px_per_corner": 0.5
+      },
+      "real_val": {
+        "n": 11,
+        "same_id_mean_px": 16.907136776165235,
+        "same_id_median_px": 13.558913452483969,
+        "true_hungarian_mean_px": 16.07895967757072,
+        "non_identity_ratio": 0.18181818181818182,
+        "pck@10px_per_corner": 0.4431818181818182,
+        "pck@25px_per_corner": 0.8295454545454546
+      }
+    },
+    "glb_b3style_all_real_pred": {
+      "real_adapt": {
+        "n": 22,
+        "same_id_mean_px": 6.870981788519998,
+        "same_id_median_px": 6.290498899921264,
+        "true_hungarian_mean_px": 6.870981788519998,
+        "non_identity_ratio": 0.0,
+        "pck@10px_per_corner": 0.7954545454545454,
+        "pck@25px_per_corner": 1.0
+      },
+      "real_final": {
+        "n": 5,
+        "same_id_mean_px": 41.71514357512977,
+        "same_id_median_px": 50.18243370792938,
+        "true_hungarian_mean_px": 32.16454491575262,
+        "non_identity_ratio": 0.6,
+        "pck@10px_per_corner": 0.25,
+        "pck@25px_per_corner": 0.45
+      },
+      "real_val": {
+        "n": 11,
+        "same_id_mean_px": 13.485460968244185,
+        "same_id_median_px": 7.28930348377674,
+        "true_hungarian_mean_px": 11.83918119323048,
+        "non_identity_ratio": 0.09090909090909091,
+        "pck@10px_per_corner": 0.6590909090909091,
+        "pck@25px_per_corner": 0.9318181818181818
+      }
+    },
+    "stage0_all_real": {
+      "real_adapt": {
+        "n": 22,
+        "same_id_mean_px": 6.870981788519998,
+        "same_id_median_px": 6.290498899921264,
+        "true_hungarian_mean_px": 6.870981788519998,
+        "non_identity_ratio": 0.0,
+        "pck@10px_per_corner": 0.7954545454545454,
+        "pck@25px_per_corner": 1.0
+      },
+      "real_final": {
+        "n": 5,
+        "same_id_mean_px": 41.71514357512977,
+        "same_id_median_px": 50.18243370792938,
+        "true_hungarian_mean_px": 32.16454491575262,
+        "non_identity_ratio": 0.6,
+        "pck@10px_per_corner": 0.25,
+        "pck@25px_per_corner": 0.45
+      },
+      "real_val": {
+        "n": 11,
+        "same_id_mean_px": 13.485460968244185,
+        "same_id_median_px": 7.28930348377674,
+        "true_hungarian_mean_px": 11.83918119323048,
+        "non_identity_ratio": 0.09090909090909091,
+        "pck@10px_per_corner": 0.6590909090909091,
+        "pck@25px_per_corner": 0.9318181818181818
+      }
+    }
+  },
+  "stage0_key_findings": [
+    "Original real val(n=8): B3b mean~32.8px but non_identity 75%; not trustworthy for ranking alone.",
+    "All-38 numbers look strong because train/adapt samples dominate — not generalization.",
+    "Leak: same-frame L/R instances cross train/val (see leak_audit.json).",
+    "Use real_val / real_final time splits for ranking once labels are trustworthy."
+  ],
+  "stage2_modes_b3b": {
+    "raw": {
+      "rigid_drawn": 0,
+      "raw_drawn": 465,
+      "gated": 0,
+      "reproj_mean": 45.466262481505794,
+      "reproj_median": 41.474225664138274,
+      "reproj_lt25_rate": 0.16989247311827957,
+      "rot_jump_median_deg": null,
+      "rot_jump_p90_deg": null
+    },
+    "raw_ema": {
+      "rigid_drawn": 0,
+      "raw_drawn": 270,
+      "gated": 195,
+      "reproj_mean": 45.466262481505794,
+      "reproj_median": 41.474225664138274,
+      "reproj_lt25_rate": 0.16989247311827957,
+      "rot_jump_median_deg": null,
+      "rot_jump_p90_deg": null
+    },
+    "rigid": {
+      "rigid_drawn": 465,
+      "raw_drawn": 0,
+      "gated": 0,
+      "reproj_mean": 45.466262481505794,
+      "reproj_median": 41.474225664138274,
+      "reproj_lt25_rate": 0.16989247311827957,
+      "rot_jump_median_deg": 20.580546666555858,
+      "rot_jump_p90_deg": 108.74423683079264
+    },
+    "rigid_gate": {
+      "rigid_drawn": 270,
+      "raw_drawn": 0,
+      "gated": 195,
+      "reproj_mean": 45.466262481505794,
+      "reproj_median": 41.474225664138274,
+      "reproj_lt25_rate": 0.16989247311827957,
+      "rot_jump_median_deg": 14.59381854104515,
+      "rot_jump_p90_deg": 66.3847812524409
+    }
+  },
+  "stage2_glb_vs_b3b_rigid_gate": {
+    "b3b": {
+      "rigid_drawn": 270,
+      "gated": 195,
+      "reproj_mean": 45.466262481505794,
+      "reproj_lt25_rate": 0.16989247311827957,
+      "rot_jump_median_deg": 14.59381854104515,
+      "rot_jump_p90_deg": 66.3847812524409
+    },
+    "glb": {
+      "rigid_drawn": 305,
+      "gated": 160,
+      "reproj_mean": 39.19230923094665,
+      "reproj_lt25_rate": 0.34838709677419355,
+      "rot_jump_median_deg": 8.632836367651317,
+      "rot_jump_p90_deg": 26.614184279971525
+    }
+  },
+  "stage3_padding_ablation_b3b_rigid_gate": {
+    "1.00": {
+      "crop_padding": 1.0,
+      "rigid_drawn": 240,
+      "gated": 225,
+      "reproj_mean": 46.22915590466567,
+      "reproj_median": 44.49545306298508,
+      "reproj_lt25_rate": 0.13978494623655913,
+      "rot_jump_median_deg": 22.191294609988354,
+      "rot_jump_p90_deg": 128.88653286658842,
+      "score": -0.5544853063323503
+    },
+    "1.10": {
+      "crop_padding": 1.1,
+      "rigid_drawn": 236,
+      "gated": 229,
+      "reproj_mean": 46.59867713493272,
+      "reproj_median": 44.69772815663805,
+      "reproj_lt25_rate": 0.15698924731182795,
+      "rot_jump_median_deg": 16.96411899391208,
+      "rot_jump_p90_deg": 87.46177468508368,
+      "score": 7.299658528420244
+    },
+    "1.15": {
+      "crop_padding": 1.15,
+      "rigid_drawn": 254,
+      "gated": 211,
+      "reproj_mean": 46.193072342845895,
+      "reproj_median": 42.77907745411747,
+      "reproj_lt25_rate": 0.18064516129032257,
+      "rot_jump_median_deg": 15.59128840262672,
+      "rot_jump_p90_deg": 64.86500711886148,
+      "score": 13.414765061203035
+    },
+    "1.20": {
+      "crop_padding": 1.2,
+      "rigid_drawn": 255,
+      "gated": 210,
+      "reproj_mean": 45.40394886529539,
+      "reproj_median": 42.735958307511844,
+      "reproj_lt25_rate": 0.18494623655913978,
+      "rot_jump_median_deg": 14.496358742323832,
+      "rot_jump_p90_deg": 41.629985320348524,
+      "score": 17.3501258578617
+    },
+    "1.35": {
+      "crop_padding": 1.35,
+      "rigid_drawn": 270,
+      "gated": 195,
+      "reproj_mean": 45.466262481505794,
+      "reproj_median": 41.474225664138274,
+      "reproj_lt25_rate": 0.16989247311827957,
+      "rot_jump_median_deg": 14.59381854104515,
+      "rot_jump_p90_deg": 66.3847812524409,
+      "score": 12.43153012396182
+    }
+  },
+  "recommended_padding_under_current_proxy": "1.20",
+  "verdict": [
+    "Rigid projection removes non-cuboid wireframe twists by construction (stage2 shape goal met).",
+    "Pose still jumps (rot_jump p90 often large) — identity/accuracy not solved; gate hides many frames.",
+    "Full-frame diagnostic K raises self-reproj vs old crop-K (~45 vs ~30); do not compare across K families.",
+    "Padding proxy currently prefers 1.20; re-decide after real GT.",
+    "Next blocker is stage1: calibrate head_left + ChArUco auto GT before BB8-v3 training."
+  ],
+  "outputs": {
+    "stage_dir": "data/05_test/stages/STAGE-B5_rigid_audit",
+    "outer_videos": [
+      "VIEW_B5_raw_corners.mp4",
+      "VIEW_B5_rigid_box.mp4",
+      "VIEW_B5_rigid_gate.mp4",
+      "VIEW_B5_glb_rigid_gate.mp4",
+      "VIEW_B5_rigid_gate_pad1.20.mp4"
+    ],
+    "montage": "VIEW_B5_raw_vs_rigid_montage.jpg",
+    "compare_json": "COMPARE_B5_stage0_2_3_rigid_plan.json"
+  }
+}

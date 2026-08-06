@@ -1,0 +1,16 @@
+{
+  "purpose": "STAGE-B4b dual-hand video cube wireframe + light EMA",
+  "video": "data/00_raw/test_video/head_left_rgb_raw.mp4",
+  "output": "data/05_test/glb_b3style_dualhand_cube_overlay.mp4",
+  "codec": "h264/avc1",
+  "detector": "data/04_train/yolo_action4_b1c_mix/weights/best.pt",
+  "corner_ckpt": "data/04_train/corner_heatmap_v2_resnet_glb_b3style/best.pt",
+  "processed_frames": 240,
+  "frames_with_det": 238,
+  "meshes_drawn": 416,
+  "gated_high_reproj": 49,
+  "reproj_mean": 30.334092264949607,
+  "reproj_median": 27.926404420798523,
+  "reproj_lt25_rate": 0.3849462365591398,
+  "warning": "Absolute pose uses diagnostic crop K until B2 calibration."
+}

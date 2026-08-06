@@ -1,0 +1,280 @@
+{
+  "predictions": "data/05_test/stages/STAGE-B5_rigid_audit/stage0_all_real/b3_real_all_real_pred.jsonl",
+  "mixed_all": {
+    "n": 38,
+    "same_id_mean_px": 11.02688183204118,
+    "same_id_median_px": 4.684292629153642,
+    "true_hungarian_mean_px": 8.424293403780084,
+    "same_minus_hungarian_px": 2.6025884282610967,
+    "non_identity_ratio": 0.10526315789473684,
+    "pck@5px_per_corner": 0.5657894736842105,
+    "pck@10px_per_corner": 0.8256578947368421,
+    "pck@15px_per_corner": 0.875,
+    "pck@25px_per_corner": 0.8980263157894737,
+    "pck@0.1_image_mean_legacy": 0.8947368421052632,
+    "top_permutations": [
+      {
+        "perm": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "count": 34,
+        "ratio": 0.8947368421052632
+      },
+      {
+        "perm": [
+          3,
+          2,
+          1,
+          0,
+          7,
+          5,
+          4,
+          6
+        ],
+        "count": 2,
+        "ratio": 0.05263157894736842
+      },
+      {
+        "perm": [
+          3,
+          0,
+          1,
+          2,
+          5,
+          4,
+          6,
+          7
+        ],
+        "count": 1,
+        "ratio": 0.02631578947368421
+      },
+      {
+        "perm": [
+          1,
+          5,
+          2,
+          3,
+          4,
+          6,
+          7,
+          0
+        ],
+        "count": 1,
+        "ratio": 0.02631578947368421
+      }
+    ]
+  },
+  "real": {
+    "n": 38,
+    "same_id_mean_px": 11.02688183204118,
+    "same_id_median_px": 4.684292629153642,
+    "true_hungarian_mean_px": 8.424293403780084,
+    "same_minus_hungarian_px": 2.6025884282610967,
+    "non_identity_ratio": 0.10526315789473684,
+    "pck@5px_per_corner": 0.5657894736842105,
+    "pck@10px_per_corner": 0.8256578947368421,
+    "pck@15px_per_corner": 0.875,
+    "pck@25px_per_corner": 0.8980263157894737,
+    "pck@0.1_image_mean_legacy": 0.8947368421052632,
+    "top_permutations": [
+      {
+        "perm": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "count": 34,
+        "ratio": 0.8947368421052632
+      },
+      {
+        "perm": [
+          3,
+          2,
+          1,
+          0,
+          7,
+          5,
+          4,
+          6
+        ],
+        "count": 2,
+        "ratio": 0.05263157894736842
+      },
+      {
+        "perm": [
+          3,
+          0,
+          1,
+          2,
+          5,
+          4,
+          6,
+          7
+        ],
+        "count": 1,
+        "ratio": 0.02631578947368421
+      },
+      {
+        "perm": [
+          1,
+          5,
+          2,
+          3,
+          4,
+          6,
+          7,
+          0
+        ],
+        "count": 1,
+        "ratio": 0.02631578947368421
+      }
+    ]
+  },
+  "synth": {
+    "n": 0
+  },
+  "real_by_time_split_proposal": {
+    "real_adapt": {
+      "n": 22,
+      "same_id_mean_px": 5.022338882198942,
+      "same_id_median_px": 4.684292629153642,
+      "true_hungarian_mean_px": 5.022338882198942,
+      "same_minus_hungarian_px": 0.0,
+      "non_identity_ratio": 0.0,
+      "pck@5px_per_corner": 0.625,
+      "pck@10px_per_corner": 0.9375,
+      "pck@15px_per_corner": 0.9659090909090909,
+      "pck@25px_per_corner": 0.9829545454545454,
+      "pck@0.1_image_mean_legacy": 1.0,
+      "top_permutations": [
+        {
+          "perm": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "count": 22,
+          "ratio": 1.0
+        }
+      ]
+    },
+    "real_final": {
+      "n": 5,
+      "same_id_mean_px": 39.064159841574174,
+      "same_id_median_px": 50.06060460883972,
+      "true_hungarian_mean_px": 25.052057638090023,
+      "same_minus_hungarian_px": 14.012102203484151,
+      "non_identity_ratio": 0.6,
+      "pck@5px_per_corner": 0.2,
+      "pck@10px_per_corner": 0.325,
+      "pck@15px_per_corner": 0.4,
+      "pck@25px_per_corner": 0.45,
+      "pck@0.1_image_mean_legacy": 0.4,
+      "top_permutations": [
+        {
+          "perm": [
+            3,
+            2,
+            1,
+            0,
+            7,
+            5,
+            4,
+            6
+          ],
+          "count": 2,
+          "ratio": 0.4
+        },
+        {
+          "perm": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "count": 2,
+          "ratio": 0.4
+        },
+        {
+          "perm": [
+            3,
+            0,
+            1,
+            2,
+            5,
+            4,
+            6,
+            7
+          ],
+          "count": 1,
+          "ratio": 0.2
+        }
+      ]
+    },
+    "real_val": {
+      "n": 11,
+      "same_id_mean_px": 10.291750454665207,
+      "same_id_median_px": 4.300505100613861,
+      "true_hungarian_mean_px": 7.670127794983304,
+      "same_minus_hungarian_px": 2.6216226596819032,
+      "non_identity_ratio": 0.09090909090909091,
+      "pck@5px_per_corner": 0.6136363636363636,
+      "pck@10px_per_corner": 0.8295454545454546,
+      "pck@15px_per_corner": 0.9090909090909091,
+      "pck@25px_per_corner": 0.9318181818181818,
+      "pck@0.1_image_mean_legacy": 0.9090909090909091,
+      "top_permutations": [
+        {
+          "perm": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "count": 10,
+          "ratio": 0.9090909090909091
+        },
+        {
+          "perm": [
+            1,
+            5,
+            2,
+            3,
+            4,
+            6,
+            7,
+            0
+          ],
+          "count": 1,
+          "ratio": 0.09090909090909091
+        }
+      ]
+    }
+  },
+  "note": "real_* here still uses labels that may include guessed occluded corners; treat as diagnostic until ChArUco auto-GT exists."
+}

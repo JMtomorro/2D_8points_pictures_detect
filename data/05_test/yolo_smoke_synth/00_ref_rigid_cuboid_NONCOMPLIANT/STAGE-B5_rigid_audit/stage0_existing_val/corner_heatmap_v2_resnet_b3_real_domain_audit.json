@@ -1,0 +1,362 @@
+{
+  "predictions": "data/04_train/corner_heatmap_v2_resnet_b3_real/val_predictions.jsonl",
+  "mixed_all": {
+    "n": 88,
+    "same_id_mean_px": 10.091216859609615,
+    "same_id_median_px": 6.451144820005264,
+    "true_hungarian_mean_px": 8.630733095357654,
+    "same_minus_hungarian_px": 1.4604837642519612,
+    "non_identity_ratio": 0.125,
+    "pck@5px_per_corner": 0.5411931818181818,
+    "pck@10px_per_corner": 0.7542613636363636,
+    "pck@15px_per_corner": 0.8536931818181818,
+    "pck@25px_per_corner": 0.9161931818181818,
+    "pck@0.1_image_mean_legacy": 0.9204545454545454,
+    "top_permutations": [
+      {
+        "perm": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "count": 77,
+        "ratio": 0.875
+      },
+      {
+        "perm": [
+          3,
+          2,
+          1,
+          0,
+          7,
+          5,
+          4,
+          6
+        ],
+        "count": 2,
+        "ratio": 0.022727272727272728
+      },
+      {
+        "perm": [
+          0,
+          1,
+          6,
+          3,
+          4,
+          5,
+          2,
+          7
+        ],
+        "count": 2,
+        "ratio": 0.022727272727272728
+      },
+      {
+        "perm": [
+          3,
+          0,
+          1,
+          2,
+          5,
+          4,
+          6,
+          7
+        ],
+        "count": 1,
+        "ratio": 0.011363636363636364
+      },
+      {
+        "perm": [
+          1,
+          5,
+          2,
+          3,
+          4,
+          6,
+          7,
+          0
+        ],
+        "count": 1,
+        "ratio": 0.011363636363636364
+      }
+    ]
+  },
+  "real": {
+    "n": 8,
+    "same_id_mean_px": 35.17161350067301,
+    "same_id_median_px": 37.56995803856785,
+    "true_hungarian_mean_px": 22.8093184664328,
+    "same_minus_hungarian_px": 12.362295034240212,
+    "non_identity_ratio": 0.5,
+    "pck@5px_per_corner": 0.1875,
+    "pck@10px_per_corner": 0.375,
+    "pck@15px_per_corner": 0.453125,
+    "pck@25px_per_corner": 0.53125,
+    "pck@0.1_image_mean_legacy": 0.5,
+    "top_permutations": [
+      {
+        "perm": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "count": 4,
+        "ratio": 0.5
+      },
+      {
+        "perm": [
+          3,
+          2,
+          1,
+          0,
+          7,
+          5,
+          4,
+          6
+        ],
+        "count": 2,
+        "ratio": 0.25
+      },
+      {
+        "perm": [
+          3,
+          0,
+          1,
+          2,
+          5,
+          4,
+          6,
+          7
+        ],
+        "count": 1,
+        "ratio": 0.125
+      },
+      {
+        "perm": [
+          1,
+          5,
+          2,
+          3,
+          4,
+          6,
+          7,
+          0
+        ],
+        "count": 1,
+        "ratio": 0.125
+      }
+    ]
+  },
+  "synth": {
+    "n": 80,
+    "same_id_mean_px": 7.583177195503277,
+    "same_id_median_px": 6.003415659519148,
+    "true_hungarian_mean_px": 7.212874558250138,
+    "same_minus_hungarian_px": 0.37030263725313883,
+    "non_identity_ratio": 0.0875,
+    "pck@5px_per_corner": 0.5765625,
+    "pck@10px_per_corner": 0.7921875,
+    "pck@15px_per_corner": 0.89375,
+    "pck@25px_per_corner": 0.9546875,
+    "pck@0.1_image_mean_legacy": 0.9625,
+    "top_permutations": [
+      {
+        "perm": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "count": 73,
+        "ratio": 0.9125
+      },
+      {
+        "perm": [
+          0,
+          1,
+          6,
+          3,
+          4,
+          5,
+          2,
+          7
+        ],
+        "count": 2,
+        "ratio": 0.025
+      },
+      {
+        "perm": [
+          4,
+          1,
+          2,
+          3,
+          0,
+          5,
+          6,
+          7
+        ],
+        "count": 1,
+        "ratio": 0.0125
+      },
+      {
+        "perm": [
+          0,
+          5,
+          2,
+          3,
+          4,
+          1,
+          6,
+          7
+        ],
+        "count": 1,
+        "ratio": 0.0125
+      },
+      {
+        "perm": [
+          0,
+          1,
+          6,
+          7,
+          4,
+          5,
+          2,
+          3
+        ],
+        "count": 1,
+        "ratio": 0.0125
+      }
+    ]
+  },
+  "real_by_time_split_proposal": {
+    "real_adapt": {
+      "n": 3,
+      "same_id_mean_px": 7.95280421206754,
+      "same_id_median_px": 4.941490403862687,
+      "true_hungarian_mean_px": 7.95280421206754,
+      "same_minus_hungarian_px": 0.0,
+      "non_identity_ratio": 0.0,
+      "pck@5px_per_corner": 0.4166666666666667,
+      "pck@10px_per_corner": 0.7916666666666666,
+      "pck@15px_per_corner": 0.8333333333333334,
+      "pck@25px_per_corner": 0.9166666666666666,
+      "pck@0.1_image_mean_legacy": 1.0,
+      "top_permutations": [
+        {
+          "perm": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "count": 3,
+          "ratio": 1.0
+        }
+      ]
+    },
+    "real_final": {
+      "n": 4,
+      "same_id_mean_px": 47.79154012144475,
+      "same_id_median_px": 54.00577894937625,
+      "true_hungarian_mean_px": 30.27641236708956,
+      "same_minus_hungarian_px": 17.515127754355188,
+      "non_identity_ratio": 0.75,
+      "pck@5px_per_corner": 0.0625,
+      "pck@10px_per_corner": 0.15625,
+      "pck@15px_per_corner": 0.25,
+      "pck@25px_per_corner": 0.3125,
+      "pck@0.1_image_mean_legacy": 0.25,
+      "top_permutations": [
+        {
+          "perm": [
+            3,
+            2,
+            1,
+            0,
+            7,
+            5,
+            4,
+            6
+          ],
+          "count": 2,
+          "ratio": 0.5
+        },
+        {
+          "perm": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "count": 1,
+          "ratio": 0.25
+        },
+        {
+          "perm": [
+            3,
+            0,
+            1,
+            2,
+            5,
+            4,
+            6,
+            7
+          ],
+          "count": 1,
+          "ratio": 0.25
+        }
+      ]
+    },
+    "real_val": {
+      "n": 1,
+      "same_id_mean_px": 66.34833488340249,
+      "same_id_median_px": 66.34833488340249,
+      "true_hungarian_mean_px": 37.51048562690153,
+      "same_minus_hungarian_px": 28.83784925650096,
+      "non_identity_ratio": 1.0,
+      "pck@5px_per_corner": 0.0,
+      "pck@10px_per_corner": 0.0,
+      "pck@15px_per_corner": 0.125,
+      "pck@25px_per_corner": 0.25,
+      "pck@0.1_image_mean_legacy": 0.0,
+      "top_permutations": [
+        {
+          "perm": [
+            1,
+            5,
+            2,
+            3,
+            4,
+            6,
+            7,
+            0
+          ],
+          "count": 1,
+          "ratio": 1.0
+        }
+      ]
+    }
+  },
+  "note": "real_* here still uses labels that may include guessed occluded corners; treat as diagnostic until ChArUco auto-GT exists."
+}

@@ -1,0 +1,874 @@
+{
+  "purpose": "Stage-0 real/synth split audit with true Hungarian",
+  "models": {
+    "corner_heatmap_v2_resnet_b3_real": {
+      "real": {
+        "n": 8,
+        "same_id_mean_px": 35.17161350067301,
+        "same_id_median_px": 37.56995803856785,
+        "true_hungarian_mean_px": 22.8093184664328,
+        "same_minus_hungarian_px": 12.362295034240212,
+        "non_identity_ratio": 0.5,
+        "pck@5px_per_corner": 0.1875,
+        "pck@10px_per_corner": 0.375,
+        "pck@15px_per_corner": 0.453125,
+        "pck@25px_per_corner": 0.53125,
+        "pck@0.1_image_mean_legacy": 0.5,
+        "top_permutations": [
+          {
+            "perm": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "count": 4,
+            "ratio": 0.5
+          },
+          {
+            "perm": [
+              3,
+              2,
+              1,
+              0,
+              7,
+              5,
+              4,
+              6
+            ],
+            "count": 2,
+            "ratio": 0.25
+          },
+          {
+            "perm": [
+              3,
+              0,
+              1,
+              2,
+              5,
+              4,
+              6,
+              7
+            ],
+            "count": 1,
+            "ratio": 0.125
+          },
+          {
+            "perm": [
+              1,
+              5,
+              2,
+              3,
+              4,
+              6,
+              7,
+              0
+            ],
+            "count": 1,
+            "ratio": 0.125
+          }
+        ]
+      },
+      "synth": {
+        "n": 80,
+        "same_id_mean_px": 7.583177195503277,
+        "same_id_median_px": 6.003415659519148,
+        "true_hungarian_mean_px": 7.212874558250138,
+        "same_minus_hungarian_px": 0.37030263725313883,
+        "non_identity_ratio": 0.0875,
+        "pck@5px_per_corner": 0.5765625,
+        "pck@10px_per_corner": 0.7921875,
+        "pck@15px_per_corner": 0.89375,
+        "pck@25px_per_corner": 0.9546875,
+        "pck@0.1_image_mean_legacy": 0.9625,
+        "top_permutations": [
+          {
+            "perm": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "count": 73,
+            "ratio": 0.9125
+          },
+          {
+            "perm": [
+              0,
+              1,
+              6,
+              3,
+              4,
+              5,
+              2,
+              7
+            ],
+            "count": 2,
+            "ratio": 0.025
+          },
+          {
+            "perm": [
+              4,
+              1,
+              2,
+              3,
+              0,
+              5,
+              6,
+              7
+            ],
+            "count": 1,
+            "ratio": 0.0125
+          },
+          {
+            "perm": [
+              0,
+              5,
+              2,
+              3,
+              4,
+              1,
+              6,
+              7
+            ],
+            "count": 1,
+            "ratio": 0.0125
+          },
+          {
+            "perm": [
+              0,
+              1,
+              6,
+              7,
+              4,
+              5,
+              2,
+              3
+            ],
+            "count": 1,
+            "ratio": 0.0125
+          }
+        ]
+      },
+      "mixed_all": {
+        "n": 88,
+        "same_id_mean_px": 10.091216859609615,
+        "same_id_median_px": 6.451144820005264,
+        "true_hungarian_mean_px": 8.630733095357654,
+        "same_minus_hungarian_px": 1.4604837642519612,
+        "non_identity_ratio": 0.125,
+        "pck@5px_per_corner": 0.5411931818181818,
+        "pck@10px_per_corner": 0.7542613636363636,
+        "pck@15px_per_corner": 0.8536931818181818,
+        "pck@25px_per_corner": 0.9161931818181818,
+        "pck@0.1_image_mean_legacy": 0.9204545454545454,
+        "top_permutations": [
+          {
+            "perm": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "count": 77,
+            "ratio": 0.875
+          },
+          {
+            "perm": [
+              3,
+              2,
+              1,
+              0,
+              7,
+              5,
+              4,
+              6
+            ],
+            "count": 2,
+            "ratio": 0.022727272727272728
+          },
+          {
+            "perm": [
+              0,
+              1,
+              6,
+              3,
+              4,
+              5,
+              2,
+              7
+            ],
+            "count": 2,
+            "ratio": 0.022727272727272728
+          },
+          {
+            "perm": [
+              3,
+              0,
+              1,
+              2,
+              5,
+              4,
+              6,
+              7
+            ],
+            "count": 1,
+            "ratio": 0.011363636363636364
+          },
+          {
+            "perm": [
+              1,
+              5,
+              2,
+              3,
+              4,
+              6,
+              7,
+              0
+            ],
+            "count": 1,
+            "ratio": 0.011363636363636364
+          }
+        ]
+      }
+    },
+    "corner_heatmap_v2_resnet_b3b_geo": {
+      "real": {
+        "n": 8,
+        "same_id_mean_px": 32.75040186284603,
+        "same_id_median_px": 37.1140192021143,
+        "true_hungarian_mean_px": 23.276380180869225,
+        "same_minus_hungarian_px": 9.474021681976808,
+        "non_identity_ratio": 0.75,
+        "pck@5px_per_corner": 0.125,
+        "pck@10px_per_corner": 0.375,
+        "pck@15px_per_corner": 0.421875,
+        "pck@25px_per_corner": 0.515625,
+        "pck@0.1_image_mean_legacy": 0.25,
+        "top_permutations": [
+          {
+            "perm": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "count": 2,
+            "ratio": 0.25
+          },
+          {
+            "perm": [
+              3,
+              2,
+              0,
+              1,
+              4,
+              5,
+              7,
+              6
+            ],
+            "count": 1,
+            "ratio": 0.125
+          },
+          {
+            "perm": [
+              0,
+              1,
+              2,
+              7,
+              4,
+              5,
+              6,
+              3
+            ],
+            "count": 1,
+            "ratio": 0.125
+          },
+          {
+            "perm": [
+              3,
+              6,
+              1,
+              2,
+              4,
+              5,
+              7,
+              0
+            ],
+            "count": 1,
+            "ratio": 0.125
+          },
+          {
+            "perm": [
+              3,
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7
+            ],
+            "count": 1,
+            "ratio": 0.125
+          }
+        ]
+      },
+      "synth": {
+        "n": 80,
+        "same_id_mean_px": 8.403154012862228,
+        "same_id_median_px": 6.806598720459862,
+        "true_hungarian_mean_px": 7.961293438323658,
+        "same_minus_hungarian_px": 0.44186057453856975,
+        "non_identity_ratio": 0.175,
+        "pck@5px_per_corner": 0.553125,
+        "pck@10px_per_corner": 0.759375,
+        "pck@15px_per_corner": 0.8515625,
+        "pck@25px_per_corner": 0.9375,
+        "pck@0.1_image_mean_legacy": 0.9625,
+        "top_permutations": [
+          {
+            "perm": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "count": 66,
+            "ratio": 0.825
+          },
+          {
+            "perm": [
+              5,
+              1,
+              2,
+              3,
+              4,
+              0,
+              6,
+              7
+            ],
+            "count": 3,
+            "ratio": 0.0375
+          },
+          {
+            "perm": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              4,
+              6,
+              7
+            ],
+            "count": 2,
+            "ratio": 0.025
+          },
+          {
+            "perm": [
+              4,
+              5,
+              2,
+              3,
+              0,
+              1,
+              6,
+              7
+            ],
+            "count": 1,
+            "ratio": 0.0125
+          },
+          {
+            "perm": [
+              5,
+              1,
+              2,
+              3,
+              0,
+              4,
+              6,
+              7
+            ],
+            "count": 1,
+            "ratio": 0.0125
+          }
+        ]
+      },
+      "mixed_all": {
+        "n": 88,
+        "same_id_mean_px": 10.616540181042573,
+        "same_id_median_px": 6.99619955838525,
+        "true_hungarian_mean_px": 9.353574051282346,
+        "same_minus_hungarian_px": 1.262966129760228,
+        "non_identity_ratio": 0.22727272727272727,
+        "pck@5px_per_corner": 0.5142045454545454,
+        "pck@10px_per_corner": 0.7244318181818182,
+        "pck@15px_per_corner": 0.8125,
+        "pck@25px_per_corner": 0.8991477272727273,
+        "pck@0.1_image_mean_legacy": 0.8977272727272727,
+        "top_permutations": [
+          {
+            "perm": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "count": 68,
+            "ratio": 0.7727272727272727
+          },
+          {
+            "perm": [
+              5,
+              1,
+              2,
+              3,
+              4,
+              0,
+              6,
+              7
+            ],
+            "count": 3,
+            "ratio": 0.03409090909090909
+          },
+          {
+            "perm": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              4,
+              6,
+              7
+            ],
+            "count": 2,
+            "ratio": 0.022727272727272728
+          },
+          {
+            "perm": [
+              3,
+              2,
+              0,
+              1,
+              4,
+              5,
+              7,
+              6
+            ],
+            "count": 1,
+            "ratio": 0.011363636363636364
+          },
+          {
+            "perm": [
+              0,
+              1,
+              2,
+              7,
+              4,
+              5,
+              6,
+              3
+            ],
+            "count": 1,
+            "ratio": 0.011363636363636364
+          }
+        ]
+      }
+    },
+    "corner_heatmap_v2_resnet_glb_b3style": {
+      "real": {
+        "n": 8,
+        "same_id_mean_px": 36.94634358269662,
+        "same_id_median_px": 35.044255615991624,
+        "true_hungarian_mean_px": 28.713584729942063,
+        "same_minus_hungarian_px": 8.232758852754557,
+        "non_identity_ratio": 0.5,
+        "pck@5px_per_corner": 0.1875,
+        "pck@10px_per_corner": 0.375,
+        "pck@15px_per_corner": 0.484375,
+        "pck@25px_per_corner": 0.5625,
+        "pck@0.1_image_mean_legacy": 0.5,
+        "top_permutations": [
+          {
+            "perm": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "count": 4,
+            "ratio": 0.5
+          },
+          {
+            "perm": [
+              3,
+              0,
+              2,
+              1,
+              7,
+              4,
+              6,
+              5
+            ],
+            "count": 1,
+            "ratio": 0.125
+          },
+          {
+            "perm": [
+              3,
+              0,
+              1,
+              2,
+              7,
+              4,
+              6,
+              5
+            ],
+            "count": 1,
+            "ratio": 0.125
+          },
+          {
+            "perm": [
+              3,
+              6,
+              1,
+              2,
+              4,
+              7,
+              0,
+              5
+            ],
+            "count": 1,
+            "ratio": 0.125
+          },
+          {
+            "perm": [
+              6,
+              5,
+              3,
+              2,
+              4,
+              1,
+              0,
+              7
+            ],
+            "count": 1,
+            "ratio": 0.125
+          }
+        ]
+      },
+      "synth": {
+        "n": 80,
+        "same_id_mean_px": 42.080774182007744,
+        "same_id_median_px": 29.011838686636967,
+        "true_hungarian_mean_px": 22.057918450480845,
+        "same_minus_hungarian_px": 20.0228557315269,
+        "non_identity_ratio": 0.775,
+        "pck@5px_per_corner": 0.175,
+        "pck@10px_per_corner": 0.3921875,
+        "pck@15px_per_corner": 0.49375,
+        "pck@25px_per_corner": 0.5828125,
+        "pck@0.1_image_mean_legacy": 0.4375,
+        "top_permutations": [
+          {
+            "perm": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "count": 18,
+            "ratio": 0.225
+          },
+          {
+            "perm": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              7,
+              6
+            ],
+            "count": 5,
+            "ratio": 0.0625
+          },
+          {
+            "perm": [
+              0,
+              1,
+              2,
+              6,
+              4,
+              5,
+              3,
+              7
+            ],
+            "count": 3,
+            "ratio": 0.0375
+          },
+          {
+            "perm": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              4,
+              6,
+              7
+            ],
+            "count": 2,
+            "ratio": 0.025
+          },
+          {
+            "perm": [
+              0,
+              1,
+              2,
+              7,
+              4,
+              5,
+              6,
+              3
+            ],
+            "count": 2,
+            "ratio": 0.025
+          }
+        ]
+      },
+      "mixed_all": {
+        "n": 88,
+        "same_id_mean_px": 41.61400776388855,
+        "same_id_median_px": 29.011838686636967,
+        "true_hungarian_mean_px": 22.662979021340956,
+        "same_minus_hungarian_px": 18.951028742547596,
+        "non_identity_ratio": 0.75,
+        "pck@5px_per_corner": 0.17613636363636365,
+        "pck@10px_per_corner": 0.390625,
+        "pck@15px_per_corner": 0.4928977272727273,
+        "pck@25px_per_corner": 0.5809659090909091,
+        "pck@0.1_image_mean_legacy": 0.4431818181818182,
+        "top_permutations": [
+          {
+            "perm": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "count": 22,
+            "ratio": 0.25
+          },
+          {
+            "perm": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              7,
+              6
+            ],
+            "count": 5,
+            "ratio": 0.056818181818181816
+          },
+          {
+            "perm": [
+              0,
+              1,
+              2,
+              6,
+              4,
+              5,
+              3,
+              7
+            ],
+            "count": 3,
+            "ratio": 0.03409090909090909
+          },
+          {
+            "perm": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              4,
+              6,
+              7
+            ],
+            "count": 2,
+            "ratio": 0.022727272727272728
+          },
+          {
+            "perm": [
+              0,
+              1,
+              2,
+              7,
+              4,
+              5,
+              6,
+              3
+            ],
+            "count": 2,
+            "ratio": 0.022727272727272728
+          }
+        ]
+      }
+    }
+  },
+  "leak_audit": {
+    "n_samples": 38,
+    "n_unique_frames": 19,
+    "split_counts": {
+      "val": 8,
+      "train": 30
+    },
+    "cross_split_same_frame": [
+      {
+        "frame": 28,
+        "splits": [
+          "train",
+          "val"
+        ],
+        "samples": [
+          "real_frame_000028_det0",
+          "real_frame_000028_det1"
+        ]
+      },
+      {
+        "frame": 56,
+        "splits": [
+          "train",
+          "val"
+        ],
+        "samples": [
+          "real_frame_000056_det1",
+          "real_frame_000056_det0"
+        ]
+      },
+      {
+        "frame": 500,
+        "splits": [
+          "train",
+          "val"
+        ],
+        "samples": [
+          "real_frame_000500_det0",
+          "real_frame_000500_det1"
+        ]
+      },
+      {
+        "frame": 1200,
+        "splits": [
+          "train",
+          "val"
+        ],
+        "samples": [
+          "real_frame_001200_det0",
+          "real_frame_001200_det1"
+        ]
+      },
+      {
+        "frame": 2700,
+        "splits": [
+          "train",
+          "val"
+        ],
+        "samples": [
+          "real_frame_002700_det1",
+          "real_frame_002700_det0"
+        ]
+      }
+    ],
+    "multi_crop_in_val": [
+      {
+        "frame": 2493,
+        "n_val": 2,
+        "samples": [
+          "real_frame_002493_full_det0",
+          "real_frame_002493_det0"
+        ]
+      }
+    ],
+    "time_split_proposal": {
+      "real_adapt": [
+        0,
+        28,
+        56,
+        84,
+        112,
+        168,
+        308,
+        500,
+        712,
+        896
+      ],
+      "real_val": [
+        1068,
+        1200,
+        1425,
+        1596,
+        2000,
+        2137
+      ],
+      "real_final": [
+        2493,
+        2576,
+        2700
+      ]
+    },
+    "warning": "Existing train/val splits leak same-frame L/R instances across splits."
+  },
+  "time_split_manifest": {
+    "path": "data/05_test/stages/STAGE-B5_rigid_audit/stage0_existing_val/real_corner_time_split_manifest.jsonl",
+    "counts": {
+      "real_final": 5,
+      "real_adapt": 22,
+      "real_val": 11
+    }
+  },
+  "selection_rule": "Prefer real_val same_id_mean + non_identity; use synth only as guardrail. Do not rank models by mixed summary.json."
+}

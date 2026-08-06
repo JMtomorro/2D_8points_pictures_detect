@@ -1,0 +1,1 @@
+../../../../scripts/05_test/infer_crop_pose.py

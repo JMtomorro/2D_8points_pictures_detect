@@ -1,0 +1,1 @@
+../../../../scripts/05_test/geo_assign_corners.py

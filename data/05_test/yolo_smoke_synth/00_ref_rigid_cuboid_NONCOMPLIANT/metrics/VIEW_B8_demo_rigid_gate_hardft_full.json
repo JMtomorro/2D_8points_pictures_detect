@@ -1,0 +1,54 @@
+{
+  "purpose": "Stage-2 rigid BB8 projection vs raw-corner wiring",
+  "mode": "rigid_gate",
+  "video": "data/00_raw/test_video/head_left_rgb_raw.mp4",
+  "output": "data/05_test/VIEW_B8_demo_rigid_gate_hardft_full.mp4",
+  "codec": "h264/avc1",
+  "detector": "data/04_train/yolo_action4_b1c_mix/weights/best.pt",
+  "corner_ckpt": "data/04_train/corner_heatmap_v3_b8_hard_pad120/best.pt",
+  "corner_heatmap_size": 64,
+  "corner_decoder": "local_softargmax",
+  "crop_padding": 1.2,
+  "K_source": "diagnostic_fullframe_placeholder",
+  "K": [
+    [
+      3045.0,
+      0.0,
+      1623.5
+    ],
+    [
+      0.0,
+      3080.0,
+      1231.5
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "D": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "processed_frames": 1425,
+  "frames_with_det": 1419,
+  "rigid_drawn": 1856,
+  "raw_drawn": 0,
+  "gated": 896,
+  "pnp_fail": 0,
+  "held_drawn": 0,
+  "innovation_rejected": 0,
+  "reproj_mean": 39.74427677746017,
+  "reproj_median": 35.31555945406647,
+  "reproj_lt25_rate": 0.2616279069767442,
+  "rot_jump_median_deg": 12.674845034748817,
+  "rot_jump_p90_deg": 36.551999032327934,
+  "pose_ema": null,
+  "rot_gate_deg": null,
+  "hold_frames": null,
+  "warning": "reproj is self-consistency residual under the chosen K/D; not a metric pose accuracy claim unless K is validated/official."
+}

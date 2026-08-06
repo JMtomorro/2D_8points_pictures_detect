@@ -1,0 +1,40 @@
+{
+  "purpose": "Stage-2 rigid BB8 projection vs raw-corner wiring",
+  "mode": "rigid_gate",
+  "video": "data/00_raw/test_video/head_left_rgb_raw.mp4",
+  "output": "data/05_test/stages/STAGE-B5_rigid_audit/video_b3b_rigid_gate_pad1.15.mp4",
+  "codec": "h264/avc1",
+  "detector": "data/04_train/yolo_action4_b1c_mix/weights/best.pt",
+  "corner_ckpt": "data/04_train/corner_heatmap_v2_resnet_b3b_geo/best.pt",
+  "crop_padding": 1.15,
+  "K_source": "diagnostic_fullframe_placeholder",
+  "K": [
+    [
+      3045.0,
+      0.0,
+      1623.5
+    ],
+    [
+      0.0,
+      3080.0,
+      1231.5
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "processed_frames": 240,
+  "frames_with_det": 238,
+  "rigid_drawn": 254,
+  "raw_drawn": 0,
+  "gated": 211,
+  "pnp_fail": 0,
+  "reproj_mean": 46.193072342845895,
+  "reproj_median": 42.77907745411747,
+  "reproj_lt25_rate": 0.18064516129032257,
+  "rot_jump_median_deg": 15.59128840262672,
+  "rot_jump_p90_deg": 64.86500711886148,
+  "warning": "Without calibrated K this measures rigidity/stability, not metric pose accuracy. reproj is self-consistency residual of predicted corners under chosen K."
+}

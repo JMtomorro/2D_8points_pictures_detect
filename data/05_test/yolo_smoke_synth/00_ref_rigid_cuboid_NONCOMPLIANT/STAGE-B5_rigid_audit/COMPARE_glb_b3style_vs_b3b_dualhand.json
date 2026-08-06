@@ -1,0 +1,42 @@
+{
+  "purpose": "Same dual-hand video recipe: B1c detect + ResNet corners + BB8 cube. Only corner ckpt / synth mesh differ.",
+  "video": "data/00_raw/test_video/head_left_rgb_raw.mp4",
+  "shared": {
+    "detector": "data/04_train/yolo_action4_b1c_mix/weights/best.pt",
+    "corners_3d": "data/02_synthetic/train_structured_action4_v5_dual/models/bbox_corners_mm.json",
+    "settings": "stride=2 max_frames=240 start_frame=400 ema=0.55"
+  },
+  "current_B3b": {
+    "frames_with_det": 238,
+    "meshes_drawn": 403,
+    "gated_high_reproj": 62,
+    "reproj_mean": 31.46779446200439,
+    "reproj_median": 29.988528795748813,
+    "reproj_lt25_rate": 0.3311827956989247,
+    "corner_ckpt": "data/04_train/corner_heatmap_v2_resnet_b3b_geo/best.pt",
+    "video_out": "data/05_test/b4b_dualhand_cube_overlay.mp4"
+  },
+  "glb_b3style": {
+    "frames_with_det": 238,
+    "meshes_drawn": 416,
+    "gated_high_reproj": 49,
+    "reproj_mean": 30.334092264949607,
+    "reproj_median": 27.926404420798523,
+    "reproj_lt25_rate": 0.3849462365591398,
+    "corner_ckpt": "data/04_train/corner_heatmap_v2_resnet_glb_b3style/best.pt",
+    "video_out": "data/05_test/glb_b3style_dualhand_cube_overlay.mp4"
+  },
+  "delta_glb_minus_b3b": {
+    "reproj_mean": -1.1337021970547845,
+    "reproj_median": -2.06212437495029,
+    "reproj_lt25_rate": 0.05376344086021506,
+    "gated_high_reproj": -13
+  },
+  "pipeline_note": {
+    "glb_synth": "data/02_synthetic/train_structured_action4_glb_v2 (100 scenes x 6 = 600)",
+    "pretrain": "data/04_train/corner_heatmap_v2_resnet_glb_v2_pretrain (40ep, mean_corner~42.5px)",
+    "finetune": "real 38 + GLB synth 246 regularization (replacing missing v4 crops in real_corner_mix_v1), strong-aug, 50ep",
+    "mesh": "data/01_mesh/stages/candidates/glb_download_test (decimated 150k), same AABB as current"
+  },
+  "verdict": "On this dual-hand clip, GLB-B3style is slightly better than current B3b on reproj mean/median and lt25 rate; not a large jump. Mesh appearance helps a bit; hard views / real labels remain the bottleneck."
+}

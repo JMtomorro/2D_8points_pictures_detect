@@ -1,0 +1,73 @@
+{
+  "n_samples": 38,
+  "n_unique_frames": 19,
+  "split_counts": {
+    "final": 5,
+    "train": 22,
+    "val": 11
+  },
+  "cross_split_same_frame": [],
+  "multi_crop_in_val": [
+    {
+      "frame": 1068,
+      "n_val": 2,
+      "samples": [
+        "real_frame_001068_det0",
+        "real_frame_001068_det1"
+      ]
+    },
+    {
+      "frame": 1200,
+      "n_val": 2,
+      "samples": [
+        "real_frame_001200_det0",
+        "real_frame_001200_det1"
+      ]
+    },
+    {
+      "frame": 1596,
+      "n_val": 2,
+      "samples": [
+        "real_frame_001596_det0",
+        "real_frame_001596_det1"
+      ]
+    },
+    {
+      "frame": 2137,
+      "n_val": 3,
+      "samples": [
+        "real_frame_002137_det1",
+        "real_frame_002137_det0",
+        "real_frame_002137_full_det1"
+      ]
+    }
+  ],
+  "time_split_proposal": {
+    "real_adapt": [
+      0,
+      28,
+      56,
+      84,
+      112,
+      168,
+      308,
+      500,
+      712,
+      896
+    ],
+    "real_val": [
+      1068,
+      1200,
+      1425,
+      1596,
+      2000,
+      2137
+    ],
+    "real_final": [
+      2493,
+      2576,
+      2700
+    ]
+  },
+  "warning": "Existing train/val splits leak same-frame L/R instances across splits."
+}
