@@ -40,6 +40,9 @@ PCK_FRAC = 0.05
 GATE_PCK = 0.90
 GATE_CONC = 0.80
 GATE_NEG_FP = 0.05
+V18_PCK = 0.8280555555555555
+V18_VISIBLE_PCK = 0.9035897435897436
+V18_OCCLUDED_PCK = 0.6696774193548387
 WIN_TRAIN = 6
 WIN_DECODE = 3
 CONC_R = 5  # 11×11
@@ -178,6 +181,31 @@ def load_records(path: Path) -> list[dict]:
         r.setdefault("negative", False)
         rows.append(r)
     return rows
+
+
+def occlusion_sampling_weights(records: list[dict], strength: float) -> torch.Tensor:
+    """Upweight hidden-positive examples while preserving negative prevalence."""
+    weights = []
+    positive_weights = []
+    for record in records:
+        if bool(record.get("negative", False)):
+            weights.append(None)
+            continue
+        valid = np.asarray(
+            record.get("supervision_mask", record.get("corner_valid", [0] * 8)),
+            dtype=np.float32,
+        )
+        visibility = np.asarray(record.get("visibility", valid), dtype=np.float32)
+        n_valid = max(float(valid.sum()), 1.0)
+        hidden_fraction = float(((1.0 - visibility) * valid).sum()) / n_valid
+        weight = 1.0 + strength * hidden_fraction
+        weights.append(weight)
+        positive_weights.append(weight)
+    negative_weight = float(np.mean(positive_weights)) if positive_weights else 1.0
+    return torch.tensor(
+        [negative_weight if value is None else value for value in weights],
+        dtype=torch.double,
+    )
 
 
 class CornerDataset(Dataset):
@@ -575,23 +603,47 @@ def hm_to_image(pred_hm, img_w, img_h, hm_size):
     return out
 
 
+def error_metrics(values: list[float], pck_thresh_px: float) -> dict:
+    arr = np.asarray(values, dtype=np.float64)
+    return {
+        "n": int(len(arr)),
+        "mean_px": float(arr.mean()) if len(arr) else None,
+        "median_px": float(np.median(arr)) if len(arr) else None,
+        "pck@0.05_diag": float((arr <= pck_thresh_px).mean()) if len(arr) else 0.0,
+    }
+
+
 @torch.no_grad()
-def evaluate(model, loader, device, pck_thresh_px: float) -> dict:
+def evaluate(model, loader, device, pck_thresh_px: float, visibility_threshold: float = 0.5) -> dict:
     model.eval()
     errs, concs, vis_scores, vis_labels = [], [], [], []
+    heatmap_errs, completion_errs = [], []
+    visible_errs, occluded_errs = [], []
+    heatmap_visible_errs, heatmap_occluded_errs = [], []
+    completion_visible_errs, completion_occluded_errs = [], []
     sym_errs, sym_swaps = [], []
     neg_presence = []
     neg_presence_by_type = {}
     pos_presence = []
     n_pos_samples = 0
     for batch in loader:
-        logits, vis, presence = model(batch["image"].to(device))
-        pred_hm, conc = decode_window(logits, WIN_DECODE)
-        pred_img = hm_to_image(pred_hm, batch["img_w"], batch["img_h"], logits.shape[-1])
+        logits, vis, presence, completion_norm = model(batch["image"].to(device))
+        heatmap_hm, conc = decode_window(logits, WIN_DECODE)
+        completion_hm = completion_norm * (logits.shape[-1] - 1)
+        vis_prob = torch.sigmoid(vis)
+        use_completion = vis_prob < visibility_threshold
+        fused_hm = torch.where(use_completion.unsqueeze(-1), completion_hm, heatmap_hm)
+        pred_img = hm_to_image(fused_hm, batch["img_w"], batch["img_h"], logits.shape[-1])
+        heatmap_img = hm_to_image(
+            heatmap_hm, batch["img_w"], batch["img_h"], logits.shape[-1]
+        )
+        completion_img = hm_to_image(
+            completion_hm, batch["img_w"], batch["img_h"], logits.shape[-1]
+        )
         gt = batch["corners_image"].numpy()
         valid = batch["corner_valid"].numpy()
         neg = batch["negative"].numpy()
-        vis_p = torch.sigmoid(vis).cpu().numpy()
+        vis_p = vis_prob.cpu().numpy()
         presence_p = torch.sigmoid(presence).cpu().numpy()
         conc_np = conc.cpu().numpy()
         for i in range(len(pred_img)):
@@ -605,8 +657,21 @@ def evaluate(model, loader, device, pck_thresh_px: float) -> dict:
             mask = valid[i].astype(bool)
             if mask.any():
                 d = np.linalg.norm(gt[i][mask] - pred_img[i][mask], axis=1)
+                d_hm = np.linalg.norm(gt[i][mask] - heatmap_img[i][mask], axis=1)
+                d_completion = np.linalg.norm(
+                    gt[i][mask] - completion_img[i][mask], axis=1
+                )
                 errs.extend(d.tolist())
+                heatmap_errs.extend(d_hm.tolist())
+                completion_errs.extend(d_completion.tolist())
                 concs.extend(conc_np[i][mask].tolist())
+                gt_visibility = batch["visibility"][i].numpy()[mask] > 0.5
+                visible_errs.extend(d[gt_visibility].tolist())
+                occluded_errs.extend(d[~gt_visibility].tolist())
+                heatmap_visible_errs.extend(d_hm[gt_visibility].tolist())
+                heatmap_occluded_errs.extend(d_hm[~gt_visibility].tolist())
+                completion_visible_errs.extend(d_completion[gt_visibility].tolist())
+                completion_occluded_errs.extend(d_completion[~gt_visibility].tolist())
                 sym_i, sym_d = best_symmetry_index(pred_img[i], gt[i], valid[i])
                 sym_errs.extend(sym_d.tolist())
                 sym_swaps.append(sym_i != 0)
@@ -669,16 +734,29 @@ def evaluate(model, loader, device, pck_thresh_px: float) -> dict:
             key: float(np.mean(values)) for key, values in sorted(neg_presence_by_type.items())
         },
         "pck_thresh_px": pck_thresh_px,
-        "decode": "window_hard_then_soft",
+        "decode": "visibility_hard_fusion",
+        "visibility_threshold": visibility_threshold,
+        "strata": {
+            "fused_all": error_metrics(errs, pck_thresh_px),
+            "fused_visible": error_metrics(visible_errs, pck_thresh_px),
+            "fused_occluded": error_metrics(occluded_errs, pck_thresh_px),
+            "heatmap_all": error_metrics(heatmap_errs, pck_thresh_px),
+            "heatmap_visible": error_metrics(heatmap_visible_errs, pck_thresh_px),
+            "heatmap_occluded": error_metrics(heatmap_occluded_errs, pck_thresh_px),
+            "completion_all": error_metrics(completion_errs, pck_thresh_px),
+            "completion_visible": error_metrics(completion_visible_errs, pck_thresh_px),
+            "completion_occluded": error_metrics(completion_occluded_errs, pck_thresh_px),
+        },
     }
     return report
 
 
 def selection_score(report: dict) -> float:
-    # Production uses fixed IDs; symmetry-aware PCK remains diagnostic only.
+    # Production uses fixed IDs.  Hidden-corner PCK gets a small explicit bonus.
     pck = float(report["pck@0.05_diag"])
+    occluded_pck = float(report["strata"]["fused_occluded"]["pck@0.05_diag"])
     conc = float(report["concentration_median"])
-    return pck + 0.15 * conc
+    return pck + 0.20 * occluded_pck + 0.10 * conc
 
 
 def plot_history(history, path: Path):
