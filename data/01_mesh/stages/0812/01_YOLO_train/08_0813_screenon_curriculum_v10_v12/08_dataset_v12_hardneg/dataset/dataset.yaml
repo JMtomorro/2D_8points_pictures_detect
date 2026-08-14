@@ -1,0 +1,5 @@
+path: /tmp/action4_v10/10_dataset_v12_hardneg/dataset
+train: images/train
+val: images/val
+names:
+  0: action4

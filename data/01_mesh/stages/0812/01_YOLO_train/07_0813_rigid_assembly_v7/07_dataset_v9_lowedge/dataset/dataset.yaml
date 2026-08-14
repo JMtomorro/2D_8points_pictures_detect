@@ -1,0 +1,5 @@
+path: /tmp/action4_v7/07_dataset_v9_lowedge/dataset
+train: images/train
+val: images/val
+names:
+  0: action4

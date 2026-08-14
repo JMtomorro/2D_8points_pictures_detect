@@ -1,0 +1,5 @@
+path: /tmp/action4_v14/06_dataset_v14_garment_hardneg/dataset
+train: images/train
+val: images/val
+names:
+  0: action4

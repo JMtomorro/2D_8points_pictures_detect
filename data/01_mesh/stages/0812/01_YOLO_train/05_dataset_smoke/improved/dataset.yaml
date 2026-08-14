@@ -1,0 +1,5 @@
+path: /tmp/action4_yolo_smoke/package/05_dataset_smoke/improved
+train: images/train
+val: images/val
+names:
+  0: action4

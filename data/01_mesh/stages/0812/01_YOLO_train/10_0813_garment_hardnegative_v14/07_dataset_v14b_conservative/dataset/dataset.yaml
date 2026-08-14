@@ -1,0 +1,5 @@
+path: /tmp/action4_v14/07_dataset_v14b_conservative/dataset
+train: images/train
+val: images/val
+names:
+  0: action4

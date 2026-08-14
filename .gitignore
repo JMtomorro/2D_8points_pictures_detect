@@ -39,6 +39,25 @@ data/01_mesh/*
 !data/01_mesh/current/audit.json
 !data/01_mesh/current/render_probe_audit.json
 !data/01_mesh/current/models/*.json
+!data/01_mesh/stages/
+!data/01_mesh/stages/0812/
+!data/01_mesh/stages/0812/**
+
+# 0812 只跟踪代码与说明，排除数据/权重/视频
+data/01_mesh/stages/0812/**/*.jpg
+data/01_mesh/stages/0812/**/*.png
+data/01_mesh/stages/0812/**/*.mp4
+data/01_mesh/stages/0812/**/*.pt
+data/01_mesh/stages/0812/**/*.blend
+data/01_mesh/stages/0812/**/*.glb
+data/01_mesh/stages/0812/**/*.ply
+data/01_mesh/stages/0812/**/*.csv
+data/01_mesh/stages/0812/**/*.json
+data/01_mesh/stages/0812/**/*.jsonl
+data/01_mesh/stages/0812/**/*.txt
+data/01_mesh/stages/0812/**/*.log
+data/01_mesh/stages/0812/**/*.cache
+data/01_mesh/stages/0812/**/__pycache__/
 
 # ── 原始输入：只保留参考图与标定说明 ──
 data/00_raw/*

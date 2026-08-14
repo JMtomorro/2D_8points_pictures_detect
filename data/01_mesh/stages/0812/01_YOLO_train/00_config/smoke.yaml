@@ -1,0 +1,23 @@
+seed: 812
+class_name: action4
+round1_source_scenes: 60
+round1_train_scenes: 48
+round1_val_scenes: 12
+round2_wide_source_scenes: 30
+round2_train_scenes: 24
+round2_val_scenes: 6
+render_resolution: [640, 488]
+render_engine: BLENDER_EEVEE_NEXT
+render_samples: 32
+initial_underfit_baseline_epochs: 10
+baseline_epochs: 50
+sensor_improved_epochs: 50
+wide_hard_negative_epochs: 60
+train_imgsz: 512
+inference_imgsz: 640
+batch: 16
+device_policy: select GPU with most free memory, then lowest utilization; bind with CUDA_VISIBLE_DEVICES
+selected_physical_gpu_for_this_run: 3
+pretrained_weights: /home/sjm/桌面/3D_rebuild/3D-VISION_project/yolo11n.pt
+real_smoke_video: /home/sjm/桌面/3D_rebuild/3D-VISION_project/data/00_raw/test_raw_smoke_15s.mp4
+source_blend: /home/sjm/桌面/3D_rebuild/3D-VISION_project/data/01_mesh/stages/0812/00_model_prepare/08_context_assets_v2/01_models/action4_wrist_context_master.blend

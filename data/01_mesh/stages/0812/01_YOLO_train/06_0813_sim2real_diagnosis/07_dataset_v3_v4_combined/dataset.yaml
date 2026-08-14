@@ -1,0 +1,5 @@
+path: /tmp/action4_0813/07_dataset_v3_v4_combined
+train: images/train
+val: images/val
+names:
+  0: action4
