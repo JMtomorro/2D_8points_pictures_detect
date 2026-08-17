@@ -1,0 +1,14 @@
+{
+  "version": "V51_causal_observer_plus_V50_stable_evidence_fusion",
+  "frames": 2853,
+  "real_video_training": false,
+  "observer": "02_corner_pose/Best/04_model/v51_corner_observation.pt",
+  "observer_frames": "t-2,t-1,t",
+  "future_frame_latency": 0,
+  "observation_fields_replaced": ["heatmap_peaks_frame", "corner_visibility", "corner_concentration"],
+  "structured_contract": "V31/V36/V35 retained",
+  "tag_scale_contract": "V50 absolute tag, min run 5, ramp 5, bounded scalar scale only",
+  "training_compliance": "SYNTH_ONLY",
+  "evaluation_compliance": "REAL_EVAL_ONLY",
+  "pnp": false
+}

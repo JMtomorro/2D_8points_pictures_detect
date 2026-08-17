@@ -1,0 +1,12 @@
+{
+  "version": "V51_aligned_causal_short_temporal_8_heatmap",
+  "input": "current frame plus two past RGB crops",
+  "output": "8 fixed-ID heatmaps plus visibility, presence and completion auxiliaries",
+  "future_frames": 0,
+  "crop_alignment": "current_box_full_frame",
+  "training": "SYNTH_ONLY",
+  "real_video": "REAL_EVAL_ONLY",
+  "pnp": false,
+  "pretraining": "V27 single-frame observer then V51 250-clip temporal residual",
+  "posttraining": "900-clip coverage, 20 percent V51 and 80 percent V18 replay, ultra-low LR"
+}
