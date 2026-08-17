@@ -47,6 +47,7 @@ data/01_mesh/*
 data/01_mesh/stages/0812/**/*.jpg
 data/01_mesh/stages/0812/**/*.png
 data/01_mesh/stages/0812/**/*.mp4
+!data/01_mesh/stages/0812/03_real_video_eval/Best/02_full_result/v51_2d_corners.mp4
 data/01_mesh/stages/0812/**/*.pt
 data/01_mesh/stages/0812/**/*.blend
 data/01_mesh/stages/0812/**/*.glb
